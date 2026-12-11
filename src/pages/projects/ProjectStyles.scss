@@ -731,6 +731,556 @@
     gap: 24px;
 }
 
+.MUIK-case-study .modal__button-group {
+    max-width: none;
+}
+
+.MUIK-case-study .modal__title {
+    overflow-wrap: anywhere;
+}
+
+.MUIK-case-study .modal__header-MUIK {
+    background-image: linear-gradient(
+            to right bottom,
+            rgba(20, 20, 20, 0.97),
+            rgba(12, 12, 12, 0.96)
+        ),
+        url(https://sebastiangonzalez.design/images/projects/MUIK/hero-image-MUIK.webp);
+    flex-direction: column;
+    gap: $size-8;
+    min-height: 68rem;
+    padding: $size-13 $size-8 $size-10;
+
+    & .modal__header__text-box {
+        max-width: 75rem;
+        width: 100%;
+    }
+
+    & .modal__header__title {
+        white-space: normal;
+    }
+
+    & .modal__header__info-content {
+        margin: 0 auto;
+        max-width: 50rem;
+    }
+
+    @include mq(medium) {
+        gap: $size-6;
+        min-height: auto;
+        padding: $size-11 $size-4 $size-8;
+
+        & .modal__header__title {
+            font-size: 2.5rem;
+            line-height: 1.15;
+            margin-bottom: $size-7;
+            overflow-wrap: normal;
+        }
+
+        & .modal__header__info-content {
+            max-width: 32rem;
+        }
+    }
+}
+
+.muik-case-study {
+    &__hero-preview {
+        margin: 0;
+        max-width: 90rem;
+        width: 100%;
+
+        & img {
+            aspect-ratio: 16 / 9;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: $border-radius-2;
+            box-shadow: $box-shadow-3;
+            display: block;
+            height: auto;
+            object-fit: cover;
+            object-position: center top;
+            width: 100%;
+        }
+
+        & figcaption {
+            color: $color-fixed-white;
+            margin: $size-4 auto 0;
+            max-width: 60rem;
+            opacity: 0.85;
+            text-align: center;
+        }
+    }
+
+    &__theme-pair {
+        display: grid;
+        gap: $size-4;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        & figure {
+            margin: 0;
+            min-width: 0;
+        }
+
+        & img {
+            background-color: $color-neutral-blue-100;
+            border-radius: $border-radius-2;
+            display: block;
+            height: auto;
+            padding: $size-3;
+            width: 100%;
+        }
+
+        & figcaption {
+            color: $color-text-secondary;
+            margin-top: $size-3;
+            text-align: center;
+        }
+
+        @include mq(medium) {
+            grid-template-columns: 1fr;
+        }
+
+        @include mq(large) {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
 .list-MUIK {
     padding: 24px;
+}
+
+.muik-story-section {
+    align-items: center;
+    display: grid;
+    gap: $size-11;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    margin-bottom: $size-13;
+    max-width: 90rem;
+    width: calc(100% - 4rem);
+
+    &--reverse {
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+
+        & .muik-story-section__copy {
+            order: 2;
+        }
+
+        & .muik-story-section__visual {
+            order: 1;
+        }
+    }
+
+    &__copy {
+        color: $color-text-secondary;
+        text-align: left;
+
+        & > span {
+            color: $color-text-default;
+            display: block;
+            margin-bottom: $size-3;
+        }
+
+        & h2 {
+            margin-bottom: $size-6;
+            text-align: left;
+        }
+
+        & p {
+            margin-bottom: $size-4;
+        }
+    }
+
+    &__visual {
+        margin: 0;
+        min-width: 0;
+
+        & > img {
+            background-color: $color-neutral-blue-100;
+            border-radius: $border-radius-2;
+            display: block;
+            height: auto;
+            padding: $size-3;
+            width: 100%;
+        }
+
+        & figcaption {
+            color: $color-text-secondary;
+            margin-top: $size-3;
+            text-align: center;
+        }
+    }
+
+    @include mq(large) {
+        grid-template-columns: 1fr;
+
+        &--reverse {
+            grid-template-columns: 1fr;
+
+            & .muik-story-section__copy,
+            & .muik-story-section__visual {
+                order: initial;
+            }
+        }
+    }
+
+    @include mq(medium) {
+        gap: $size-7;
+        margin-bottom: $size-10;
+        width: 100%;
+    }
+}
+
+.muik-motion-band {
+    align-items: center;
+    background: $color-background-gradient1;
+    border-radius: $border-radius-2;
+    display: grid;
+    gap: $size-9;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    margin-bottom: $size-13;
+    max-width: 90rem;
+    padding: $size-8;
+    width: calc(100% - 4rem);
+
+    &__content {
+        text-align: left;
+
+        & > span {
+            display: block;
+            margin-bottom: $size-3;
+        }
+
+        & h2 {
+            margin-bottom: $size-5;
+            text-align: left;
+        }
+
+        & p {
+            color: $color-text-secondary;
+            margin-bottom: $size-4;
+        }
+    }
+
+    & figure {
+        margin: 0;
+        min-width: 0;
+    }
+
+    & img {
+        background-color: $color-background-default;
+        border-radius: $border-radius-2;
+        display: block;
+        height: auto;
+        padding: $size-3;
+        width: 100%;
+    }
+
+    & figcaption {
+        color: $color-text-secondary;
+        margin-top: $size-3;
+        text-align: center;
+    }
+
+    @include mq(large) {
+        grid-template-columns: 1fr;
+    }
+
+    @include mq(medium) {
+        border-radius: 0;
+        margin-bottom: $size-10;
+        padding: $size-6 $size-4;
+        width: 100%;
+    }
+}
+
+.muik-a11y-section {
+    color: $color-text-secondary;
+    margin-bottom: $size-13;
+    max-width: 90rem;
+    width: calc(100% - 4rem);
+
+    &__intro {
+        margin: 0 auto $size-8;
+        max-width: 70rem;
+        text-align: left;
+
+        & > span {
+            color: $color-text-default;
+            display: block;
+            margin-bottom: $size-3;
+        }
+
+        & h2 {
+            margin-bottom: $size-5;
+            text-align: left;
+        }
+
+        & p {
+            margin-bottom: $size-4;
+        }
+    }
+
+    &__evidence {
+        display: grid;
+        gap: $size-4;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    & figure {
+        margin: 0;
+        min-width: 0;
+    }
+
+    & img {
+        background-color: $color-neutral-blue-100;
+        border-radius: $border-radius-2;
+        display: block;
+        height: auto;
+        padding: $size-3;
+        width: 100%;
+    }
+
+    & figcaption {
+        margin-top: $size-3;
+        text-align: center;
+    }
+
+    @include mq(medium) {
+        margin-bottom: $size-10;
+        width: 100%;
+
+        &__intro {
+            padding: 0 $size-4;
+        }
+
+        &__evidence {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @include mq(large) {
+        &__evidence {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+.muik-decisions {
+    border-bottom: 1px solid $color-border-primary-default;
+    border-top: 1px solid $color-border-primary-default;
+    color: $color-text-secondary;
+    margin-bottom: $size-13;
+    max-width: 90rem;
+    padding: $size-10 0;
+    width: calc(100% - 4rem);
+
+    &__intro {
+        margin: 0 auto $size-8;
+        max-width: 70rem;
+        text-align: left;
+
+        & > span {
+            color: $color-text-default;
+            display: block;
+            margin-bottom: $size-3;
+        }
+
+        & h2 {
+            margin-bottom: $size-5;
+            text-align: left;
+        }
+    }
+
+    &__grid {
+        display: grid;
+        gap: $size-8 $size-10;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        text-align: left;
+
+        & article {
+            min-width: 0;
+        }
+
+        & h3 {
+            color: $color-text-default;
+            margin-bottom: $size-3;
+        }
+    }
+
+    & pre {
+        background-color: $color-neutral-blue-100;
+        border-left: 3px solid $color-primary-500;
+        border-radius: $border-radius-1;
+        margin-top: $size-4;
+        overflow-x: auto;
+        padding: $size-4;
+        text-align: left;
+        white-space: pre-wrap;
+        word-break: break-word;
+
+        & code {
+            color: $color-text-default;
+            font-family: monospace;
+        }
+    }
+
+    @include mq(medium) {
+        margin-bottom: $size-10;
+        padding: $size-8 $size-4;
+        width: 100%;
+
+        &__grid {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+.muik-quality {
+    margin-bottom: $size-13;
+    width: 100%;
+
+    &__metrics {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: $size-4;
+        margin: 0;
+        width: 100%;
+
+        @include mq(large) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        @include mq(small) {
+            gap: $size-2;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    &__metric {
+        background-color: $color-neutral-blue-100;
+        border-radius: $border-radius-2;
+        display: flex;
+        flex-direction: column;
+        gap: $size-3;
+        padding: $size-5;
+
+        & dt {
+            color: $color-text-default;
+            font-size: clamp(3rem, 4vw, 3.5rem);
+            letter-spacing: -0.04em;
+            margin: 0;
+        }
+
+        & dd {
+            color: $color-text-secondary;
+            margin: 0;
+        }
+
+        @include mq(small) {
+            gap: $size-2;
+            min-width: 0;
+            padding: $size-4 $size-3;
+
+            & dt {
+                font-size: 2rem;
+                letter-spacing: -0.05em;
+                line-height: 1;
+            }
+
+            & dd {
+                font-size: $font-size-100;
+                line-height: 1.45;
+            }
+        }
+    }
+
+    &__comparison {
+        background-color: $color-neutral-blue-100;
+        border-radius: $border-radius-2;
+        margin-top: $size-10;
+        padding: $size-6;
+        width: 100%;
+
+        & h3 {
+            color: $color-text-default;
+            margin-bottom: $size-4;
+        }
+
+        & table {
+            border-collapse: collapse;
+            color: $color-text-secondary;
+            width: 100%;
+        }
+
+        & caption {
+            caption-side: bottom;
+            color: $color-text-secondary;
+            padding-top: $size-4;
+            text-align: left;
+        }
+
+        & th,
+        & td {
+            border-bottom: 1px solid $color-border-primary-default;
+            padding: $size-3;
+            text-align: left;
+        }
+
+        & thead th {
+            color: $color-text-default;
+        }
+
+        @include mq(small) {
+            padding: $size-4;
+
+            & th,
+            & td {
+                font-size: $font-size-100;
+                padding: $size-2;
+            }
+        }
+    }
+}
+
+.muik-conclusion {
+    align-items: center;
+    display: grid;
+    gap: $size-10;
+    grid-template-columns: minmax(0, 1fr) auto;
+    margin: 0 auto $size-10;
+    max-width: 75rem;
+    padding: $size-10 $size-8;
+    width: 100%;
+
+    & > div:first-child {
+        color: $color-text-secondary;
+        text-align: left;
+
+        & > span {
+            color: $color-text-default;
+            display: block;
+            margin-bottom: $size-3;
+        }
+
+        & h2 {
+            margin-bottom: $size-5;
+            text-align: left;
+        }
+
+        & p {
+            margin-bottom: $size-4;
+        }
+    }
+
+    @include mq(large) {
+        grid-template-columns: 1fr;
+    }
+
+    @include mq(medium) {
+        padding: $size-8 $size-4;
+
+        & .modal__button-group {
+            width: 100%;
+        }
+    }
 }

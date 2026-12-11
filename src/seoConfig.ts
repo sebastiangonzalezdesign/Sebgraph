@@ -298,12 +298,12 @@ export const seoConfig = {
     },
     // MUIK Project case study (different from landing page)
     muikProject: {
-        title: 'Motion UI Kit — React Motion & Design System',
+        title: 'MUIK — React Components & Design Engineering',
         description:
-            'A React component library exploring motion in design systems, with Framer Motion, design tokens, accessibility, responsive components, and interactive UI patterns.',
+            'An independent React component library exploring design tokens, component architecture, accessibility, motion, Storybook, and engineering validation.',
         url: 'https://sebastiangonzalez.design/projects/MUIK',
         robots: 'index, follow',
-        image: 'https://sebastiangonzalez.design/images/projects/MUIK/project.png',
+        image: 'https://sebastiangonzalez.design/images/projects/MUIK/hero-image-MUIK.webp',
         type: 'article',
         structuredData: {
             '@context': 'https://schema.org',
@@ -311,7 +311,7 @@ export const seoConfig = {
             name: 'Motion UI Kit',
             url: 'https://sebastiangonzalez.design/projects/MUIK',
             description:
-                'React component library with Framer Motion micro-interactions, design tokens, accessibility, and interactive UI patterns.',
+                'Independent React component library combining design-system foundations, accessible interaction, motion, Storybook documentation, and automated validation.',
             author: {
                 '@type': 'Person',
                 name: 'Sebastian González',
@@ -323,8 +323,11 @@ export const seoConfig = {
             },
             applicationCategory: 'DeveloperTool',
             operatingSystem: 'Web',
-            image: 'https://sebastiangonzalez.design/images/projects/MUIK/project.png',
-            sameAs: ['https://motion.sebastiangonzalez.design/'],
+            image: 'https://sebastiangonzalez.design/images/projects/MUIK/hero-image-MUIK.webp',
+            sameAs: [
+                'https://motion.sebastiangonzalez.design/',
+                'https://github.com/sebastiangonzalezdesign/ui-motion-kit',
+            ],
         },
     },
     // Example for a protected/private page

@@ -686,20 +686,22 @@ export const Startoken: ProjectContent[] = [
 export const MUIK: ProjectContent[] = [
     {
         id: 7,
-        key: 'Motion UI Kit',
-        headTitle: 'Motion UI Kit',
+        key: 'MUIK',
+        headTitle: 'MUIK — Motion UI Kit',
         roleTitle: 'Role:',
-        role: 'UI Design · Design Systems · Frontend Implementation',
+        role: 'Design Systems · UI Design · Design Engineering',
         dateTitle: 'Date:',
         date: '2025',
-        companyTitle: 'Company:',
-        company: 'Personal Product',
+        companyTitle: 'Project type:',
+        company: 'Independent project',
 
         // Introduction Section
-        subtitleResume: 'Exploring motion as a system',
+        subtitleResume: 'Design systems, implemented',
         titleResume: 'MUIK',
         contentResume:
-            'I built Motion UI Kit as an exploration of how motion could work as part of a design system, rather than being added separately to each component. I wanted to define reusable rules for things like easing, duration and scale, and then see how those decisions could translate into working React components.',
+            'MUIK started as an exploration of how motion could become a reusable part of a design system rather than a collection of isolated animations. I wanted to understand how principles such as consistency, scalability, and accessibility could translate into working React components.',
+        contentResume2:
+            'The project evolved into an independent component library where I could investigate component architecture, design tokens, interaction patterns, accessibility, and the engineering decisions behind a maintainable UI system.',
 
         bullet1: 'Reusable motion patterns built with React and Framer Motion',
         bullet2: 'Animation tokens for easing, duration and scale',
@@ -709,12 +711,12 @@ export const MUIK: ProjectContent[] = [
         // Focus Section
         focusTitle: 'Focus',
         focusContent:
-            'I wanted motion to be reusable instead of something each team solves differently. I explored animation tokens for easing, duration and scale, and used them to define more consistent motion patterns.',
+            'MUIK connects design-system thinking with implementation: a public React and TypeScript source library covering components, semantic tokens, themes, motion, documentation, accessibility, and validation.',
 
         // From System to Implementation Section
         implementationTitle: 'From system to implementation',
         implementationContent:
-            "I didn't want the project to stop at documentation. I built the examples in React and used Framer Motion to test how the motion rules behaved in real components. This became a way to validate whether the system was actually reusable, rather than just looking good in a spec.",
+            'The project did not stop at a visual motion specification. Implementing the examples in React made the system’s decisions testable: how components expose state, how native controls are extended, when compatibility matters, and which interaction behavior must remain consistent across examples.',
 
         // Technical Approach Section
         technicalTitle: 'Technical approach',
@@ -738,7 +740,7 @@ export const MUIK: ProjectContent[] = [
         // Accessibility Section
         accessibilityTitle: 'Accessibility',
         accessibilityContent:
-            'Motion also made me think about when animation should be reduced or avoided. I considered reduced-motion behavior so the interactions could support the interface without becoming a barrier to using it.',
+            'Accessibility influenced component semantics and state behavior, not just a final review step. The implementation uses native form controls, accessible names, keyboard interaction, dialog focus management, associated validation, live announcements, and targeted reduced-motion behavior.',
 
         // Try the System Section
         trySystemTitle: 'Try the system',
