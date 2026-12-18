@@ -52,7 +52,7 @@ const HeroWork = () => {
                         code
                     </motion.h1>
                     <h2 className="sr-only">
-                        Introduction — UI Designer for Design Systems &amp;
+                        Introduction: UI Designer for Design Systems &amp;
                         Products
                     </h2>
                     <motion.p
@@ -96,7 +96,7 @@ const HeroWork = () => {
                     <a
                         href="mailto:info@sebastiangonzalez.design"
                         className="email"
-                        aria-label="Email Sebastian Gonzalez — Let's talk"
+                        aria-label="Email Sebastian Gonzalez: Let's talk"
                     >
                         <Button
                             type="button"

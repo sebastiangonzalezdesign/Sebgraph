@@ -67,7 +67,7 @@ Hashed password:
 $2b$10$abcd1234efgh5678ijkl9012mnopqrstuvwxyz1234567890abcdefgh
 ```
 
-**✅ Copy this hashed password** — you'll need it in Step 2.
+**✅ Copy this hashed password**, you'll need it in Step 2.
 
 ### 1.4 (Optional) Securely store the original password
 
@@ -89,7 +89,7 @@ $2b$10$abcd1234efgh5678ijkl9012mnopqrstuvwxyz1234567890abcdefgh
 1. In the left sidebar, click **Functions**
 2. Click **Get Started** (if not already enabled)
 3. Choose a plan:
-    - **Blaze plan** (pay-as-you-go) — recommended for production
+    - **Blaze plan** (pay-as-you-go), recommended for production
     - Your project should already be on Blaze
 
 ### 2.3 Set Environment Variables
@@ -269,7 +269,7 @@ Expires: Thu Aug 29 2024 ...
 
 ### Token not persisting after page refresh
 
-**Normal behavior** — This is expected if:
+**Normal behavior**: This is expected if:
 
 -   Page refreshes and `projectAccessToken` localStorage is empty
 -   Redirect to password page is correct

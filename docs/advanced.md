@@ -34,7 +34,7 @@ This creates `dist.zip` that you can upload via cPanel File Manager.
 
 ## 3) Upload to cPanel (File Manager)
 
-Option A — Upload a ZIP (recommended when you want one file):
+Option A: Upload a ZIP (recommended when you want one file):
 
 1. Log in to cPanel and open **File Manager**.
 2. Navigate to `public_html/` (or the document root for your domain).
@@ -42,7 +42,7 @@ Option A — Upload a ZIP (recommended when you want one file):
 4. After upload completes, select `dist.zip` in File Manager and click **Extract**. Choose `public_html/` as the destination to place files at the site root.
 5. Confirm extracted files exist at `public_html/index.html` and the `assets/` folder exists.
 
-Option B — Upload the `dist/` folder contents directly (FTP/SFTP or File Manager):
+Option B: Upload the `dist/` folder contents directly (FTP/SFTP or File Manager):
 
 1. In File Manager, open `public_html/` and click **Upload** → choose files from the `dist/` folder (you can upload folders or use an FTP client like FileZilla to transfer the full `dist/` tree).
 2. Ensure you upload the `index.html` at the root and all asset directories placed adjacent to it.
@@ -63,7 +63,7 @@ Option B — Upload the `dist/` folder contents directly (FTP/SFTP or File Manag
 </IfModule>
 ```
 
--   Note: If you uploaded `dist/` with per-route `index.html` files (react-snap output), leave them in place — that is usually preferable for SEO and simpler hosting.
+-   Note: If you uploaded `dist/` with per-route `index.html` files (react-snap output), leave them in place. That is usually preferable for SEO and simpler hosting.
 
 ## 5) CDN / Cache headers (optional)
 
@@ -72,9 +72,9 @@ Option B — Upload the `dist/` folder contents directly (FTP/SFTP or File Manag
 
 ## 6) Verification checklist (after upload)
 
-1. Open your site: `https://yourdomain/` — homepage loads and hero animation/spacing is visible.
+1. Open your site: `https://yourdomain/`. The homepage loads and hero animation/spacing is visible.
 2. Visit Work page (e.g. `https://yourdomain/#/work` or direct route if using per-route HTML) and confirm the hero renders immediately (no missing layout).
-3. Spot-check several project pages — they should load without 404s and assets should be present.
+3. Spot-check several project pages. They should load without 404s and assets should be present.
 4. View page source and confirm structured data is present: search for `<script type="application/ld+json">` in key pages.
 5. Check `robots.txt` and `sitemap.xml` exist at `https://yourdomain/robots.txt` and `https://yourdomain/sitemap.xml`.
 6. Test on mobile (or use Chrome DevTools device emulation) to confirm responsive layout and hero animation.

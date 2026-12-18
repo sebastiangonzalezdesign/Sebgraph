@@ -1,7 +1,7 @@
 // Central SEO config for all main and project pages
 export const seoConfig = {
     home: {
-        title: 'Sebastian González — Design Systems Designer | Design Technologist',
+        title: 'Sebastian González: Design Systems Designer | Design Technologist',
         description:
             'Design Systems Designer focused on scalable interfaces, design systems, accessibility, and the intersection of design and code. Based in Bogotá, Colombia.',
         url: 'https://sebastiangonzalez.design/',
@@ -40,10 +40,10 @@ export const seoConfig = {
                 },
                 {
                     '@type': 'WebSite',
-                    name: 'Sebastian González — Design Systems Designer | Design Technologist',
+                    name: 'Sebastian González: Design Systems Designer | Design Technologist',
                     url: 'https://sebastiangonzalez.design/',
                     description:
-                        'Portfolio and case studies by Sebastian González — Design Systems, UI design, and design-to-code collaboration.',
+                        'Portfolio and case studies by Sebastian González: Design Systems, UI design, and design-to-code collaboration.',
                     publisher: {
                         '@type': 'Organization',
                         name: 'Sebastian González Design',
@@ -53,7 +53,7 @@ export const seoConfig = {
         },
     },
     about: {
-        title: 'About — Sebastian González | Design Systems Designer',
+        title: 'About: Sebastian González | Design Systems Designer',
         description:
             'I combine visual design with systems thinking, accessibility, and frontend collaboration to build scalable digital experiences and design systems.',
         url: 'https://sebastiangonzalez.design/about',
@@ -73,7 +73,7 @@ export const seoConfig = {
         },
     },
     cv: {
-        title: 'CV — Sebastian González | Design Systems Designer',
+        title: 'CV: Sebastian González | Design Systems Designer',
         description:
             'UI/Visual Designer specializing in Design Systems, component architecture, accessibility, and design-to-code workflows. View my experience.',
         url: 'https://sebastiangonzalez.design/cv',
@@ -102,7 +102,7 @@ export const seoConfig = {
     },
     // Project pages with better descriptions
     aleph: {
-        title: 'Aleph — Enterprise Design System for Geospatial Interfaces',
+        title: 'Aleph: Enterprise Design System for Geospatial Interfaces',
         description:
             'Design System for enterprise geospatial platform. Building scalable components, design foundations, design tokens, and interfaces for complex data visualization.',
         url: 'https://sebastiangonzalez.design/projects/aleph',
@@ -242,7 +242,7 @@ export const seoConfig = {
         },
     },
     startoken: {
-        title: 'Startoken — Design Token Pipeline & Figma Integration',
+        title: 'Startoken: Design Token Pipeline & Figma Integration',
         description:
             'A design token pipeline built with TypeScript that connects Figma variables to production-ready CSS, with token normalization, aliases, and multi-theme support.',
         url: 'https://sebastiangonzalez.design/projects/startoken',
@@ -296,9 +296,34 @@ export const seoConfig = {
             sameAs: ['https://motion.sebastiangonzalez.design/'],
         },
     },
+    affirmProject: {
+        title: 'Affirm: Design Systems & Engineering',
+        description:
+            'Senior Design Systems Designer contributions across component architecture, interaction patterns, design tooling, documentation governance, and design-to-code collaboration.',
+        url: 'https://sebastiangonzalez.design/projects/affirm',
+        robots: 'index, follow',
+        type: 'article',
+        structuredData: {
+            '@context': 'https://schema.org',
+            '@type': 'CreativeWork',
+            name: 'Affirm: Design Systems & Engineering',
+            url: 'https://sebastiangonzalez.design/projects/affirm',
+            description:
+                'A design systems case study covering reusable components, cross-platform interaction patterns, documentation, design tooling, and engineering collaboration.',
+            author: {
+                '@type': 'Person',
+                name: 'Sebastian González',
+                url: 'https://sebastiangonzalez.design/',
+            },
+            provider: {
+                '@type': 'Organization',
+                name: 'Sebastian González Design',
+            },
+        },
+    },
     // MUIK Project case study (different from landing page)
     muikProject: {
-        title: 'MUIK — React Components & Design Engineering',
+        title: 'MUIK: React Components & Design Engineering',
         description:
             'An independent React component library exploring design tokens, component architecture, accessibility, motion, Storybook, and engineering validation.',
         url: 'https://sebastiangonzalez.design/projects/MUIK',
@@ -332,7 +357,7 @@ export const seoConfig = {
     },
     // Example for a protected/private page
     hub: {
-        title: 'Hub — Design System Audit & Migration Project',
+        title: 'Hub: Design System Audit & Migration Project',
         description:
             'Design System audit and migration project. Foundations, token architecture, component consolidation, and cross-platform consistency.',
         url: 'https://sebastiangonzalez.design/projects/hub',

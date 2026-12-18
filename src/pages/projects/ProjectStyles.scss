@@ -728,7 +728,7 @@
     width: 100% !important;
 }
 .MUIK-container {
-    gap: 24px;
+    gap: $size-6;
 }
 
 .MUIK-case-study .modal__button-group {
@@ -853,13 +853,13 @@
     align-items: center;
     display: grid;
     gap: $size-11;
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     margin-bottom: $size-13;
-    max-width: 90rem;
+    max-width: 75rem;
     width: calc(100% - 4rem);
 
     &--reverse {
-        grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
 
         & .muik-story-section__copy {
             order: 2;
@@ -871,7 +871,9 @@
     }
 
     &__copy {
+        align-self: start;
         color: $color-text-secondary;
+        min-width: 0;
         text-align: left;
 
         & > span {
@@ -881,8 +883,16 @@
         }
 
         & h2 {
+            max-width: none;
             margin-bottom: $size-6;
             text-align: left;
+            text-wrap: balance;
+            width: calc(200% + $size-11);
+
+            & span {
+                display: block;
+                white-space: normal;
+            }
         }
 
         & p {
@@ -926,6 +936,7 @@
     @include mq(medium) {
         gap: $size-7;
         margin-bottom: $size-10;
+        padding: 0 $size-4;
         width: 100%;
     }
 }
@@ -936,13 +947,15 @@
     border-radius: $border-radius-2;
     display: grid;
     gap: $size-9;
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     margin-bottom: $size-13;
-    max-width: 90rem;
+    max-width: 75rem;
     padding: $size-8;
     width: calc(100% - 4rem);
 
     &__content {
+        align-self: start;
+        min-width: 0;
         text-align: left;
 
         & > span {
@@ -951,8 +964,11 @@
         }
 
         & h2 {
+            max-width: none;
             margin-bottom: $size-5;
             text-align: left;
+            text-wrap: balance;
+            width: 100%;
         }
 
         & p {
@@ -996,7 +1012,7 @@
 .muik-a11y-section {
     color: $color-text-secondary;
     margin-bottom: $size-13;
-    max-width: 90rem;
+    max-width: 75rem;
     width: calc(100% - 4rem);
 
     &__intro {
@@ -1070,7 +1086,7 @@
     border-top: 1px solid $color-border-primary-default;
     color: $color-text-secondary;
     margin-bottom: $size-13;
-    max-width: 90rem;
+    max-width: 75rem;
     padding: $size-10 0;
     width: calc(100% - 4rem);
 
@@ -1284,3 +1300,408 @@
         }
     }
 }
+
+/* Affirm case study */
+.media-placeholder--portrait {
+    justify-self: center;
+    max-width: 28rem;
+
+    & .media-placeholder__frame {
+        background: #13131f;
+    }
+
+    & .media-placeholder__video {
+        object-fit: contain;
+    }
+}
+
+.affirm-case-study {
+    max-width: 100%;
+    overflow-x: clip;
+
+    & > * {
+        box-sizing: border-box;
+        min-width: 0;
+    }
+
+    &__header {
+        background-image:
+            linear-gradient(
+                to right bottom,
+                rgba(34, 34, 34, 0.9),
+                rgba(20, 12, 3, 0.9)
+            ),
+            url('/images/projects/Affirm/hero-image-Affirm.webp');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        flex-direction: column;
+        min-height: 50rem;
+        padding: $size-13 $size-8;
+
+        & .modal__header__text-box {
+            max-width: 75rem;
+            width: 100%;
+        }
+
+        & .modal__header__title {
+            max-width: 75rem;
+            width: 100%;
+
+            & span {
+                display: block;
+                white-space: nowrap;
+            }
+        }
+
+        @include mq(medium) {
+            min-height: auto;
+            padding: $size-11 $size-4;
+
+            & .modal__header__title span {
+                white-space: normal;
+            }
+        }
+    }
+
+    &__intro {
+        align-items: center;
+        gap: $size-6;
+        width: 100%;
+
+        & .project-info__text-box {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @include mq(large) {
+            align-items: stretch;
+            gap: $size-6;
+        }
+    }
+
+    &__intro-media {
+        flex: 0 0 31.25rem;
+        max-width: 31.25rem;
+        width: 31.25rem;
+
+        .media-placeholder__frame {
+            aspect-ratio: 5 / 3;
+        }
+
+        .affirm-intro-media-placeholder .media-placeholder__image {
+            object-fit: cover;
+        }
+
+        @include mq(large) {
+            flex: none;
+            max-width: none;
+            width: 100%;
+        }
+    }
+
+    &__media-grid {
+        display: grid;
+        gap: $size-4;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: repeat(3, minmax(0, 1fr));
+        height: 100%;
+
+        & .media-placeholder,
+        & .media-placeholder__frame {
+            height: 100%;
+        }
+
+        & .media-placeholder__frame {
+            aspect-ratio: auto;
+        }
+
+        @include mq(large) {
+            grid-template-rows: auto;
+            height: auto;
+
+            & .media-placeholder,
+            & .media-placeholder__frame {
+                height: auto;
+            }
+
+            & .media-placeholder__frame {
+                aspect-ratio: 16 / 9;
+            }
+        }
+    }
+
+    &__documentation-migration {
+        margin-bottom: $size-6;
+
+        & > span {
+            color: $color-text-default;
+            display: block;
+            margin-bottom: $size-3;
+        }
+    }
+
+    &__documentation-plugin {
+        border-top: 1px solid $color-border-primary-default;
+        margin-top: $size-8;
+        padding-top: $size-8;
+
+        & > span {
+            color: $color-text-default;
+            display: block;
+            margin-bottom: $size-3;
+        }
+
+        & h3 {
+            margin-bottom: $size-4;
+        }
+
+        & p {
+            margin-bottom: $size-4;
+        }
+    }
+
+    &__collaboration-grid {
+        display: grid;
+        gap: $size-5;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        & article {
+            background-color: $color-neutral-blue-100;
+            border-radius: $border-radius-2;
+            padding: $size-5;
+        }
+
+        & h3 {
+            margin-bottom: $size-3;
+        }
+
+        @include mq(large) {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+.affirm-story,
+.affirm-feature-band {
+    align-items: center;
+    box-sizing: border-box;
+    display: grid;
+    gap: $size-11;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0 auto $size-13;
+    max-width: 75rem;
+    width: calc(100% - 4rem);
+
+    &--reverse {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        & .affirm-story__copy,
+        & .affirm-feature-band__copy {
+            order: 2;
+        }
+
+        & > .media-placeholder {
+            order: 1;
+        }
+    }
+
+    &__copy {
+        align-self: start;
+        color: $color-text-secondary;
+        min-width: 0;
+        overflow-wrap: anywhere;
+        text-align: left;
+
+        & > span {
+            color: $color-text-default;
+            display: block;
+            margin-bottom: $size-3;
+        }
+
+        & h2 {
+            max-width: none;
+            margin-bottom: $size-6;
+            text-align: left;
+            text-wrap: balance;
+            width: 100%;
+        }
+
+        & p {
+            margin-bottom: $size-4;
+        }
+    }
+
+    @include mq(large) {
+        grid-template-columns: minmax(0, 1fr);
+
+        &--reverse {
+            grid-template-columns: minmax(0, 1fr);
+
+            & .affirm-story__copy,
+            & .affirm-feature-band__copy,
+            & > .media-placeholder {
+                order: initial;
+            }
+        }
+
+        & .affirm-story__copy,
+        & .affirm-feature-band__copy {
+            & h2 {
+                margin-left: 0;
+                width: 100%;
+
+                & span {
+                    white-space: normal;
+                }
+            }
+        }
+    }
+
+    @include mq(medium) {
+        gap: $size-7;
+        margin-bottom: $size-10;
+        padding: 0 $size-4;
+        width: 100%;
+    }
+}
+
+.affirm-story--titled,
+.affirm-feature-band--titled {
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $size-8;
+}
+
+.affirm-story__header,
+.affirm-feature-band__header {
+    min-width: 0;
+    text-align: left;
+    width: 100%;
+
+    & > span {
+        color: $color-text-default;
+        display: block;
+        margin-bottom: $size-3;
+    }
+
+    & h2 {
+        margin: 0;
+        max-width: none;
+        text-align: left;
+        text-wrap: balance;
+        width: 100%;
+
+        & span {
+            display: block;
+        }
+    }
+}
+
+.affirm-story__body,
+.affirm-feature-band__body {
+    align-items: start;
+    display: grid;
+    gap: $size-11;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+
+    &--reverse {
+        & .affirm-story__copy,
+        & .affirm-feature-band__copy {
+            order: 2;
+        }
+
+        .media-placeholder--portrait {
+            justify-self: center;
+            max-width: 28rem;
+
+            & .media-placeholder__video {
+                object-fit: contain;
+            }
+        }
+
+        & > .media-placeholder {
+            order: 1;
+        }
+    }
+}
+
+@include mq(large) {
+    .affirm-story__header,
+    .affirm-feature-band__header {
+        & h2 span {
+            white-space: normal;
+        }
+    }
+
+    .affirm-story__body,
+    .affirm-feature-band__body {
+        grid-template-columns: minmax(0, 1fr);
+        gap: $size-7;
+
+        &--reverse {
+            & .affirm-story__copy,
+            & .affirm-feature-band__copy,
+            & > .media-placeholder {
+                order: initial;
+            }
+        }
+    }
+}
+
+.affirm-feature-band {
+    background: $color-background-gradient1;
+    border-radius: $border-radius-2;
+    padding: $size-8;
+
+    &--wide {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &--wide.affirm-feature-band--titled {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    &--collaboration {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 75rem;
+        text-align: left;
+    }
+
+    @include mq(medium) {
+        border-radius: 0;
+        padding: $size-6 $size-4;
+        width: 100%;
+
+        &--wide {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+}
+
+.affirm-reflection {
+    color: $color-text-secondary;
+    margin: 0 auto $size-13;
+    max-width: 75rem;
+    padding: $size-10 $size-8;
+    text-align: left;
+    width: 100%;
+
+    & > div > span {
+        color: $color-text-default;
+        display: block;
+        margin-bottom: $size-3;
+    }
+
+    & h2 {
+        margin-bottom: $size-5;
+        text-align: left;
+    }
+
+    @include mq(medium) {
+        margin-bottom: $size-10;
+        padding: $size-8 $size-4;
+    }
+}
+

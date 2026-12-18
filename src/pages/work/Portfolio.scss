@@ -148,6 +148,12 @@
         @include mq(small) {
             width: 100%;
         }
+
+        &__picture {
+            display: block;
+            height: 100%;
+            width: 100%;
+        }
     }
 
     &__img {
@@ -158,6 +164,26 @@
         object-fit: cover;
         z-index: 1;
         transition: all 0.5s ease;
+    }
+
+    &__placeholder {
+        align-items: center;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: $border-radius-2;
+        bottom: $size-5;
+        display: flex;
+        height: 13rem;
+        justify-content: center;
+        left: $size-5;
+        position: absolute;
+        right: $size-5;
+        z-index: 1;
+
+        & span {
+            color: $card-color-default;
+            opacity: 0.55;
+            text-transform: uppercase;
+        }
     }
 
     &__text-card {

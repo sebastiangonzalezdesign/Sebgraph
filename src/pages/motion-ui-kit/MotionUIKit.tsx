@@ -603,7 +603,7 @@ const MotionUIKit: React.FC = () => {
                         className="motion-ui-kit__footer-tagline paragraph__100--regular"
                         variants={fadeUpVariants}
                     >
-                        Motion UI Kit — Free & Pro-ready motion components for
+                        Motion UI Kit: Free &amp; Pro-ready motion components for
                         React
                     </motion.p>
                     <motion.div

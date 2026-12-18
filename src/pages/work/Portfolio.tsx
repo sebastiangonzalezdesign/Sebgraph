@@ -25,6 +25,7 @@ interface PortfolioItem {
     order: number
     showProject: 'yes' | 'no'
     protected: 'yes' | 'no'
+    mobileImg?: string
 }
 
 const Portfolio = forwardRef<HTMLDivElement, {}>((props, ref) => {
@@ -210,16 +211,34 @@ const Portfolio = forwardRef<HTMLDivElement, {}>((props, ref) => {
                                     </div>
                                 </div>
                                 <div className="section-portfolio__img-container">
-                                    <img
-                                        className="section-portfolio__img"
-                                        src={d.img}
-                                        alt="Tech"
-                                        width={600}
-                                        height={360}
-                                        {...(i === 0
-                                            ? { fetchPriority: 'high' as any }
-                                            : { loading: 'lazy' })}
-                                    />
+                                    {d.img ? (
+                                        <picture className="section-portfolio__picture">
+                                            {d.mobileImg && (
+                                                <source
+                                                    media="(max-width:600px)"
+                                                    srcSet={d.mobileImg}
+                                                />
+                                            )}
+                                            <img
+                                                className="section-portfolio__img"
+                                                src={d.img}
+                                                alt={d.title}
+                                                width={600}
+                                                height={360}
+                                                {...(i === 0
+                                                    ? { fetchPriority: 'high' as any }
+                                                    : { loading: 'lazy' })}
+                                            />
+                                        </picture>
+                                    ) : (
+                                        <div
+                                            className="section-portfolio__placeholder"
+                                            role="img"
+                                            aria-label={`${d.title} project image coming soon`}
+                                        >
+                                            <span>Project image coming soon</span>
+                                        </div>
+                                    )}
                                 </div>
                             </Link>
                         ))}

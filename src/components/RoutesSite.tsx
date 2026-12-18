@@ -21,6 +21,7 @@ const AlephDS = lazy(() => import('../pages/projects/Aleph'))
 const HubDS = lazy(() => import('../pages/projects/Hub'))
 const Startoken = lazy(() => import('../pages/projects/Startoken'))
 const MUIK = lazy(() => import('../pages/projects/MUIK'))
+const Affirm = lazy(() => import('../pages/projects/Affirm'))
 
 const About = lazy(() => import('../pages/about/About'))
 const Work = lazy(() => import('../pages/work/Work'))
@@ -120,6 +121,7 @@ const RoutesSite = () => {
                         path="/projects/MUIK"
                         element={<Navigate to="/projects/MUIK" replace />}
                     />
+                    <Route path="/projects/affirm" element={<Affirm />} />
 
                     {/* Password-protected Hub Design System route */}
                     <Route

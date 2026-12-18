@@ -687,7 +687,7 @@ export const MUIK: ProjectContent[] = [
     {
         id: 7,
         key: 'MUIK',
-        headTitle: 'MUIK — Motion UI Kit',
+        headTitle: 'MUIK: Motion UI Kit',
         roleTitle: 'Role:',
         role: 'Design Systems · UI Design · Design Engineering',
         dateTitle: 'Date:',
@@ -765,5 +765,235 @@ export const MUIK: ProjectContent[] = [
 
         learnedContent2:
             'It reinforced something I find valuable about working between design and code: implementation is not only a final step. It can reveal better decisions about the system itself.',
+
+        heroCaption:
+            'A public React source library with real components, tokens, documentation, and validation infrastructure.',
+        tldrTitle:
+            'Independent work, not production work.',
+        tldrContent:
+            'MUIK demonstrates how I translate design-system principles into React components. My professional design-systems work remains separate evidence of experience in production environments.',
+        componentSectionLabel: 'Component architecture',
+        componentTitle: 'From motion exploration to reusable behavior',
+        componentContent:
+            'The central question changed from “How should this move?” to “How can this behavior stay predictable when someone else composes it?” Controlled and uncontrolled states, forwarded native attributes, clear callbacks, and compatibility exports became part of the design, not implementation details added later.',
+        componentCaption:
+            'Components are organized around reusable product needs, not isolated animation demos.',
+        tokensSectionLabel: 'Tokens and theming',
+        tokensTitle: 'One semantic contract across themes',
+        tokensContent1:
+            'Raw color scales feed semantic tokens for backgrounds, text, borders, surfaces, and feedback. Components consume those semantic names, so light and dark themes can change without replacing component logic.',
+        tokensContent2:
+            'Typography, spacing, radius, shadows, motion, and z-index use the same system-level approach. Compatibility aliases preserve older names while the canonical token contract evolves.',
+        lightThemeCaption: 'Light theme',
+        darkThemeCaption: 'Dark theme',
+        motionSectionLabel: 'Motion architecture',
+        motionTitle: 'Motion communicates state',
+        motionContent1:
+            'Shared duration and easing values make motion repeatable across routes, loading states, overlays, controls, and feedback. Decorative motion and essential interaction feedback are handled separately so reduced-motion preferences can remove movement without removing meaning.',
+        motionContent2:
+            'The source subscribes to runtime media-query changes rather than reading the preference only once.',
+        motionCaption:
+            'Duration and easing are exposed as interactive system values, not component-specific effects.',
+        a11ySectionLabel: 'Accessibility and interaction',
+        a11yTitle: 'Behavior is part of the component contract',
+        a11yContent:
+            'Modal and Drawer examples verify focus entry, containment, restoration, Escape dismissal, body scroll locking, and accessible naming. These checks support accessibility work but do not claim full WCAG conformance. Manual VoiceOver verification remains outstanding.',
+        modalCaption: 'Modal: focus containment and restoration.',
+        drawerCaption: 'Drawer: portal layering, navigation, and scroll locking.',
+        decisionsSectionLabel: 'Architecture',
+        decisionsTitle: 'Engineering decisions and trade-offs',
+        decisionsIntro:
+            'The goal was not to add technical surface area. Each decision solved a specific reuse, consistency, or interaction problem.',
+        stateTitle: 'Component state and APIs',
+        stateContent:
+            'Problem: consumers may need either internal state or application ownership. Approach: Checkbox and Toggle support controlled and uncontrolled patterns while forwarding native attributes. Why: the API stays flexible without requiring a separate interaction model.',
+        semanticTitle: 'Semantic tokens',
+        semanticContent:
+            'Problem: components break when a theme needs different raw values. Approach: primitives feed semantic mappings for intent such as text primary and surface. Why: light and dark themes can change without changing component logic.',
+        overlayTitle: 'Overlay architecture',
+        overlayContent:
+            'Problem: overlays can conflict in stacking order and keyboard behavior. Approach: Modal and Drawer use portals, explicit z-index layers, focus containment and restoration, Escape handling, and body-scroll locking. Why: nested or repeated patterns remain predictable.',
+        reducedTitle: 'Reduced motion',
+        reducedContent:
+            'Problem: motion can support understanding while still becoming uncomfortable. Approach: interaction motion combines Framer Motion with a live media-query subscription. Why: movement is reduced without removing state feedback, including when the preference changes during use.',
+        splittingTitle: 'Route-level code splitting',
+        splittingContent:
+            'Problem: documentation and examples made the first entry unnecessarily heavy. Approach: each documentation and example route is loaded independently with React.lazy. Why: visitors receive the shell quickly while route-specific code and styles load when needed.',
+        qualityTitle: 'Engineering quality',
+        qualityIntro:
+            'Validation focused on outcomes: component behavior, accessible interaction, compatibility, initial loading, and dependency risk.',
+        conclusionLabel: 'What I learned',
+        conclusionTitle: 'Moving from component appearance to system behavior',
+        conclusionContent1:
+            'MUIK helped me move beyond defining how components should look and behave, toward understanding how they are architected, implemented, tested, and maintained.',
+        conclusionContent2:
+            'It reinforced my interest in bridging design systems and frontend engineering, where design decisions become reusable, accessible, and functional interfaces.',
+        liveButton: 'Live MUIK demo',
+        sourceButton: 'View source',
+        roleTag1: 'Design systems',
+        roleTag2: 'React',
+        roleTag3: 'TypeScript',
+        roleTag4: 'SCSS',
+        roleTag5: 'Framer Motion',
+        roleTag6: 'Storybook',
+        roleTag7: 'Vitest',
+        qualityMetric1Value: '144',
+        qualityMetric1Text:
+            'Passing tests across component behavior, accessibility, themes, layering, compatibility, and motion.',
+        qualityMetric2Value: '−40.7%',
+        qualityMetric2Text:
+            'Lower initial JavaScript entry: 702,984 B to 416,610 B.',
+        qualityMetric3Value: '−51.9%',
+        qualityMetric3Text:
+            'Lower initial CSS entry: 274,525 B to 132,081 B.',
+        qualityMetric4Value: '0',
+        qualityMetric4Text:
+            'Reported production dependency vulnerabilities in the release candidate audit.',
+        qualityComparisonTitle: 'Initial-entry comparison',
+        qualityCaption:
+            'Route-level loading reduced the initial entry; route-specific assets load when required. These figures are not reductions to the combined size of all generated assets.',
+        qualityTableMeasurement: 'Measurement',
+        qualityTableBefore: 'Before',
+        qualityTableAfter: 'After',
+        qualityTableJavaScript: 'Initial JavaScript',
+        qualityTableCSS: 'Initial CSS',
+        qualityTableBeforeJS: '702,984 B',
+        qualityTableAfterJS: '416,610 B',
+        qualityTableBeforeCSS: '274,525 B',
+        qualityTableAfterCSS: '132,081 B',
+    },
+]
+
+export const Affirm: ProjectContent[] = [
+    {
+        id: 9,
+        key: 'affirm',
+        headTitle: 'Affirm: Design Systems & Engineering',
+        roleTitle: 'Role:',
+        role: 'Senior Design Systems Designer',
+        dateTitle: 'Focus:',
+        date: 'Design systems, interaction design, design engineering',
+        companyTitle: 'Company:',
+        company: 'Affirm',
+
+        subtitleResume: 'Design systems at scale',
+        titleResume: 'Context',
+        contentResume:
+            "I collaborated with Affirm's Design System team on the evolution of a production Design System. The work connected reusable component patterns, cross-platform interaction behavior, documentation, and design tooling.",
+        contentResume2:
+            'My contribution was primarily in Design Systems design and technical exploration: defining approaches, validating implementation decisions, improving workflows, and contributing selected code improvements.',
+
+        collaborationTitle: 'Production context, clearly separated.',
+        collaborationContent:
+            'The work below distinguishes implemented system updates from explorations and proposed improvements. Engineering and other system contributors remained responsible for platform implementation and library ownership.',
+
+        overviewLabel: 'Section 02: Overview',
+        overviewTitle: 'Designing the system, not only the interface',
+        overviewContent1:
+            'At Affirm, production Design System work connected more than visual consistency. Component architecture, interaction behavior, documentation, tooling, and implementation constraints all shaped the final experience.',
+        overviewContent2:
+            'My contribution combined Design Systems design, technical exploration, workflow improvements, implementation validation, and selected code improvements. I collaborated with engineering and system contributors, without owning every system or production implementation decision.',
+
+        rowLabel: 'Section 03: Component architecture',
+        rowTitle: 'Evolving Row without breaking existing implementations',
+        rowTitleLine1: 'Evolving Row',
+        rowTitleLine2: 'without breaking existing implementations',
+        rowContent1:
+            'The existing Row component needed to support increasingly complex content without losing the behavior and compatibility of current implementations. I audited its architecture, nested components, token dependencies, and usage before exploring changes.',
+        rowContent2:
+            'The exploration covered Standard, Stacked, and Transaction layouts, plus Hug Content, Wrap, and Truncate behavior. I also considered dedicated spacing tokens, nested Merchant Logo sizing, persistent selection, and the accessibility implications of selected states and contrast. These explorations informed component improvements, while localization and broader composition changes remained recommendations for further investigation.',
+
+        refreshLabel: 'Section 04: Interaction',
+        refreshTitle: 'Defining a consistent refresh mechanism',
+        refreshTitleLine1: 'Defining a',
+        refreshTitleLine2: 'consistent refresh mechanism',
+        refreshContent1:
+            'I led the design exploration for pull-to-refresh across iOS and Android, where native behavior, indicator placement, content movement, and motion conventions can differ. I audited existing patterns and compared an in-layout treatment below the top navigation with a top-overlay treatment that preserves content position.',
+        refreshContent2:
+            'The proposed standard used the top overlay approach and a shared state model: Resting → Pulling → Armed → Refreshing → Completion → Resting. I specified gesture thresholds, indicator behavior, safe areas, motion, and visual properties, and reused CircularLoader instead of introducing a new loading component. Several interaction values remained local implementation constants rather than global Design System tokens. I used Figma Make to create an interactive prototype exploring gesture behavior, progressive feedback, refresh states, and completion transitions. This helped communicate the intended interaction and evaluate the experience before implementation.',
+
+        merchantLabel: 'Section 05: Design tooling',
+        merchantTitle: 'Extending Merchant Autofill beyond flat component structures',
+        merchantTitleLine1: 'Extending Merchant Autofill',
+        merchantTitleLine2: 'beyond flat component structures',
+        merchantContent1:
+            'The existing plugin supported manually structured merchant cards, but it could not reliably identify reusable Merchant Logo components nested within Design System components.',
+        merchantContent2:
+            'I investigated the plugin and component hierarchy, then explored structural detection based on nested logo elements rather than outer-layer names. I contributed improvements to detection and workflows, including component modes, selection behavior, and missing or invalid merchant data. The exact merge status of individual changes should be confirmed.',
+        merchantContent3:
+            'I used Claude Code as an AI-assisted development partner to explore the existing codebase, implement improvements, and investigate debugging issues. I reviewed and refined the generated code, validated behavior directly in Figma, and contributed changes through a reviewable Git workflow. Technical work used Vanilla JavaScript, HTML, CSS, Node.js, and the Figma Plugin API.',
+
+        docsLabel: 'Section 06: Documentation',
+        docsTitle: 'Using documentation to expose system quality issues',
+        docsTitleLine1: 'Using documentation',
+        docsTitleLine2: 'to expose system quality issues',
+        docsMigrationLabel: '01: Supernova, Establishing a source of truth',
+        docsContent1:
+            'Migrating documentation from Notion to Supernova was more than a content transfer. Information was fragmented across Figma, Notion, token sources, code references, and legacy documentation, often with different terminology and structures.',
+        docsContent2:
+            'I contributed to the documentation information architecture and audited foundations and token collections. Comparing Figma variables, exports, code references, and existing documentation helped establish a source-of-truth approach and exposed outdated references, naming inconsistencies, token-quality issues, and governance gaps. I collaborated with engineering and library owners to prioritize corrections, while implementation ownership remained with them.',
+        docsPluginLabel: '02: Documentation plugin',
+        docsPluginTitle: 'Automating without guessing',
+        docsPluginContent1:
+            'A separate plugin was designed to extract structured information from selected Figma components and generate documentation-ready content. Its guiding principle was to extract what Figma knows, verify against implementation where possible, use legacy documentation as supporting context, and identify missing guidance rather than invent it.',
+        docsPluginContent2:
+            'My contribution included product direction and extraction architecture, the component extraction layer and data model, and extraction of anatomy, variants, and bound variables. I also structured the documentation output and built the reference layer for parsing legacy documentation. A second contributor owned usage recommendations and validation. The technical stack used Create Figma Plugin, Preact, and TypeScript.',
+        docsPluginStatus:
+            'Phase 1 extraction and formatting was completed end-to-end, with 59 legacy documentation files exported, parsed, and made available as a reference corpus. Phase 2 implementation cross-checking and conflict detection was scoped but had not started.',
+
+        explorationLabel: 'Section 07: Exploration',
+        explorationTitle: 'Motion and bottom navigation: Prototyping motion before implementation',
+        explorationTitleLine1: 'Motion and bottom navigation',
+        explorationTitleLine2: 'Prototyping motion before implementation',
+        explorationContent1:
+            'Using Figma Make, I explored bottom navigation interactions, component states, transitions, and motion behavior before implementation. The interactive prototypes made the intended behavior easier to evaluate and communicate.',
+        explorationContent2:
+            'This was a supporting interaction exploration, not a confirmed production implementation or release.',
+
+        collaborationSectionLabel: 'Section 08: Collaboration',
+        collaborationSectionTitle: 'Validation, discussion, and shared ownership',
+        collaborationCard1Title: 'Design-to-code discussions',
+        collaborationCard1Content:
+            'I discussed design requirements and implementation constraints, reviewed GitHub pull requests, and inspected component structure, properties, and token usage.',
+        collaborationCard2Title: 'Implementation validation',
+        collaborationCard2Content:
+            'I used iOS and Android simulators to validate behavior and compare platform differences. This was implementation validation, not ownership of the entire frontend implementation.',
+        collaborationCard3Title: 'Cross-team resolution',
+        collaborationCard3Content:
+            'I worked with engineers and Design System contributors to clarify specifications, resolve issues, and refine component behavior. Direct code contributions were separate, focused contributions.',
+
+        reflectionLabel: 'Section 09: Reflection',
+        reflectionTitle: 'Components are decisions, not only interfaces',
+        reflectionContent:
+            'Working within a production Design System changed how I evaluate design work. A component combines structure, behavior, accessibility, technical constraints, implementation, documentation, and long-term maintainability. This experience continues to shape my approach to Design Engineering and design-to-code collaboration without positioning me as a professional frontend engineer.',
+        roleTag1: 'Design systems',
+        roleTag2: 'Interaction design',
+        roleTag3: 'Documentation',
+        roleTag4: 'Figma tooling',
+        roleTag5: 'Design engineering',
+        roleTag6: 'Cross-platform',
+        overviewMediaLabel: 'Affirm system overview',
+        overviewMediaDescription:
+            'Reserved for an overview of component and documentation work',
+        overviewPlaceholderLabel: 'Affirm project overview',
+        overviewPlaceholderDescription: 'Project overview image or video',
+        rowMediaLabel: 'Row component architecture',
+        rowMediaDescription:
+            'Component explorations, architecture comparisons, or before-and-after examples',
+        refreshMediaLabel: 'Pull-to-refresh prototype',
+        refreshMediaDescription:
+            'Figma Make prototype demonstrating states and interaction behavior',
+        merchantMediaLabel: 'Merchant Autofill plugin',
+        merchantMediaDescription:
+            'Screen recording demonstrating the workflow',
+        supernovaMediaLabel: 'Supernova documentation',
+        supernovaMediaDescription: 'Documentation screenshot',
+        tokenAuditMediaLabel: 'Foundation token audit',
+        tokenAuditMediaDescription:
+            'Foundation token audit, source comparison, or documentation-plugin evidence',
+        bottomNavMediaLabel: 'Bottom navigation prototype',
+        bottomNavMediaDescription:
+            'Figma Make prototype showing interaction and motion concepts',
+        thankYou: 'Thank you',
     },
 ]

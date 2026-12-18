@@ -52,7 +52,7 @@ const CV = () => {
             <main className="container-cv">
                 {/* Page-level H1 for accessibility (visually hidden) */}
                 <h1 className="sr-only">
-                    Curriculum Vitae — Sebastian González
+                    Curriculum Vitae: Sebastian González
                 </h1>
                 <motion.section
                     className="profile-cv"
@@ -130,7 +130,7 @@ const CV = () => {
                             Selected Project
                         </span>
                         <h3 className="heading__300--bold featured-project-cv__title">
-                            Startoken — Design Token Pipeline System
+                            Startoken: Design Token Pipeline System
                         </h3>
                         <p className="paragraph__100--medium featured-project-cv__description">
                             Design token and front-end system that transforms

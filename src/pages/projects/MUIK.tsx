@@ -62,9 +62,7 @@ const MUIK = () => {
                                 alt="MUIK home page showing the React component library, token system, motion examples, and documentation"
                             />
                             <figcaption className="paragraph__200--regular">
-                                A public React source library with real
-                                components, tokens, documentation, and
-                                validation infrastructure.
+                                {dataPortfolio.heroCaption}
                             </figcaption>
                         </figure>
                     </div>
@@ -94,28 +92,18 @@ const MUIK = () => {
                             className="modal__role-tags"
                             aria-label="Project disciplines and technologies"
                         >
-                            <span className="modal__role-tag">
-                                Design systems
-                            </span>
-                            <span className="modal__role-tag">React</span>
-                            <span className="modal__role-tag">TypeScript</span>
-                            <span className="modal__role-tag">SCSS</span>
-                            <span className="modal__role-tag">
-                                Framer Motion
-                            </span>
-                            <span className="modal__role-tag">Storybook</span>
-                            <span className="modal__role-tag">Vitest</span>
+                            <span className="modal__role-tag">{dataPortfolio.roleTag1}</span>
+                            <span className="modal__role-tag">{dataPortfolio.roleTag2}</span>
+                            <span className="modal__role-tag">{dataPortfolio.roleTag3}</span>
+                            <span className="modal__role-tag">{dataPortfolio.roleTag4}</span>
+                            <span className="modal__role-tag">{dataPortfolio.roleTag5}</span>
+                            <span className="modal__role-tag">{dataPortfolio.roleTag6}</span>
+                            <span className="modal__role-tag">{dataPortfolio.roleTag7}</span>
                         </div>
                         <div className="modal__collaboration-callout">
                             <p className="paragraph__200--medium">
-                                <strong>
-                                    Independent work, not production work.
-                                </strong>{' '}
-                                MUIK demonstrates how I translate design-system
-                                principles into React components. My
-                                professional design-systems work remains
-                                separate evidence of experience in production
-                                environments.
+                                <strong>{dataPortfolio.tldrTitle}</strong>{' '}
+                                {dataPortfolio.tldrContent}
                             </p>
                         </div>
                     </section>
@@ -123,22 +111,16 @@ const MUIK = () => {
                     <section className="muik-story-section">
                         <div className="muik-story-section__copy">
                             <span className="paragraph__300--medium">
-                                Component architecture
+                                {dataPortfolio.componentSectionLabel}
                             </span>
                             <h2 className="display__100--bold modal__title">
-                                From motion exploration to reusable behavior
+                                {dataPortfolio.componentTitle}
                             </h2>
                             <p className="paragraph__100--medium modal__paragraph">
                                 {dataPortfolio.implementationContent}
                             </p>
                             <p className="paragraph__100--medium modal__paragraph">
-                                The central question changed from “How should
-                                this move?” to “How can this behavior stay
-                                predictable when someone else composes it?”
-                                Controlled and uncontrolled states, forwarded
-                                native attributes, clear callbacks, and
-                                compatibility exports became part of the
-                                design—not implementation details added later.
+                                {dataPortfolio.componentContent}
                             </p>
                         </div>
                         <figure className="muik-story-section__visual">
@@ -150,8 +132,7 @@ const MUIK = () => {
                                 alt="MUIK component catalog showing exported form, display, navigation, and feedback components"
                             />
                             <figcaption className="paragraph__200--regular">
-                                Components are organized around reusable product
-                                needs, not isolated animation demos.
+                                {dataPortfolio.componentCaption}
                             </figcaption>
                         </figure>
                     </section>
@@ -159,23 +140,16 @@ const MUIK = () => {
                     <section className="muik-story-section muik-story-section--reverse">
                         <div className="muik-story-section__copy">
                             <span className="paragraph__300--medium">
-                                Tokens and theming
+                                {dataPortfolio.tokensSectionLabel}
                             </span>
                             <h2 className="display__100--bold modal__title">
-                                One semantic contract across themes
+                                {dataPortfolio.tokensTitle}
                             </h2>
                             <p className="paragraph__100--medium modal__paragraph">
-                                Raw color scales feed semantic tokens for
-                                backgrounds, text, borders, surfaces, and
-                                feedback. Components consume those semantic
-                                names, so light and dark themes can change
-                                without replacing component logic.
+                                {dataPortfolio.tokensContent1}
                             </p>
                             <p className="paragraph__100--medium modal__paragraph">
-                                Typography, spacing, radius, shadows, motion,
-                                and z-index use the same system-level approach.
-                                Compatibility aliases preserve older names while
-                                the canonical token contract evolves.
+                                {dataPortfolio.tokensContent2}
                             </p>
                         </div>
                         <div className="muik-story-section__visual">
@@ -189,7 +163,7 @@ const MUIK = () => {
                                         alt="MUIK token explorer in the light theme"
                                     />
                                     <figcaption className="paragraph__200--regular">
-                                        Light theme
+                                        {dataPortfolio.lightThemeCaption}
                                     </figcaption>
                                 </figure>
                                 <figure>
@@ -201,7 +175,7 @@ const MUIK = () => {
                                         alt="MUIK token explorer in the dark theme"
                                     />
                                     <figcaption className="paragraph__200--regular">
-                                        Dark theme
+                                        {dataPortfolio.darkThemeCaption}
                                     </figcaption>
                                 </figure>
                             </div>
@@ -211,23 +185,16 @@ const MUIK = () => {
                     <section className="muik-motion-band">
                         <div className="muik-motion-band__content">
                             <span className="paragraph__300--medium">
-                                Motion architecture
+                                {dataPortfolio.motionSectionLabel}
                             </span>
                             <h2 className="display__100--bold modal__title">
-                                Motion communicates state
+                                {dataPortfolio.motionTitle}
                             </h2>
                             <p className="paragraph__100--medium modal__paragraph">
-                                Shared duration and easing values make motion
-                                repeatable across routes, loading states,
-                                overlays, controls, and feedback. Decorative
-                                motion and essential interaction feedback are
-                                handled separately so reduced-motion preferences
-                                can remove movement without removing meaning.
+                                {dataPortfolio.motionContent1}
                             </p>
                             <p className="paragraph__200--regular">
-                                The source subscribes to runtime media-query
-                                changes rather than reading the preference only
-                                once.
+                                {dataPortfolio.motionContent2}
                             </p>
                         </div>
                         <figure>
@@ -239,8 +206,7 @@ const MUIK = () => {
                                 alt="MUIK motion token examples showing implemented duration and easing patterns"
                             />
                             <figcaption className="paragraph__200--regular">
-                                Duration and easing are exposed as interactive
-                                system values, not component-specific effects.
+                                {dataPortfolio.motionCaption}
                             </figcaption>
                         </figure>
                     </section>
@@ -248,21 +214,16 @@ const MUIK = () => {
                     <section className="muik-a11y-section">
                         <div className="muik-a11y-section__intro">
                             <span className="paragraph__300--medium">
-                                Accessibility and interaction
+                                {dataPortfolio.a11ySectionLabel}
                             </span>
                             <h2 className="display__100--bold modal__title">
-                                Behavior is part of the component contract
+                                {dataPortfolio.a11yTitle}
                             </h2>
                             <p className="paragraph__100--medium modal__paragraph">
                                 {dataPortfolio.accessibilityContent}
                             </p>
                             <p className="paragraph__100--medium modal__paragraph">
-                                Modal and Drawer examples verify focus entry,
-                                containment, restoration, Escape dismissal, body
-                                scroll locking, and accessible naming. These
-                                checks support accessibility work but do not
-                                claim full WCAG conformance. Manual VoiceOver
-                                verification remains outstanding.
+                                {dataPortfolio.a11yContent}
                             </p>
                         </div>
                         <div className="muik-a11y-section__evidence">
@@ -275,7 +236,7 @@ const MUIK = () => {
                                     alt="Open MUIK modal with a named dialog, visible actions, focus guidance, and dismissal controls"
                                 />
                                 <figcaption className="paragraph__200--regular">
-                                    Modal: focus containment and restoration.
+                                    {dataPortfolio.modalCaption}
                                 </figcaption>
                             </figure>
                             <figure>
@@ -287,8 +248,7 @@ const MUIK = () => {
                                     alt="Open MUIK navigation drawer with portal content and keyboard-accessible actions"
                                 />
                                 <figcaption className="paragraph__200--regular">
-                                    Drawer: portal layering, navigation, and
-                                    scroll locking.
+                                    {dataPortfolio.drawerCaption}
                                 </figcaption>
                             </figure>
                         </div>
@@ -297,31 +257,22 @@ const MUIK = () => {
                     <section className="muik-decisions">
                         <div className="muik-decisions__intro">
                             <span className="paragraph__300--medium">
-                                Architecture
+                                {dataPortfolio.decisionsSectionLabel}
                             </span>
                             <h2 className="display__100--bold modal__title">
-                                Engineering decisions and trade-offs
+                                {dataPortfolio.decisionsTitle}
                             </h2>
                             <p className="paragraph__100--medium modal__paragraph">
-                                The goal was not to add technical surface area.
-                                Each decision solved a specific reuse,
-                                consistency, or interaction problem.
+                                {dataPortfolio.decisionsIntro}
                             </p>
                         </div>
                         <div className="muik-decisions__grid">
                             <article>
                                 <h3 className="heading__300--bold">
-                                    Component state and APIs
+                                    {dataPortfolio.stateTitle}
                                 </h3>
                                 <p className="paragraph__100--regular">
-                                    <strong>Problem:</strong> consumers may need
-                                    either internal state or application
-                                    ownership. <strong>Approach:</strong>{' '}
-                                    Checkbox and Toggle support controlled and
-                                    uncontrolled patterns while forwarding
-                                    native attributes. <strong>Why:</strong> the
-                                    API stays flexible without requiring a
-                                    separate interaction model.
+                                    {dataPortfolio.stateContent}
                                 </p>
                                 <pre aria-label="Controlled and uncontrolled checkbox state">
                                     <code>
@@ -333,16 +284,10 @@ const MUIK = () => {
                             </article>
                             <article>
                                 <h3 className="heading__300--bold">
-                                    Semantic tokens
+                                    {dataPortfolio.semanticTitle}
                                 </h3>
                                 <p className="paragraph__100--regular">
-                                    <strong>Problem:</strong> components break
-                                    when a theme needs different raw values.{' '}
-                                    <strong>Approach:</strong> primitives feed
-                                    semantic mappings for intent such as text
-                                    primary and surface. <strong>Why:</strong>{' '}
-                                    light and dark themes can change without
-                                    changing component logic.
+                                    {dataPortfolio.semanticContent}
                                 </p>
                                 <pre aria-label="Semantic theme mapping">
                                     <code>
@@ -354,32 +299,18 @@ const MUIK = () => {
                             </article>
                             <article>
                                 <h3 className="heading__300--bold">
-                                    Overlay architecture
+                                    {dataPortfolio.overlayTitle}
                                 </h3>
                                 <p className="paragraph__100--regular">
-                                    <strong>Problem:</strong> overlays can
-                                    conflict in stacking order and keyboard
-                                    behavior. <strong>Approach:</strong> Modal
-                                    and Drawer use portals, explicit z-index
-                                    layers, focus containment and restoration,
-                                    Escape handling, and body-scroll locking.{' '}
-                                    <strong>Why:</strong> nested or repeated
-                                    patterns remain predictable.
+                                    {dataPortfolio.overlayContent}
                                 </p>
                             </article>
                             <article>
                                 <h3 className="heading__300--bold">
-                                    Reduced motion
+                                    {dataPortfolio.reducedTitle}
                                 </h3>
                                 <p className="paragraph__100--regular">
-                                    <strong>Problem:</strong> motion can support
-                                    understanding while still becoming
-                                    uncomfortable. <strong>Approach:</strong>{' '}
-                                    interaction motion combines Framer Motion
-                                    with a live media-query subscription.{' '}
-                                    <strong>Why:</strong> movement is reduced
-                                    without removing state feedback, including
-                                    when the preference changes during use.
+                                    {dataPortfolio.reducedContent}
                                 </p>
                                 <pre aria-label="Runtime reduced-motion preference">
                                     <code>
@@ -391,17 +322,10 @@ const MUIK = () => {
                             </article>
                             <article>
                                 <h3 className="heading__300--bold">
-                                    Route-level code splitting
+                                    {dataPortfolio.splittingTitle}
                                 </h3>
                                 <p className="paragraph__100--regular">
-                                    <strong>Problem:</strong> documentation and
-                                    examples made the first entry unnecessarily
-                                    heavy. <strong>Approach:</strong> each
-                                    documentation and example route is loaded
-                                    independently with React.lazy.{' '}
-                                    <strong>Why:</strong> visitors receive the
-                                    shell quickly while route-specific code and
-                                    styles load when needed.
+                                    {dataPortfolio.splittingContent}
                                 </p>
                                 <pre aria-label="Lazy-loaded documentation route">
                                     <code>
@@ -417,12 +341,10 @@ const MUIK = () => {
                     <section className="modal__define__box muik-quality">
                         <article className="modal__main-text-box">
                             <h2 className="display__100--bold modal__title">
-                                Engineering quality
+                                {dataPortfolio.qualityTitle}
                             </h2>
                             <p className="paragraph__100--medium modal__paragraph">
-                                Validation focused on outcomes: component
-                                behavior, accessible interaction, compatibility,
-                                initial loading, and dependency risk.
+                                {dataPortfolio.qualityIntro}
                             </p>
                         </article>
 
@@ -431,66 +353,56 @@ const MUIK = () => {
                             aria-label="Verified engineering metrics"
                         >
                             <div className="muik-quality__metric">
-                                <dt className="heading__300--bold">144</dt>
+                                <dt className="heading__300--bold">{dataPortfolio.qualityMetric1Value}</dt>
                                 <dd className="paragraph__200--regular">
-                                    Passing tests across component behavior,
-                                    accessibility, themes, layering,
-                                    compatibility, and motion.
+                                    {dataPortfolio.qualityMetric1Text}
                                 </dd>
                             </div>
                             <div className="muik-quality__metric">
-                                <dt className="heading__300--bold">−40.7%</dt>
+                                <dt className="heading__300--bold">{dataPortfolio.qualityMetric2Value}</dt>
                                 <dd className="paragraph__200--regular">
-                                    Lower initial JavaScript entry: 702,984 B to
-                                    416,610 B.
+                                    {dataPortfolio.qualityMetric2Text}
                                 </dd>
                             </div>
                             <div className="muik-quality__metric">
-                                <dt className="heading__300--bold">−51.9%</dt>
+                                <dt className="heading__300--bold">{dataPortfolio.qualityMetric3Value}</dt>
                                 <dd className="paragraph__200--regular">
-                                    Lower initial CSS entry: 274,525 B to
-                                    132,081 B.
+                                    {dataPortfolio.qualityMetric3Text}
                                 </dd>
                             </div>
                             <div className="muik-quality__metric">
-                                <dt className="heading__300--bold">0</dt>
+                                <dt className="heading__300--bold">{dataPortfolio.qualityMetric4Value}</dt>
                                 <dd className="paragraph__200--regular">
-                                    Reported production dependency
-                                    vulnerabilities in the release candidate
-                                    audit.
+                                    {dataPortfolio.qualityMetric4Text}
                                 </dd>
                             </div>
                         </dl>
 
                         <div className="muik-quality__comparison">
                             <h3 className="heading__300--bold">
-                                Initial-entry comparison
+                                {dataPortfolio.qualityComparisonTitle}
                             </h3>
                             <table>
                                 <caption className="paragraph__200--regular">
-                                    Route-level loading reduced the initial
-                                    entry; route-specific assets load when
-                                    required. These figures are not reductions
-                                    to the combined size of all generated
-                                    assets.
+                                    {dataPortfolio.qualityCaption}
                                 </caption>
                                 <thead>
                                     <tr>
-                                        <th scope="col">Measurement</th>
-                                        <th scope="col">Before</th>
-                                        <th scope="col">After</th>
+                                        <th scope="col">{dataPortfolio.qualityTableMeasurement}</th>
+                                        <th scope="col">{dataPortfolio.qualityTableBefore}</th>
+                                        <th scope="col">{dataPortfolio.qualityTableAfter}</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <th scope="row">Initial JavaScript</th>
-                                        <td>702,984 B</td>
-                                        <td>416,610 B</td>
+                                        <th scope="row">{dataPortfolio.qualityTableJavaScript}</th>
+                                        <td>{dataPortfolio.qualityTableBeforeJS}</td>
+                                        <td>{dataPortfolio.qualityTableAfterJS}</td>
                                     </tr>
                                     <tr>
-                                        <th scope="row">Initial CSS</th>
-                                        <td>274,525 B</td>
-                                        <td>132,081 B</td>
+                                        <th scope="row">{dataPortfolio.qualityTableCSS}</th>
+                                        <td>{dataPortfolio.qualityTableBeforeCSS}</td>
+                                        <td>{dataPortfolio.qualityTableAfterCSS}</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -500,23 +412,16 @@ const MUIK = () => {
                     <section className="muik-conclusion">
                         <div>
                             <span className="paragraph__300--medium">
-                                What I learned
+                                {dataPortfolio.conclusionLabel}
                             </span>
                             <h2 className="display__100--bold modal__title">
-                                Moving from component appearance to system
-                                behavior
+                                {dataPortfolio.conclusionTitle}
                             </h2>
                             <p className="paragraph__100--medium modal__paragraph">
-                                MUIK helped me move beyond defining how
-                                components should look and behave, toward
-                                understanding how they are architected,
-                                implemented, tested, and maintained.
+                                {dataPortfolio.conclusionContent1}
                             </p>
                             <p className="paragraph__100--medium modal__paragraph">
-                                It reinforced my interest in bridging design
-                                systems and frontend engineering, where design
-                                decisions become reusable, accessible, and
-                                functional interfaces.
+                                {dataPortfolio.conclusionContent2}
                             </p>
                         </div>
                         <div className="modal__button-group">
@@ -528,7 +433,7 @@ const MUIK = () => {
                                 aria-label="Visit the live MUIK project (opens in a new tab)"
                                 iconRight={<ArrowTopRightOnSquareIcon />}
                             >
-                                Live MUIK demo
+                                {dataPortfolio.liveButton}
                             </Button>
                             <Button
                                 className="modal__button-project"
@@ -538,7 +443,7 @@ const MUIK = () => {
                                 aria-label="View the MUIK source repository on GitHub (opens in a new tab)"
                                 iconRight={<ArrowTopRightOnSquareIcon />}
                             >
-                                View source
+                                {dataPortfolio.sourceButton}
                             </Button>
                         </div>
                     </section>

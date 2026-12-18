@@ -73,7 +73,7 @@ const About = () => {
             </Helmet>
 
             <main className="container-about">
-                {/* (summary removed — content appears in contact block below) */}
+                {/* (summary removed; content appears in contact block below) */}
 
                 <section
                     className="hero-about"

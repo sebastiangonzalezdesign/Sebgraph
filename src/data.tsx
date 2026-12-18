@@ -11,10 +11,26 @@ export type PortfolioItem = {
     order: number
     protected: 'yes' | 'no'
     showProject: 'yes' | 'no'
+    mobileImg?: string
 }
 
 // Data for Thumbnails
 export const allPortfolio: PortfolioItem[] = [
+    {
+        id: '9',
+        key: 'affirm',
+        title: 'Affirm: Design Systems & Engineering',
+        category: 'Professional',
+        type: 'Design Systems',
+        tags: ['Components', 'Interaction', 'Design Engineering'],
+        img: '/images/thumbnails/thumbnail-Affirm.webp',
+        mobileImg:
+            '/images/thumbnails/thumbnail-affirm-mobile.webp',
+        bgClass: 'card-background-affirm',
+        order: 1,
+        protected: 'no',
+        showProject: 'yes',
+    },
     {
         id: '8',
         key: 'MUIK',
@@ -31,7 +47,7 @@ export const allPortfolio: PortfolioItem[] = [
     {
         id: '7',
         key: 'startoken',
-        title: 'Startoken — Design Token Pipeline (Figma → Code)',
+        title: 'Startoken: Design Token Pipeline (Figma → Code)',
         category: 'Personal Product',
         type: 'Design Systems',
         tags: ['Design Tokens', 'Figma', 'React', 'TypeScript'],
@@ -183,7 +199,7 @@ export const codePortfolio: PortfolioItem[] = [
     {
         id: '7',
         key: 'startoken',
-        title: 'Startoken — Design Token Pipeline (Figma → Code)',
+        title: 'Startoken: Design Token Pipeline (Figma → Code)',
         category: 'Personal Product',
         type: 'Design Systems',
         tags: ['Design Tokens', 'Figma', 'React', 'TypeScript'],
@@ -210,6 +226,21 @@ export const codePortfolio: PortfolioItem[] = [
 
 export const dsPortfolio: PortfolioItem[] = [
     {
+        id: '9',
+        key: 'affirm',
+        title: 'Affirm: Design Systems & Engineering',
+        category: 'Professional',
+        type: 'Design Systems',
+        tags: ['Components', 'Interaction', 'Design Engineering'],
+        img: '/images/thumbnails/thumbnail-Affirm.webp',
+        mobileImg:
+            '/images/thumbnails/thumbnail-affirm-mobile.webp',
+        bgClass: 'card-background-affirm',
+        order: 1,
+        protected: 'no',
+        showProject: 'yes',
+    },
+    {
         id: '8',
         key: 'MUIK',
         title: 'Motion UI Kit',
@@ -225,7 +256,7 @@ export const dsPortfolio: PortfolioItem[] = [
     {
         id: '7',
         key: 'startoken',
-        title: 'Startoken — Design Token Pipeline (Figma → Code)',
+        title: 'Startoken: Design Token Pipeline (Figma → Code)',
         category: 'Personal Product',
         type: 'Design Systems',
         tags: ['Design Tokens', 'Figma', 'React', 'TypeScript'],

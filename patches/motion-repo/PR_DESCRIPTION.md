@@ -28,7 +28,7 @@ Search Console:
 Notes & suggestions:
 
 -   Use absolute canonical URLs per page. For documentation pages, canonicalize to the subdomain URL (not your main portfolio).
--   Add an internal footer link on the subdomain back to your portfolio (e.g., "Part of Sebastian González portfolio — sebastiangonzalez.design") to signal ownership.
+-   Add an internal footer link on the subdomain back to your portfolio (e.g., "Part of Sebastian González portfolio: sebastiangonzalez.design") to signal ownership.
 -   If you generate sitemaps programmatically, automate pushing `sitemap.xml` to the public directory at build time.
 
 If you want, I can:
