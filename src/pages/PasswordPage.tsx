@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react'
 import { trackPageView, trackEvent } from '../services/analytics'
 import { useNavigate } from 'react-router-dom'
 import { functions } from '../../firebase' // Import your firebase config
-import { httpsCallable, Functions } from 'firebase/functions'
+import { httpsCallable } from 'firebase/functions'
 import './PasswordPage.scss'
 import Hub from './projects/Hub'
 import BackButton from '../components/BackButton'
@@ -76,7 +76,10 @@ const PasswordPage = () => {
 
         try {
             // Use the callable function (better for Firebase)
-            const verifyPassword = httpsCallable(functions, 'verifyPassword')
+            const verifyPassword = httpsCallable<
+                { password: string },
+                VerifyPasswordResponse
+            >(functions, 'verifyPassword')
             if (import.meta.env.DEV) {
                 console.log('[PasswordPage] Calling verifyPassword function...')
             }
@@ -89,8 +92,7 @@ const PasswordPage = () => {
                     result.data.success
                 )
             }
-            const { success, token, error } =
-                result.data as VerifyPasswordResponse
+            const { success, token, error } = result.data
 
             if (success && token) {
                 // Store JWT token in localStorage
