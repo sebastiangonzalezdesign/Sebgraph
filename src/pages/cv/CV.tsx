@@ -128,17 +128,21 @@ const CV = () => {
                             Selected Project
                         </span>
                         <h3 className="heading__300--bold featured-project-cv__title">
-                            Startoken: Design Token Pipeline System
+                            MUIK: Motion UI Kit
                         </h3>
                         <p className="paragraph__100--medium featured-project-cv__description">
-                            TypeScript-based design token tool exploring naming
-                            conventions, normalization, alias resolution and
-                            validation. The published Figma plugin supports
-                            design-token workflows and consistency between design
-                            and implementation.
+                            An independent React and TypeScript component library
+                            exploring reusable UI architecture, Design System
+                            foundations, interaction patterns and accessible
+                            motion. It includes configurable components,
+                            semantic tokens, theme mappings, keyboard navigation,
+                            focus management and reduced-motion support.
+                            It includes 144 passing component and accessibility
+                            tests, with route-level optimizations that reduced
+                            initial JavaScript by 40.7% and CSS by 51.9%.
                         </p>
                         <a
-                            href="/projects/startoken"
+                            href="/projects/MUIK"
                             onClick={() =>
                                 trackEvent({
                                     action: 'View Featured Project from CV',
@@ -302,14 +306,9 @@ const CV = () => {
                                     and small systems for digital products.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Coordinated with UX teams to translate
-                                    research insights into product interfaces and
-                                    component patterns.
-                                </li>
-                                <li className="paragraph__100--regular experience-cv__item">
-                                    Established an efficient communication
-                                    process with the development team to support
-                                    consistent component and interface
+                                    Collaborated with UX and development teams to
+                                    translate research insights into consistent
+                                    interfaces and coordinate component
                                     implementation.
                                 </li>
                             </ul>
@@ -341,7 +340,7 @@ const CV = () => {
                         </h2>
                         <div className="education-cv__course">
                             <h3 className="heading__300--bold education-cv__course-name">
-                                Meta Front-End Developer
+                                Meta Front-End Developer Professional Certificate
                             </h3>
                             <p className="paragraph__200--medium education-cv__university course-description">
                                 Front-end development fundamentals covering
