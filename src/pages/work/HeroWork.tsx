@@ -5,7 +5,6 @@ import Spinner from '../../components/Spinner'
 import ThemeContext from '../../context/ThemeContext'
 import React from 'react'
 import { Button } from '../../components/Button'
-import Cv from '../../documents/cv-sebastian-gonzalez.pdf'
 const Hero = lazy(() => import('../../components/Hero'))
 import { motion } from 'framer-motion'
 import { trackEvent } from '../../services/analytics'
@@ -67,7 +66,7 @@ const HeroWork = () => {
                             stiffness: 45,
                         }}
                     >
-                        I’m a Design Systems Designer with 5+ years of
+                        I’m a Design Systems Designer with 7+ years of
                         experience combining visual and interaction design with
                         scalable interfaces, components and design foundations.
                         My work spans UX/UI, accessibility and design systems,
@@ -114,9 +113,8 @@ const HeroWork = () => {
                         </Button>
                     </a>
                     <a
-                        href={Cv}
-                        rel="noreferrer"
-                        download=""
+                        href="/cv-sebastian-gonzalez.pdf"
+                        download="cv-sebastian-gonzalez.pdf"
                         aria-label="Download Sebastian Gonzalez CV"
                     >
                         <Button

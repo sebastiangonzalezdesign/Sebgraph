@@ -8,7 +8,6 @@ import Soccer from '../../img/soccer.svg'
 import Ride from '../../img/ride-bike.svg'
 import Paint from '../../img/paint.svg'
 import Cook from '../../img/cook.svg'
-import Cv from '../../documents/cv-sebastian-gonzalez.pdf'
 import Skills from '../../img/skills-icon.svg'
 import { motion } from 'framer-motion'
 import '../../styles/ConfigStyles/utilities/_index.scss'
@@ -75,15 +74,14 @@ const CV = () => {
                         <h2 className="heading__100--bold subtitle">Profile</h2>
                         {/* Short summary before profile for quick readability */}
                         <p className="paragraph__100--medium cv-summary">
-                            UI/Visual Designer with 5+ years of experience
-                            focused on Design Systems, scalable interfaces and
-                            product experiences. I combine strong visual design
-                            with systems thinking, accessibility and frontend
-                            collaboration. My work connects design foundations,
-                            components and tokens with implementation workflows,
-                            while my personal projects continue to deepen my
-                            experience with React, TypeScript and design-to-code
-                            workflows.
+                            Product and Design Systems Designer with 7+ years
+                            of experience shaping digital product interfaces,
+                            shared UI foundations and component libraries across
+                            web and mobile. I combine visual and interaction
+                            design with systems thinking, accessibility and
+                            engineering collaboration, supported by independent
+                            React and TypeScript projects that explore
+                            design-to-code workflows and design tooling.
                         </p>
 
                         {/* Crosslink to portfolio */}
@@ -133,12 +131,11 @@ const CV = () => {
                             Startoken: Design Token Pipeline System
                         </h3>
                         <p className="paragraph__100--medium featured-project-cv__description">
-                            Design token and front-end system that transforms
-                            Figma variables into production-ready CSS variables.
-                            Includes a custom TypeScript engine for
-                            normalization, alias resolution and multi-theme
-                            output, along with a Figma plugin for real-time
-                            synchronization.
+                            TypeScript-based design token tool exploring naming
+                            conventions, normalization, alias resolution and
+                            validation. The published Figma plugin supports
+                            design-token workflows and consistency between design
+                            and implementation.
                         </p>
                         <a
                             href="/projects/startoken"
@@ -186,41 +183,46 @@ const CV = () => {
                         <div className="experience-cv__experience-container">
                             <div className="experience-cv__head-container">
                                 <h3 className="heading__300--bold">
-                                    Design System Designer
+                                    Sr Design System Designer
                                 </h3>
                                 <span className="paragraph__300--medium">
-                                    BlueCloud (Affirm) | Remote | December 2025
-                                    - Present
+                                    BlueCloud (Client: Affirm) | Bogotá | December
+                                    2025 - December 2026
                                 </span>
                             </div>
 
                             <ul className="experience-cv__items paragraph">
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Contributed to the evolution of a scalable
-                                    Design System used across product teams,
-                                    supporting foundations, components and
-                                    system consistency.
+                                    Contributed to the evolution of a
+                                    cross-platform Design System, supporting
+                                    foundation updates, motion-token structure,
+                                    and migration to an updated color palette.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Collaborated with frontend engineers to
-                                    align design components, tokens and
-                                    implementation workflows across product
-                                    teams.
+                                    Helped evolve complex components, including
+                                    Row, contributing scalable variant strategies,
+                                    new layout patterns, and deprecation of legacy
+                                    variants.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Supported the integration of design tokens
-                                    and component patterns into production
-                                    workflows, helping maintain consistency
-                                    between design and implementation.
+                                    Supported consolidation of documentation from
+                                    Notion into Supernova, collaborating with
+                                    developers on information architecture,
+                                    component specifications, token references,
+                                    and visual QA.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Improved Design System documentation and
-                                    patterns to make system guidance clearer and
-                                    easier to use.
+                                    Collaborated with engineering to validate
+                                    component implementations through GitHub pull
+                                    request reviews, code inspection, and iOS and
+                                    Android simulator checks.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Supported accessibility considerations
-                                    across components and product experiences.
+                                    Extended an internal Figma plugin using JavaScript,
+                                    HTML, CSS, and Node.js for automated logo
+                                    population. Contributed changes through a Git
+                                    branching and peer-review workflow that were
+                                    approved and merged by the plugin owner.
                                 </li>
                             </ul>
                         </div>
@@ -239,33 +241,35 @@ const CV = () => {
 
                             <ul className="experience-cv__items paragraph">
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Designed and scaled UI components within
-                                    design systems for mobile and web platforms,
-                                    enhancing cross-product consistency.
+                                    Established design foundations and shared
+                                    component libraries for mobile and web
+                                    experiences, addressing platform
+                                    inconsistencies.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Aligned design token strategies with
-                                    engineering workflows, bridging Figma design
-                                    specifications to production component
-                                    implementation across multiple product
-                                    teams.
+                                    Proposed a new Design System library structure
+                                    and phased migration strategy for the Carnival
+                                    project, coordinating design migration with
+                                    engineering's codebase restructuring.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Established design-to-code protocols and
-                                    documentation standards to reduce
-                                    implementation mismatches and improve
-                                    consistency.
+                                    Designed and refined digital product interfaces
+                                    across domains, combining visual craft,
+                                    interaction design, and reusable UI patterns.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Partnered with frontend engineers on
-                                    responsive design patterns and component
-                                    behavior specifications for Geo, well-being,
-                                    and travel products.
+                                    Collaborated with frontend engineers to define
+                                    and document design components, improving
+                                    alignment with implementation.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Led accessibility integration across design
-                                    system components, ensuring WCAG compliance
-                                    and testing standards.
+                                    Translated product and brand requirements into
+                                    cohesive visual guidelines and scalable
+                                    interface patterns.
+                                </li>
+                                <li className="paragraph__100--regular experience-cv__item">
+                                    Integrated accessibility considerations
+                                    throughout product design stages.
                                 </li>
                             </ul>
                         </div>
@@ -283,32 +287,30 @@ const CV = () => {
 
                             <ul className="experience-cv__items paragraph">
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Designed and prototyped scalable component
-                                    systems for Samsung's digital products,
-                                    enhancing cross-platform consistency.
+                                    Designed and prototyped a mobile reference
+                                    tool that replaced a manual printed-card
+                                    process, improving feature discovery for
+                                    Samsung workers.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
                                     Produced high-fidelity wireframes and
-                                    interactive prototypes aligned with system
-                                    specifications for landing and product
-                                    pages.
+                                    interactive prototypes for Samsung landing
+                                    products.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Developed, managed, and maintained design
-                                    systems and component libraries,
-                                    establishing naming conventions and token
-                                    structures for multiple products.
+                                    Developed, managed and maintained design kits
+                                    and small systems for digital products.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Coordinated design system evolution with UX
-                                    and engineering teams, translating research
-                                    insights into scalable component patterns.
+                                    Coordinated with UX teams to translate
+                                    research insights into product interfaces and
+                                    component patterns.
                                 </li>
                                 <li className="paragraph__100--regular experience-cv__item">
-                                    Established design-to-development handoff
-                                    processes with the engineering team to
-                                    ensure consistent component behavior and
-                                    visual fidelity across implementations.
+                                    Established an efficient communication
+                                    process with the development team to support
+                                    consistent component and interface
+                                    implementation.
                                 </li>
                             </ul>
                         </div>
@@ -354,26 +356,6 @@ const CV = () => {
                         </div>
                         <div className="education-cv__course">
                             <h3 className="heading__300--bold education-cv__course-name">
-                                Course of design and marketing of websites.
-                            </h3>
-                            <p className="paragraph__100--medium education-cv__university">
-                                Universidad Jorge Tadeo Lozano.
-                            </p>
-                            <p className="paragraph__100--medium">2019.</p>
-                            <hr />
-                        </div>
-                        <div className="education-cv__course">
-                            <h3 className="heading__300--bold education-cv__course-name">
-                                Course of branding.
-                            </h3>
-                            <p className="paragraph__100--medium education-cv__university">
-                                Universidad Jorge Tadeo Lozano.
-                            </p>
-                            <p className="paragraph__100--medium">2018.</p>
-                            <hr />
-                        </div>
-                        <div className="education-cv__course">
-                            <h3 className="heading__300--bold education-cv__course-name">
                                 Graphic Design degree.
                             </h3>
                             <p className="paragraph__200--medium education-cv__university course-description">
@@ -383,7 +365,7 @@ const CV = () => {
                             <p className="heading__400--regular education-cv__university">
                                 Universidad Los Libertadores.
                             </p>
-                            <p className="paragraph__100--medium">2010/2014.</p>
+                            <p className="paragraph__100--medium">2014.</p>
                             <hr />
                         </div>
                     </article>
@@ -407,28 +389,34 @@ const CV = () => {
 
                                 <div className="skills-cv__container-items">
                                     <div className="skills-cv__item">
+                                        <Chip label="UI/Visual Design" />
+                                    </div>
+                                    <div className="skills-cv__item">
                                         <Chip label="Design Systems" />
                                     </div>
                                     <div className="skills-cv__item">
                                         <Chip label="Design Token Architecture" />
                                     </div>
                                     <div className="skills-cv__item">
-                                        <Chip label="Component Systems" />
+                                        <Chip label="Design Tokens" />
+                                    </div>
+                                    <div className="skills-cv__item">
+                                        <Chip label="Component Architecture" />
                                     </div>
                                     <div className="skills-cv__item">
                                         <Chip label="Theming" />
                                     </div>
                                     <div className="skills-cv__item">
-                                        <Chip label="Accessibility" />
+                                        <Chip label="Governance" />
                                     </div>
                                     <div className="skills-cv__item">
                                         <Chip label="Responsive Design" />
                                     </div>
                                     <div className="skills-cv__item">
-                                        <Chip label="Interaction Design" />
+                                        <Chip label="Accessibility (WCAG)" />
                                     </div>
                                     <div className="skills-cv__item">
-                                        <Chip label="Visual Design" />
+                                        <Chip label="Interaction Design" />
                                     </div>
                                     <div className="skills-cv__item">
                                         <Chip label="Prototyping" />
@@ -479,10 +467,16 @@ const CV = () => {
                                         <Chip label="VS Code" />
                                     </div>
                                     <div className="skills-cv__item">
-                                        <Chip label="Framer" />
+                                        <Chip label="Node.js / API integration" />
                                     </div>
                                     <div className="skills-cv__item">
-                                        <Chip label="Lottie" />
+                                        <Chip label="Framer Motion" />
+                                    </div>
+                                    <div className="skills-cv__item">
+                                        <Chip label="Supernova" />
+                                    </div>
+                                    <div className="skills-cv__item">
+                                        <Chip label="Claude Code" />
                                     </div>
                                     <div className="skills-cv__item">
                                         <Chip label="AI-assisted development" />
@@ -508,13 +502,13 @@ const CV = () => {
                             <div className="languages-cv__item">
                                 <Chip
                                     label="English"
-                                    proficiency="Professional Working Proficiency (B2)"
+                                    proficiency="C1 - Advanced, EF SET Certified"
                                 />
                             </div>
                             <div className="languages-cv__item">
                                 <Chip
                                     label="Portuguese"
-                                    proficiency="Limited Working Proficiency(B1)"
+                                    proficiency="Limited Working Proficiency (B1)"
                                 />
                             </div>
                             <div className="languages-cv__item">
@@ -567,24 +561,10 @@ const CV = () => {
                         Let’s talk
                     </h2>
                     <div className="download-cv__btns">
-                        <a href={Cv} rel="noreferrer" target="_blank">
-                            <Button
-                                type="button"
-                                buttonStyle="btn--secondary"
-                                buttonSize="btn--lg"
-                                onClick={() =>
-                                    trackEvent({
-                                        action: 'View CV PDF',
-                                        category: 'CV',
-                                        label: 'ViewPDFButton',
-                                    })
-                                }
-                            >
-                                View PDF online
-                            </Button>
-                        </a>
-
-                        <a href={Cv} rel="noreferrer" download="">
+                        <a
+                            href="/cv-sebastian-gonzalez.pdf"
+                            download="cv-sebastian-gonzalez.pdf"
+                        >
                             <Button
                                 type="button"
                                 buttonStyle="btn--primary"

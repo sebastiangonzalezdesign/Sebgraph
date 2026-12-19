@@ -3,10 +3,8 @@ Deployment checklist for SEO and assets
 1. Place your CV PDF in one of these locations before running `npm run build:critical`:
 
     - `public/cv-sebastian-gonzalez.pdf`
-    - `src/assets/cv-sebastian-gonzalez.pdf`
-    - `assets/cv-sebastian-gonzalez.pdf`
 
-    The build script runs `prepare-assets.js` which will copy the file into `public/assets/cv-sebastian-gonzalez-vIgh5JXi.pdf` so it will be available at `/assets/cv-sebastian-gonzalez-vIgh5JXi.pdf`.
+    The build script validates the public CV PDF without creating additional copies.
 
 2. Ensure you deploy the `dist/` contents (or contents of `public/` if your host serves that directly) and that `.htaccess` from `public/.htaccess` is copied to the server root.
 
@@ -14,7 +12,7 @@ Deployment checklist for SEO and assets
 
     - Visit `http://sebastiangonzalez.design/` and ensure it 301 redirects to `https://sebastiangonzalez.design/`.
     - Visit `http://www.sebastiangonzalez.design/` and ensure it 301 redirects to `https://sebastiangonzalez.design/`.
-    - Visit `https://sebastiangonzalez.design/assets/cv-sebastian-gonzalez-vIgh5JXi.pdf` and ensure it returns `Content-Type: application/pdf`.
+    - Visit `https://sebastiangonzalez.design/cv-sebastian-gonzalez.pdf` and ensure it returns `Content-Type: application/pdf`.
 
 4. Revalidate URLs in Google Search Console (URL Inspection → Request Indexing) for the home page and the PDF after deploy.
 
