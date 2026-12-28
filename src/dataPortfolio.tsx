@@ -876,12 +876,25 @@ export const Affirm: ProjectContent[] = [
         companyTitle: 'Company:',
         company: 'Affirm',
 
-        subtitleResume: 'Design systems at scale',
-        titleResume: 'Context',
+        subtitleResume: 'Affirm Design System',
+        titleResume: 'Designing systems, not only interfaces.',
         contentResume:
-            "I collaborated with Affirm's Design System team on the evolution of a production Design System. The work connected reusable component patterns, cross-platform interaction behavior, documentation, and design tooling.",
+            "I supported Affirm's Design System team through BlueCloud, collaborating across Design Systems, Product Design, and Engineering.",
         contentResume2:
-            'My contribution was primarily in Design Systems design and technical exploration: defining approaches, validating implementation decisions, improving workflows, and contributing selected code improvements.',
+            'My work connected component architecture, documentation, tooling, and mobile interaction patterns. It combined design exploration, technical investigation, implementation validation, and focused code contributions.',
+
+        scopeLabel: 'Section 02: Scope of contribution',
+        scopeTitle: 'Where the system work connected',
+        scope1Title: 'Row component architecture',
+        scope1Description: 'Flexible layouts, text behavior, spacing, and responsive patterns.',
+        scope2Title: 'Documentation extraction plugin',
+        scope2Description: 'A structured Figma workflow that verifies evidence instead of guessing.',
+        scope3Title: 'Merchant Autofill',
+        scope3Description: 'Nested component detection and improved Figma workflows.',
+        scope4Title: 'Supernova migration',
+        scope4Description: 'A source-of-truth model and foundation documentation cleanup.',
+        scope5Title: 'Pull-to-refresh',
+        scope5Description: 'A reusable cross-platform interaction pattern.',
 
         collaborationTitle: 'Production context, clearly separated.',
         collaborationContent:
@@ -894,37 +907,68 @@ export const Affirm: ProjectContent[] = [
         overviewContent2:
             'My contribution combined Design Systems design, technical exploration, workflow improvements, implementation validation, and selected code improvements. I collaborated with engineering and system contributors, without owning every system or production implementation decision.',
 
-        rowLabel: 'Section 03: Component architecture',
+        rowLabel: 'Component architecture and evolution',
         rowTitle: 'Evolving Row without breaking existing implementations',
         rowTitleLine1: 'Evolving Row',
         rowTitleLine2: 'without breaking existing implementations',
         rowContent1:
-            'The existing Row component needed to support increasingly complex content without losing the behavior and compatibility of current implementations. I audited its architecture, nested components, token dependencies, and usage before exploring changes.',
+            'The existing Row component needed greater flexibility to support more complex content, transaction experiences, and responsive layouts.',
         rowContent2:
-            'The exploration covered Standard, Stacked, and Transaction layouts, plus Hug Content, Wrap, and Truncate behavior. I also considered dedicated spacing tokens, nested Merchant Logo sizing, persistent selection, and the accessibility implications of selected states and contrast. These explorations informed component improvements, while localization and broader composition changes remained recommendations for further investigation.',
+            'I audited the component and nested dependencies, defined properties and token mappings, evaluated accessibility, and validated implementation with engineering.',
+        rowDecisionsLabel: 'Four important decisions',
+        rowDecision1Title: 'Introducing the Advanced Row variant',
+        rowDecision1:
+            'A new architecture with Standard, Stacked, and Transaction layouts, made available through Storybook for all feature teams.',
+        rowDecision2Title: 'Defining flexible text behavior',
+        rowDecision2:
+            'Hug Content, Wrap, and Truncate behaviors for different content and responsive needs.',
+        rowDecision3Title: 'Introducing dedicated spacing tokens and Merchant Logo integration',
+        rowDecision3:
+            'Six spacing tokens and parent-controlled Merchant Logo sizing.',
+        rowDecision4Title: 'Exploring additional interaction and composition capabilities',
+        rowDecision4:
+            'Persistent selection and Row/List of Rows composition.',
+        rowProductionTitle: 'Production',
+        rowProduction1:
+            'Advanced Row variant and its three layouts, available to feature teams through Storybook.',
+        rowProduction2:
+            'Six dedicated spacing tokens.',
+        rowProduction3:
+            'Merchant Logo parent-controlled sizing.',
+        rowProduction4:
+            'Localization-related improvements, with the exact shipped scope to be confirmed.',
+        rowFigmaTitle: 'Figma exploration',
+        rowFigma1:
+            'Persistent selection architecture and visual treatment.',
+        rowFigma2:
+            'Row and List of Rows composition proposal.',
+        rowLegacyNote:
+            'The Legacy Row belongs to a separate story. It was not preserved as a configuration within Advanced Row.',
 
-        refreshLabel: 'Section 04: Interaction',
-        refreshTitle: 'Defining a consistent refresh mechanism',
+        refreshLabel: 'Interaction architecture and design-to-code validation',
+        refreshTitle: 'Standardizing a cross-platform interaction',
         refreshTitleLine1: 'Defining a',
         refreshTitleLine2: 'consistent refresh mechanism',
         refreshContent1:
-            'I led the design exploration for pull-to-refresh across iOS and Android, where native behavior, indicator placement, content movement, and motion conventions can differ. I audited existing patterns and compared an in-layout treatment below the top navigation with a top-overlay treatment that preserves content position.',
+            'I audited loading patterns across iOS and Android and led the interaction exploration for a reusable, top-overlay refresh experience.',
         refreshContent2:
-            'The proposed standard used the top overlay approach and a shared state model: Resting → Pulling → Armed → Refreshing → Completion → Resting. I specified gesture thresholds, indicator behavior, safe areas, motion, and visual properties, and reused CircularLoader instead of introducing a new loading component. Several interaction values remained local implementation constants rather than global Design System tokens. I used Figma Make to create an interactive prototype exploring gesture behavior, progressive feedback, refresh states, and completion transitions. This helped communicate the intended interaction and evaluate the experience before implementation.',
+            'I specified thresholds, safe areas, indicator behavior, and motion, reused CircularLoader, and separated reusable refresh behavior from screen-level loading responsibilities. Figma Make helped validate the state model and progressive feedback before implementation.',
 
-        merchantLabel: 'Section 05: Design tooling',
-        merchantTitle: 'Extending Merchant Autofill beyond flat component structures',
+        merchantLabel: 'Design System integration with existing tooling',
+        merchantTitle: 'Making a Figma plugin work with a Design System',
         merchantTitleLine1: 'Extending Merchant Autofill',
         merchantTitleLine2: 'beyond flat component structures',
         merchantContent1:
-            'The existing plugin supported manually structured merchant cards, but it could not reliably identify reusable Merchant Logo components nested within Design System components.',
+            'The original plugin, created by Ani Chauhan, worked with flat cards and exact layer names but could not reliably identify nested Design System merchant logo components.',
         merchantContent2:
-            'I investigated the plugin and component hierarchy, then explored structural detection based on nested logo elements rather than outer-layer names. I contributed improvements to detection and workflows, including component modes, selection behavior, and missing or invalid merchant data. The exact merge status of individual changes should be confirmed.',
+            'I defined improvements for nested component detection, DS Mode, Any Shape, and Create Template, along with selection and data-quality workflows.',
         merchantContent3:
-            'I used Claude Code as an AI-assisted development partner to explore the existing codebase, implement improvements, and investigate debugging issues. I reviewed and refined the generated code, validated behavior directly in Figma, and contributed changes through a reviewable Git workflow. Technical work used Vanilla JavaScript, HTML, CSS, Node.js, and the Figma Plugin API.',
+            'Implementation and debugging were supported by Claude as an AI pair-programming tool. I defined the behavior, investigated the existing architecture, reviewed the changes, and validated the results in Figma.',
+        merchantDelivery:
+            'DS Mode and related improvements were absorbed into the owner’s main branch. A final PR containing additional fixes remains open for review.',
 
-        docsLabel: 'Section 06: Documentation',
-        docsTitle: 'Using documentation to expose system quality issues',
+        docsLabel: 'Documentation automation and technical architecture',
+        docsTitle: 'A Figma Plugin That Refuses to Guess',
         docsTitleLine1: 'Using documentation',
         docsTitleLine2: 'to expose system quality issues',
         docsMigrationLabel: '01: Supernova, Establishing a source of truth',
@@ -935,11 +979,26 @@ export const Affirm: ProjectContent[] = [
         docsPluginLabel: '02: Documentation plugin',
         docsPluginTitle: 'Automating without guessing',
         docsPluginContent1:
-            'A separate plugin was designed to extract structured information from selected Figma components and generate documentation-ready content. Its guiding principle was to extract what Figma knows, verify against implementation where possible, use legacy documentation as supporting context, and identify missing guidance rather than invent it.',
+            'Extract what Figma knows. Verify against implementation. Use existing documentation only as supporting context. Never invent missing design guidance.',
         docsPluginContent2:
-            'My contribution included product direction and extraction architecture, the component extraction layer and data model, and extraction of anatomy, variants, and bound variables. I also structured the documentation output and built the reference layer for parsing legacy documentation. A second contributor owned usage recommendations and validation. The technical stack used Create Figma Plugin, Preact, and TypeScript.',
+            'I contributed product direction, extraction architecture, the component and bound-variable data model, and the legacy-document reference layer. A second contributor owned usage recommendations and validation.',
         docsPluginStatus:
             'Phase 1 extraction and formatting was completed end-to-end, with 59 legacy documentation files exported, parsed, and made available as a reference corpus. Phase 2 implementation cross-checking and conflict detection was scoped but had not started.',
+        docsPrincipleTitle: 'Five important decisions',
+        docsDecision1: 'Separate extraction logic from output formatting.',
+        docsDecision2: 'Establish a source-of-truth hierarchy.',
+        docsDecision3: 'Use different merge behavior for different documentation sections.',
+        docsDecision4: 'Display “Needs documentation” when guidance cannot be verified.',
+        docsDecision5: 'Preserve and query the legacy documentation corpus through a manual export pipeline.',
+
+        supernovaLabel: 'Governance and token quality',
+        supernovaTitle: 'Using documentation to expose Design System quality issues',
+        supernovaContent1:
+            'The migration began as a documentation update and revealed inconsistencies across Figma, code, and legacy documentation.',
+        supernovaContent2:
+            'Findings focused on typography aliases, radius scale inconsistency, and publishing scope.',
+        supernovaOutcome:
+            'The release covered four foundations and established a documented source-of-truth hierarchy.',
 
         explorationLabel: 'Section 07: Exploration',
         explorationTitle: 'Motion and bottom navigation: Prototyping motion before implementation',
@@ -979,13 +1038,19 @@ export const Affirm: ProjectContent[] = [
         overviewPlaceholderDescription: 'Project overview image or video',
         rowMediaLabel: 'Row component architecture',
         rowMediaDescription:
-            'Component explorations, architecture comparisons, or before-and-after examples',
+            'Storybook and Figma evidence for the Advanced Row architecture and its Standard, Stacked, and Transaction layouts',
+        rowStorybookMediaLabel: 'Advanced Row in Storybook',
+        rowStorybookMediaDescription:
+            'Advanced Row layouts and variants documented for feature teams',
         refreshMediaLabel: 'Pull-to-refresh prototype',
         refreshMediaDescription:
             'Figma Make prototype demonstrating states and interaction behavior',
         merchantMediaLabel: 'Merchant Autofill plugin',
         merchantMediaDescription:
             'Screen recording demonstrating the workflow',
+        merchantPrMediaLabel: 'Merchant Autofill pull request',
+        merchantPrMediaDescription:
+            'Pull request evidence for the completed and open plugin fixes',
         supernovaMediaLabel: 'Supernova documentation',
         supernovaMediaDescription: 'Documentation screenshot',
         tokenAuditMediaLabel: 'Foundation token audit',

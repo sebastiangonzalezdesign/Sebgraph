@@ -49,9 +49,14 @@
     }
 
     &__close-icon {
-        background-color: $color-neutral-100;
+        align-items: center;
+        background-color: $color-icon-background-default;
+        color: $color-icon-default;
         border-radius: 50%;
+        border: 0;
         cursor: pointer;
+        display: flex;
+        justify-content: center;
         padding: $size-2;
         position: absolute; // Position it over the image
         top: 4%; // Adjust as needed
@@ -59,11 +64,24 @@
         width: 40px; // Icon size
         height: 40px; // Icon size
         opacity: 1; // Initially visible
-        transition: opacity 0.3s ease;
+        transition:
+            background-color 0.3s ease,
+            color 0.3s ease,
+            opacity 0.3s ease;
 
         // Optional hover effect for close icon
         &:hover {
-            background-color: $color-neutral-200;
+            background-color: $color-icon-background-hover;
+        }
+
+        &:focus-visible {
+            outline: 2px solid $color-primary-500;
+            outline-offset: 2px;
+        }
+
+        svg {
+            width: 20px;
+            height: 20px;
         }
     }
 }

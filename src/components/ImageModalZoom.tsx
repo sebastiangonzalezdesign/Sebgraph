@@ -25,6 +25,16 @@ const ImageModalZoom = ({
         // Prevent scroll when modal is open
         if (isOpen) {
             document.body.style.overflow = 'hidden'
+            const handleKeyDown = (event: KeyboardEvent) => {
+                if (event.key === 'Escape') {
+                    setIsOpen(false)
+                }
+            }
+            window.addEventListener('keydown', handleKeyDown)
+            return () => {
+                window.removeEventListener('keydown', handleKeyDown)
+                document.body.style.overflow = 'auto'
+            }
         } else {
             document.body.style.overflow = 'auto' // Re-enable scroll when modal is closed
         }
@@ -38,7 +48,20 @@ const ImageModalZoom = ({
     return (
         <>
             {/* Trigger to open the modal (click on image or picture) */}
-            <div className="modal-zoom__img-container" onClick={toggleModal}>
+            <div
+                className="modal-zoom__img-container"
+                onClick={toggleModal}
+                onKeyDown={(event) => {
+                    if (event.key === 'Enter' || event.key === ' ') {
+                        event.preventDefault()
+                        toggleModal()
+                    }
+                }}
+                role="button"
+                tabIndex={0}
+                aria-expanded={isOpen}
+                aria-label="Open image in zoom dialog"
+            >
                 {children}
             </div>
 
@@ -50,6 +73,9 @@ const ImageModalZoom = ({
                             isOpen ? 'active' : ''
                         }`}
                         onClick={toggleModal} // Close when clicking outside the modal content
+                        role="dialog"
+                        aria-modal="true"
+                        aria-label="Image preview" // Close when clicking outside the modal content
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
@@ -71,9 +97,14 @@ const ImageModalZoom = ({
                             >
                                 <img src={src} alt="Zoomed Image" />
                                 {/* Optionally, keep the close icon */}
-                                <div className="modal-zoom__close-icon">
-                                    <XMarkIcon onClick={toggleModal} />
-                                </div>
+                                <button
+                                    type="button"
+                                    className="modal-zoom__close-icon"
+                                    onClick={toggleModal}
+                                    aria-label="Close image preview"
+                                >
+                                    <XMarkIcon aria-hidden="true" />
+                                </button>
                             </div>
                         </motion.div>
                     </motion.div>
