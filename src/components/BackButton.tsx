@@ -1,7 +1,7 @@
 import { useNavigate } from 'react-router-dom'
 import { Button } from './Button'
 import { ArrowLeftIcon } from '@heroicons/react/24/outline'
-import './BackButton'
+import './BackButton.scss'
 import useTheme from '../hooks/useTheme'
 
 const BackButton = () => {
@@ -20,7 +20,7 @@ const BackButton = () => {
             buttonStyle="btn--secondary"
             buttonSize="btn--md"
             iconLeft={<ArrowLeftIcon />}
-            fixedPosition={true}
+            fixedPosition={false}
         >
             Back
         </Button>
