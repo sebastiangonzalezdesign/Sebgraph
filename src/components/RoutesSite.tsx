@@ -117,10 +117,6 @@ const RoutesSite = () => {
                         element={<Navigate to="/projects/startoken" replace />}
                     />
                     <Route path="/projects/MUIK" element={<MUIK />} />
-                    <Route
-                        path="/projects/MUIK"
-                        element={<Navigate to="/projects/MUIK" replace />}
-                    />
                     <Route path="/projects/affirm" element={<Affirm />} />
 
                     {/* Password-protected Hub Design System route */}

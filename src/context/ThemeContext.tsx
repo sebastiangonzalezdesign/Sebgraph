@@ -14,12 +14,14 @@ interface ThemeProviderProps {
 }
 
 const ThemeProvider = ({ children }: ThemeProviderProps): JSX.Element => {
-    const [theme, setTheme] = useState<'light' | 'dark'>(() => {
+    const [theme, setTheme] = useState<'light' | 'dark'>('light')
+
+    useEffect(() => {
         const savedTheme = localStorage.getItem('selectedTheme')
-        return savedTheme === 'dark' || savedTheme === 'light'
-            ? savedTheme
-            : 'light'
-    })
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+            setTheme(savedTheme)
+        }
+    }, [])
 
     useEffect(() => {
         // Update the body's data-theme attribute when theme changes
