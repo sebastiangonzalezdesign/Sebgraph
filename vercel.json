@@ -97,9 +97,7 @@
         { "source": "/projects/avexpert", "destination": "/projects/avexpert/index.html" },
         { "source": "/projects/essilor", "destination": "/projects/essilor/index.html" },
         { "source": "/projects/landing", "destination": "/projects/landing/index.html" },
-        { "source": "/projects/solvefortomorrow", "destination": "/projects/solvefortomorrow/index.html" },
-        { "source": "/projects/hub", "destination": "/index.html" },
-        { "source": "/projects/password-page", "destination": "/index.html" }
+        { "source": "/projects/solvefortomorrow", "destination": "/projects/solvefortomorrow/index.html" }
     ],
     "headers": [
         {
