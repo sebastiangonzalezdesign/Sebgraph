@@ -136,7 +136,7 @@ jobs:
         runs-on: ubuntu-22.04
         if: >-
           (github.event_name == 'push' &&
-           (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/implement/static-prerendering')) ||
+           github.ref == 'refs/heads/implement/static-prerendering') ||
           (github.event_name == 'pull_request' &&
            github.event.pull_request.head.repo.full_name == github.repository)
         env:
