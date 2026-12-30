@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
     group: ${{ github.workflow }}-${{ github.ref }}
-    cancel-in-progress: true
+    cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
     validate:
@@ -131,7 +131,7 @@ jobs:
                   console.log('All 12 public snapshots and private-route exclusions passed')
                   NODE
 
-    deploy:
+    deploy-preview:
         needs: validate
         runs-on: ubuntu-22.04
         if: >-
@@ -309,3 +309,156 @@ jobs:
                       issue_number: context.issue.number,
                       body: `Vercel preview: ${previewUrl}`
                       });
+
+    deploy-production:
+        needs: validate
+        runs-on: ubuntu-22.04
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        concurrency:
+            group: sebgraph-production
+            cancel-in-progress: false
+        env:
+            VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+            VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+            VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v4
+
+            - name: Use Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: '22'
+                  cache: 'npm'
+
+            - name: Install dependencies
+              run: npm ci --legacy-peer-deps
+
+            - name: Install Chromium runtime dependencies
+              run: |
+                  sudo apt-get update
+                  sudo apt-get install -y \
+                    libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 \
+                    libcups2 libdrm2 libxkbcommon0 libxcomposite1 \
+                    libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 \
+                    libpango-1.0-0 libcairo2
+
+            - name: Check required Vercel secrets
+              env:
+                  VERCEL_TOKEN_CHECK: ${{ secrets.VERCEL_TOKEN }}
+                  VERCEL_ORG_ID_CHECK: ${{ secrets.VERCEL_ORG_ID }}
+                  VERCEL_PROJECT_ID_CHECK: ${{ secrets.VERCEL_PROJECT_ID }}
+              run: |
+                  set -euo pipefail
+                  missing=()
+                  [ -n "$VERCEL_TOKEN_CHECK" ] || missing+=("VERCEL_TOKEN")
+                  [ -n "$VERCEL_ORG_ID_CHECK" ] || missing+=("VERCEL_ORG_ID")
+                  [ -n "$VERCEL_PROJECT_ID_CHECK" ] || missing+=("VERCEL_PROJECT_ID")
+                  if [ ${#missing[@]} -ne 0 ]; then
+                    echo "Missing GitHub Actions secrets:"
+                    printf '%s\n' "${missing[@]}"
+                    exit 1
+                  fi
+                  echo "Required Vercel secrets are configured"
+
+            - name: Install pinned Vercel CLI
+              run: npm install --global vercel@69.10.0
+
+            - name: Pull Vercel production settings
+              run: |
+                  vercel pull --yes \
+                    --environment=production \
+                    --token="$VERCEL_TOKEN" \
+                    --project="$VERCEL_PROJECT_ID"
+
+            - name: Build Vercel production prebuilt output
+              run: |
+                  vercel build --prod \
+                    --yes \
+                    --token="$VERCEL_TOKEN"
+
+            - name: Validate Vercel production prebuilt output
+              run: |
+                  set -euo pipefail
+                  node <<'NODE'
+                  const fs = require('node:fs')
+                  const path = require('node:path')
+
+                  const configFile = '.vercel/output/config.json'
+                  if (!fs.existsSync(configFile)) {
+                    throw new Error(`${configFile}: missing`)
+                  }
+                  JSON.parse(fs.readFileSync(configFile, 'utf8'))
+
+                  const routes = {
+                    'index.html': 'https://sebastiangonzalez.design/',
+                    'about/index.html': 'https://sebastiangonzalez.design/about',
+                    'cv/index.html': 'https://sebastiangonzalez.design/cv',
+                    'motion-ui-kit/index.html': 'https://sebastiangonzalez.design/motion-ui-kit',
+                    'projects/affirm/index.html': 'https://sebastiangonzalez.design/projects/affirm',
+                    'projects/MUIK/index.html': 'https://sebastiangonzalez.design/projects/MUIK',
+                    'projects/startoken/index.html': 'https://sebastiangonzalez.design/projects/startoken',
+                    'projects/aleph/index.html': 'https://sebastiangonzalez.design/projects/aleph',
+                    'projects/avexpert/index.html': 'https://sebastiangonzalez.design/projects/avexpert',
+                    'projects/essilor/index.html': 'https://sebastiangonzalez.design/projects/essilor',
+                    'projects/landing/index.html': 'https://sebastiangonzalez.design/projects/landing',
+                    'projects/solvefortomorrow/index.html': 'https://sebastiangonzalez.design/projects/solvefortomorrow',
+                  }
+
+                  for (const [relative, canonical] of Object.entries(routes)) {
+                    const file = path.join('.vercel/output/static', relative)
+                    if (!fs.existsSync(file)) {
+                      throw new Error(`${relative}: snapshot missing`)
+                    }
+                    const html = fs.readFileSync(file, 'utf8')
+                    if (!/<title[^>]*>[\s\S]*?<\/title>/i.test(html)) {
+                      throw new Error(`${relative}: title missing`)
+                    }
+                    if (!/<meta[^>]+name=["']description["'][^>]+content=["'][^"']+/i.test(html)) {
+                      throw new Error(`${relative}: description missing`)
+                    }
+                    if (!/<h1\b/i.test(html)) {
+                      throw new Error(`${relative}: H1 missing`)
+                    }
+                    if (!html.includes(`rel="canonical" href="${canonical}"`)) {
+                      throw new Error(`${relative}: canonical mismatch; expected ${canonical}`)
+                    }
+                    const ldMatch = html.match(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/i)
+                    if (!ldMatch) {
+                      throw new Error(`${relative}: JSON-LD missing`)
+                    }
+                    try {
+                      JSON.parse(ldMatch[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"'))
+                    } catch (error) {
+                      throw new Error(`${relative}: JSON-LD invalid: ${error.message}`)
+                    }
+                  }
+
+                  for (const relative of [
+                    '.vercel/output/static/projects/hub/index.html',
+                    '.vercel/output/static/projects/password-page/index.html',
+                  ]) {
+                    if (fs.existsSync(relative)) {
+                      throw new Error(`${relative}: private snapshot exposed`)
+                    }
+                  }
+
+                  for (const relative of [
+                    '.vercel/output/static/robots.txt',
+                    '.vercel/output/static/sitemap.xml',
+                    '.vercel/output/static/404.html',
+                  ]) {
+                    if (!fs.existsSync(relative)) {
+                      throw new Error(`${relative}: artifact missing`)
+                    }
+                  }
+
+                  console.log('All 12 production prebuilt snapshots passed validation')
+                  NODE
+
+            - name: Deploy Vercel production
+              run: |
+                  vercel deploy --prebuilt --prod --yes \
+                    --environment=production \
+                    --token="$VERCEL_TOKEN" \
+                    --project="$VERCEL_PROJECT_ID"
