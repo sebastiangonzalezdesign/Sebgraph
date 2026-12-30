@@ -864,6 +864,329 @@
         }
     }
 
+    &__template.hub-case-study__template {
+        gap: $size-4;
+
+        @include mq(medium) {
+            gap: $size-2;
+
+            & picture.modal__img-container {
+                padding: $size-3;
+            }
+        }
+    }
+
+    &__end.hub-case-study__template,
+    &__end.hub-case-study__outcome {
+        gap: $size-5;
+
+        @include mq(medium) {
+            gap: $size-4;
+        }
+    }
+
+    &__template .hub-case-study__outcome-list,
+    .hub-case-study__outcome-list {
+        list-style: none;
+        padding: 0;
+
+        & li {
+            margin: 0 0 $size-3;
+        }
+
+        & li:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    &__template .hub-case-study__caption {
+        color: $color-text-secondary;
+        font-size: 0.875rem;
+        line-height: 1.5;
+        margin: 0;
+        text-align: left;
+        width: 100%;
+
+        & strong {
+            color: $color-text-default;
+        }
+    }
+
+    &__template .hub-token-architecture {
+        display: grid;
+        gap: $size-4;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        width: 100%;
+        min-width: 0;
+
+        & article {
+            background-color: $color-neutral-50;
+            border: 1px solid $color-neutral-blue-300;
+            border-radius: $border-radius-1;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            min-height: 13rem;
+            min-width: 0;
+            opacity: 1;
+            overflow-wrap: anywhere;
+            padding: $size-5;
+            text-align: left;
+            visibility: visible;
+            width: 100%;
+
+            & > span {
+                color: $color-primary-700;
+                display: block;
+                font-size: 0.75rem;
+                font-weight: 700;
+                letter-spacing: 0.08em;
+                margin-bottom: $size-3;
+            }
+
+            & h3 {
+                color: $color-neutral-1000;
+                display: block;
+                font-size: 1.125rem;
+                line-height: 1.25;
+                margin-bottom: $size-3;
+                opacity: 1;
+                visibility: visible;
+            }
+
+            & p {
+                color: $color-neutral-1000;
+                display: block;
+                font-size: 1rem;
+                line-height: 1.5;
+                margin: 0;
+                opacity: 1;
+                visibility: visible;
+            }
+        }
+
+        @include mq(medium) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+
+            & article {
+                min-height: 0;
+            }
+        }
+
+        @include mq(small) {
+            grid-template-columns: minmax(0, 1fr);
+
+            & article {
+                min-height: 0;
+                padding: $size-4;
+            }
+
+            & h3 {
+                font-size: 1.125rem;
+            }
+
+            & p {
+                font-size: 0.9375rem;
+                line-height: 1.5;
+            }
+        }
+    }
+
+    &__template .hub-case-study__architecture-path {
+        border-left: 2px solid $color-primary-500;
+        color: $color-text-secondary;
+        margin: 0;
+        padding-left: $size-4;
+        text-align: left;
+        width: 100%;
+
+        & span {
+            color: $color-primary-700;
+            display: inline-block;
+            margin: 0 $size-2;
+        }
+    }
+
+    &__template .hub-library-migration {
+        display: grid;
+        gap: $size-4;
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+
+        &__libraries {
+            align-items: stretch;
+            display: grid;
+            gap: $size-4;
+            grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        }
+
+        &__arrow {
+            align-items: center;
+            color: $color-primary-500;
+            display: flex;
+            font-size: 2rem;
+            font-weight: 700;
+            justify-content: center;
+        }
+
+        & article {
+            background-color: $color-neutral-50;
+            border: 1px solid $color-neutral-blue-300;
+            border-radius: $border-radius-1;
+            min-height: 13rem;
+            padding: $size-5;
+            text-align: left;
+
+            & > span {
+                color: $color-primary-700;
+                display: block;
+                font-size: 0.75rem;
+                font-weight: 700;
+                letter-spacing: 0.08em;
+                margin-bottom: $size-3;
+                text-transform: uppercase;
+            }
+
+            & h3 {
+                margin-bottom: $size-3;
+            }
+
+            & p {
+                margin: 0;
+            }
+        }
+
+        &__direction {
+            border-top: 1px solid $color-neutral-blue-300;
+            margin: 0;
+            padding-top: $size-4;
+            text-align: left;
+        }
+
+        @include mq(medium) {
+            &__libraries {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            &__arrow {
+                justify-content: flex-start;
+                padding-left: $size-2;
+            }
+
+            & article,
+            &__direction {
+                min-height: 0;
+            }
+        }
+    }
+
+    &__template .aleph-system-hierarchy {
+        display: grid;
+        gap: $size-3;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100%;
+
+        & span {
+            align-items: center;
+            border: 1px solid $color-neutral-blue-300;
+            border-radius: $border-radius-1;
+            display: flex;
+            font-size: 0.875rem;
+            line-height: 1.25;
+            justify-content: center;
+            min-height: 3.5rem;
+            padding: $size-3;
+            text-align: center;
+        }
+
+        @include mq(medium) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    &__template .aleph-featured-timeline {
+        border: 1px solid $color-neutral-blue-300;
+        border-radius: $size-4;
+        display: grid;
+        gap: $size-6;
+        padding: $size-8;
+        width: 100%;
+
+        &__header {
+            max-width: 48rem;
+
+            & > span {
+                color: $color-primary-700;
+            }
+        }
+
+        &__copy {
+            max-width: 48rem;
+
+            & p {
+                margin: 0;
+            }
+        }
+
+        &__visual {
+            display: grid;
+            gap: $size-5;
+            grid-template-columns: minmax(0, 1.55fr) minmax(16rem, 0.45fr);
+
+            & figure {
+                margin: 0;
+                min-width: 0;
+            }
+
+            & .modal__img-container {
+                margin: 0;
+                padding: $size-4;
+            }
+
+            & figcaption {
+                color: $color-text-secondary;
+                font-size: 0.875rem;
+                line-height: 1.5;
+                margin-top: $size-3;
+
+                & strong {
+                    color: $color-text-default;
+                }
+            }
+        }
+
+        &__sequence {
+            display: grid;
+            gap: $size-3;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            list-style: none;
+            margin: 0;
+            padding: 0;
+
+            & li {
+                align-items: center;
+                border-top: 2px solid $color-primary-500;
+                display: flex;
+                font-size: 0.875rem;
+                font-weight: 700;
+                min-height: 3rem;
+                padding-top: $size-3;
+            }
+        }
+
+        @include mq(medium) {
+            padding: $size-5;
+
+            &__visual {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            &__sequence {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+    }
+
     /* ----------  End Definition Section ---------- */
 
     /* ----------  Results Section ---------- */
