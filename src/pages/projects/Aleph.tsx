@@ -63,7 +63,7 @@ const AlephDS = () => {
                                 loading="lazy"
                                 width={1000}
                                 height={360}
-                                alt="Geospatial"
+                                alt="Aleph geospatial satellite imagery platform overview"
                             />
                             <div className="project-info__text-box">
                                 <span className="paragraph__300--medium">
@@ -88,29 +88,26 @@ const AlephDS = () => {
                             <span className="modal__role-tag">
                                 Design Systems
                             </span>
-                            <span className="modal__role-tag">Tokens</span>
-                            <span className="modal__role-tag">
-                                Cross-platform
-                            </span>
-                            <span className="modal__role-tag">
-                                Accessibility
-                            </span>
+                            <span className="modal__role-tag">Foundations</span>
+                            <span className="modal__role-tag">Component Architecture</span>
+                            <span className="modal__role-tag">Geospatial UI</span>
                         </div>
                         <p
                             className="paragraph__100--medium"
                             style={{ marginBottom: '1rem' }}
                         >
-                            Creating a scalable visual language and reusable
-                            component system while bringing consistency to
-                            existing product experiences.
+                            Existing Satellogic platform, proposed visual
+                            direction, and reorganized foundations and
+                            components for complex geospatial workflows.
                         </p>
                         <div className="modal__collaboration-callout">
                             <p className="paragraph__200--medium">
-                                <strong>Collaboration:</strong> Partnered with 4
-                                engineers and 2 designers to align component
-                                specs between Figma and React, establishing
-                                versioning and documentation workflow for system
-                                updates.
+                                <strong>Engineering collaboration:</strong>{' '}
+                                Prepared design specifications and component
+                                patterns for handoff, working with developers
+                                to clarify implementation details. The
+                                subsequent product release was not verified
+                                after my involvement ended.
                             </p>
                         </div>
                     </section>
@@ -140,7 +137,7 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1117}
-                                    alt="Structure"
+                                    alt="Aleph map-centered product interface with search, filters, timeline and selected imagery"
                                 />
                             </picture>
                         </ImageModalZoom>
@@ -220,10 +217,18 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1117}
-                                    alt="inventory"
+                                    alt="Aleph interface inventory showing filters, map controls, timeline and selected imagery patterns"
                                 />
                             </picture>
                         </ImageModalZoom>
+                        <article className="modal__secondary-text-box">
+                            <p className="paragraph__100--medium modal__text">
+                                This inventory maps repeated interface areas used
+                                in the platform: map views, temporal controls,
+                                search and filters, purchase-related details,
+                                status states and selected imagery.
+                            </p>
+                        </article>
                         <article className="modal__secondary-text-box">
                             <h3 className="heading__100--bold modal__subtitle">
                                 {dataPortfolio.ideationTitle}
@@ -244,7 +249,7 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1117}
-                                    alt="Structure"
+                                    alt="Aleph Design System architecture diagram connecting foundations, components and product flows"
                                 />
                             </picture>
                         </ImageModalZoom>
@@ -255,6 +260,80 @@ const AlephDS = () => {
                             <p className="paragraph__100--medium modal__text">
                                 {dataPortfolio.conceptToRealityDescription}
                             </p>
+                        </article>
+                        <article className="aleph-system-hierarchy" aria-label="Aleph Design System architecture hierarchy">
+                            <span>1. Foundations</span>
+                            <span>2. Component library</span>
+                            <span>3. Product interactions</span>
+                        </article>
+
+                        <article className="aleph-featured-timeline">
+                            <header className="aleph-featured-timeline__header">
+                                <span className="paragraph__300--medium">
+                                    Interactive Timeline
+                                </span>
+                                <h2 className="display__100--bold modal__title">
+                                    Designing a Central Product Interaction
+                                </h2>
+                            </header>
+                            <div className="aleph-featured-timeline__copy">
+                                <p className="paragraph__100--medium modal__paragraph">
+                                    Aleph centered the platform around geospatial
+                                    imagery. Users could select a time period to
+                                    filter and track purchases, connecting the
+                                    timeline with the information displayed on
+                                    the map.
+                                </p>
+                            </div>
+                            <div className="aleph-featured-timeline__visual">
+                                <figure>
+                                    <ImageModalZoom src="https://sebastiangonzalez.design/images/projects/aleph/Complex-Components.png">
+                                        <picture className="modal__img-container">
+                                            <img
+                                                className="modal__img-complete"
+                                                src="https://sebastiangonzalez.design/images/projects/aleph/Complex-Components.png"
+                                                loading="lazy"
+                                                width={2000}
+                                                height={1117}
+                                                alt="Aleph timeline component detail showing time ranges from one year through future periods"
+                                            />
+                                        </picture>
+                                    </ImageModalZoom>
+                                    <figcaption className="paragraph__200--regular">
+                                        <strong>Timeline detail:</strong> time
+                                        ranges and purchase-related controls
+                                        organized as one complex product
+                                        component.
+                                    </figcaption>
+                                </figure>
+                                <figure>
+                                    <ImageModalZoom src="https://sebastiangonzalez.design/images/projects/aleph/Results.png">
+                                        <picture className="modal__img-container">
+                                            <img
+                                                className="modal__img-complete"
+                                                src="https://sebastiangonzalez.design/images/projects/aleph/Results.png"
+                                                loading="lazy"
+                                                width={2000}
+                                                height={1117}
+                                                alt="Aleph map-centered interface showing filters, timeline and selected geospatial imagery"
+                                            />
+                                        </picture>
+                                    </ImageModalZoom>
+                                    <figcaption className="paragraph__200--regular">
+                                        <strong>Product context:</strong> the
+                                        timeline and filters appear within the
+                                        map-centered purchase workflow.
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <ol
+                                className="aleph-featured-timeline__sequence"
+                                aria-label="Relationship between time selection and map information"
+                            >
+                                <li>Time selection</li>
+                                <li>Purchase filtering</li>
+                                <li>Map information update</li>
+                            </ol>
                         </article>
                         <ImageModalZoom src="https://sebastiangonzalez.design/images/projects/aleph/Colors.png">
                             <picture className="modal__img-container mb-20">
@@ -268,7 +347,7 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1117}
-                                    alt="Structure"
+                                    alt="Reorganized primitive color palette and color tokens for the proposed Aleph visual direction"
                                 />
                             </picture>
                         </ImageModalZoom>
@@ -284,7 +363,7 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1117}
-                                    alt="Structure"
+                                    alt="Aleph color and icon scales showing visual states and supporting component use"
                                 />
                             </picture>
                         </ImageModalZoom>
@@ -300,7 +379,7 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1800}
-                                    alt="Structure"
+                                    alt="Aleph typography system covering type families and text styles"
                                 />
                             </picture>
                         </ImageModalZoom>
@@ -316,7 +395,7 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1117}
-                                    alt="Structure"
+                                    alt="Aleph spacing scale and foundation examples for component layout"
                                 />
                             </picture>
                         </ImageModalZoom>
@@ -332,7 +411,7 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1117}
-                                    alt="Structure"
+                                    alt="Aleph imagery guidance showing satellite imagery, iconography and visual examples"
                                 />
                             </picture>
                         </ImageModalZoom>
@@ -360,10 +439,11 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1117}
-                                    alt="Structure"
+                                    alt="Organized Aleph component library catalog with status and component descriptions"
                                 />
                             </picture>
                         </ImageModalZoom>
+
                         <ImageModalZoom src="https://sebastiangonzalez.design/images/projects/aleph/Basic-Components.png">
                             <picture className="modal__img-container mb-20">
                                 <source
@@ -376,23 +456,7 @@ const AlephDS = () => {
                                     loading="lazy"
                                     width={2000}
                                     height={1117}
-                                    alt="Structure"
-                                />
-                            </picture>
-                        </ImageModalZoom>
-                        <ImageModalZoom src="https://sebastiangonzalez.design/images/projects/aleph/Complex-Components.png">
-                            <picture className="modal__img-container mb-20">
-                                <source
-                                    srcSet="https://sebastiangonzalez.design/images/projects/aleph/Complex-Components.png"
-                                    media="(max-width:900px)"
-                                />
-                                <img
-                                    className="modal__img-complete"
-                                    src="https://sebastiangonzalez.design/images/projects/aleph/Complex-Components.png"
-                                    loading="lazy"
-                                    width={2000}
-                                    height={1117}
-                                    alt="Structure"
+                                    alt="Aleph basic component examples including fields, buttons and alerts"
                                 />
                             </picture>
                         </ImageModalZoom>

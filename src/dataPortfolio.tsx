@@ -370,7 +370,7 @@ export const Aleph: ProjectContent[] = [
         key: 'Aleph',
         headTitle: 'Aleph Design System',
         roleTitle: 'Role:',
-        role: 'UI Design, Design Systems, Design System Strategy',
+        role: 'UI Design & Design Systems',
         dateTitle: 'Date:',
         date: '2022',
         companyTitle: 'Company:',
@@ -379,59 +379,59 @@ export const Aleph: ProjectContent[] = [
         subtitleResume: 'Design System',
         titleResume: 'Geospatial Imagery Platform',
         contentResume:
-            'Aleph was a design system created to bring greater consistency and scalability to a growing product ecosystem. I worked on the visual and system design, helping define foundations, components and patterns that could be reused across the product experience.',
+            'Aleph was an existing geospatial software platform developed by Satellogic. I contributed to improving the product experience through a proposed new visual direction and a reorganized Design System.',
         contentResume2:
-            'The project involved working with designers and stakeholders to understand existing patterns, identify inconsistencies and turn them into a more cohesive system.',
+            'My work focused on reorganizing foundations, organizing the component library and preparing design specifications for collaboration with developers.',
 
-        titleChallenge: 'Identifying the Challenge',
+        titleChallenge: 'Existing Product Challenges',
         challengeDescription:
-            'As the product evolved, different parts of the experience had developed their own visual patterns and UI decisions. This made consistency harder to maintain and created repeated design work across teams.',
+            'The existing platform combined map-based exploration with filtering, purchasing, order tracking and imagery workflows. These areas needed a more consistent visual and interaction foundation without losing the flexibility required by a complex enterprise product.',
         challengeDescription2:
-            'The goal was to identify those patterns, understand where they diverged, and create a system that could provide a shared foundation without limiting the needs of individual product areas.',
+            'The project used the existing experience as the starting point. The challenge was to reorganize what was already in place and propose a clearer system for the next design direction.',
 
-        goalTitle: 'Our goals',
-        goal1: 'Create the first version of a design system that simplifies user interactions with complex data, enhances collaboration across teams, and builds a foundation for future growth.',
-        goal2: 'Streamline development efforts.',
-        goal3: 'Overcome the limitations of traditional UI approaches in this unique field.',
-        goal4: 'Lay a strong foundation for future growth.',
-        journeyTitle: 'Collaborative Journey',
+        goalTitle: 'Project focus',
+        goal1: 'Reorganize the visual foundations for the proposed direction.',
+        goal2: 'Structure components around recurring product patterns.',
+        goal3: 'Clarify specifications for cross-functional collaboration.',
+        goal4: 'Create a more consistent basis for complex geospatial interactions.',
+        journeyTitle: 'Design System Organization',
         journeyDescription:
-            'The system was developed collaboratively rather than designed in isolation. I worked with designers and other stakeholders to review existing patterns, identify inconsistencies and align on reusable solutions.',
+            'The work connected system-level decisions with real product surfaces. Foundations informed the component library, and the components had to support the filters, timelines and control patterns used within the platform.',
 
-        insightsTitle: 'Gaining Valuable Insights',
+        insightsTitle: 'Interface Audit',
         insightsDescription:
-            'Our first step was to immerse ourselves in Aleph’s ecosystem. Through extensive user interviews, competitive analysis, and design audits, we gained a deep understanding of user needs and platform inconsistencies. Here are some key findings that guided our approach:',
+            'The audit examined existing screens and repeated interface patterns across the platform. The goal was to understand where visual treatment and component structures differed before reorganizing the system.',
         findingsTitle: 'Findings',
         finding1:
-            'Inconsistent Visual Styles: Certain UI elements, such as buttons and cards, varied across the platform, creating a fragmented experience and hindering intuitive navigation.',
+            'The existing interface combined map exploration, filters and purchase workflows that needed a more organized visual hierarchy.',
         finding2:
-            'Missing Design Patterns: The lack of established design patterns for data visualization and interaction led to inconsistent user experiences and developer confusion.',
+            'Foundations needed to be reorganized to support color, typography, spacing, elevation and grids across both dense controls and map-centered surfaces.',
         finding3:
-            'Redundant Development Efforts: Overlapping features were being built by different teams, resulting in wasted resources and maintenance issues.',
-        ideationTitle: 'System Exploration and Development',
+            'Recurring components and patterns needed clearer states and specifications to support more consistent product-level use.',
+        ideationTitle: 'Foundations for the Proposed Direction',
         ideationDescription:
-            'Once the main patterns were identified, I explored how they could be translated into reusable components and foundations. The process involved iterating on structure and visual language before bringing the pieces together into a more cohesive system.',
-        conceptToRealityTitle: 'From Concept to Reality',
+            'I reorganized the foundations around color, typography, spacing, elevation and grids. The work established a structured basis for components and made the proposed visual direction easier to apply across dense interfaces and geospatial map views.',
+        conceptToRealityTitle: 'Architecture to Components',
         conceptToRealityDescription:
-            'The work evolved from identifying inconsistencies into a more structured system of foundations, components and reusable patterns. These pieces provided a common visual language that could be applied across different product experiences.',
+            'The structure progressed from foundations to reusable components and, finally, product-specific patterns. This hierarchy kept the proposed visual direction grounded in real map, filter and purchase workflows.',
 
         componentsTitle: 'Components',
         componentsDescription:
-            'Following the atomic design methodology, the component library includes a range of elements, starting with fundamental building blocks and scaling up to complex components required for data-centered map visualizations and interactions.',
-        resultsTitle: 'Impact',
+            'The library was organized across foundational elements, basic controls and more complex product patterns. Examples include forms, status information, filters, order details, alerts and map-related controls.',
+        resultsTitle: 'Outcome and Limitations',
         resultsDescription:
-            'The culmination of our efforts resulted in a cohesive design system that delivered a consistent user experience across all applications. The impact was both immediate and transformative:',
-        strongBullet1: '50% Reduction',
+            'The project delivered a reorganized foundation, an organized component library and design specifications for the proposed experience. Developer collaboration focused on alignment and handoff readiness.',
+        strongBullet1: 'Completed',
         contentBullet1:
-            'in design-related inquiries from the development team, streamlining communication and reducing friction.',
-        strongBullet2: '40% Increase',
+            'Foundation, component and interaction specifications were prepared as design deliverables.',
+        strongBullet2: 'Collaborative handoff',
         contentBullet2:
-            'in user satisfaction ratings, attributed to improved interface consistency and usability.',
+            'Implementation was planned and the design work was prepared to move into development through direct developer collaboration.',
         contentBullet3:
-            '30% Faster project turnaround times, accelerating the design process and reducing resource allocation.',
+            'Implementation continued after my involvement, so a verified product release or adoption outcome cannot be confirmed from the available evidence.',
         reflectionsTile: 'Reflection',
         reflectionsDescription:
-            'The project reinforced how much of Design Systems work happens beyond the components themselves, understanding existing patterns, aligning people around shared decisions and creating enough structure for the system to evolve over time.',
+            'The project showed that complex interface systems require decisions across foundations, component structures and product interactions—not only visual standardization.',
     },
 ]
 

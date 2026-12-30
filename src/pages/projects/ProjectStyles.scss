@@ -864,6 +864,113 @@
         }
     }
 
+    &__template .aleph-system-hierarchy {
+        display: grid;
+        gap: $size-3;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100%;
+
+        & span {
+            align-items: center;
+            border: 1px solid $color-neutral-blue-300;
+            border-radius: $border-radius-1;
+            display: flex;
+            font-size: 0.875rem;
+            line-height: 1.25;
+            justify-content: center;
+            min-height: 3.5rem;
+            padding: $size-3;
+            text-align: center;
+        }
+
+        @include mq(medium) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    &__template .aleph-featured-timeline {
+        border: 1px solid $color-neutral-blue-300;
+        border-radius: $size-4;
+        display: grid;
+        gap: $size-6;
+        padding: $size-8;
+        width: 100%;
+
+        &__header {
+            max-width: 48rem;
+
+            & > span {
+                color: $color-primary-700;
+            }
+        }
+
+        &__copy {
+            max-width: 48rem;
+
+            & p {
+                margin: 0;
+            }
+        }
+
+        &__visual {
+            display: grid;
+            gap: $size-5;
+            grid-template-columns: minmax(0, 1.55fr) minmax(16rem, 0.45fr);
+
+            & figure {
+                margin: 0;
+                min-width: 0;
+            }
+
+            & .modal__img-container {
+                margin: 0;
+                padding: $size-4;
+            }
+
+            & figcaption {
+                color: $color-text-secondary;
+                font-size: 0.875rem;
+                line-height: 1.5;
+                margin-top: $size-3;
+
+                & strong {
+                    color: $color-text-default;
+                }
+            }
+        }
+
+        &__sequence {
+            display: grid;
+            gap: $size-3;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            list-style: none;
+            margin: 0;
+            padding: 0;
+
+            & li {
+                align-items: center;
+                border-top: 2px solid $color-primary-500;
+                display: flex;
+                font-size: 0.875rem;
+                font-weight: 700;
+                min-height: 3rem;
+                padding-top: $size-3;
+            }
+        }
+
+        @include mq(medium) {
+            padding: $size-5;
+
+            &__visual {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            &__sequence {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+    }
+
     /* ----------  End Definition Section ---------- */
 
     /* ----------  Results Section ---------- */
