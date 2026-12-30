@@ -1,7 +1,7 @@
 // Central SEO config for all main and project pages
 export const seoConfig = {
     home: {
-        title: 'Sebastian González: Design Systems Designer | Design Technologist',
+        title: 'Sebastian González | Design Systems & Product Designer',
         description:
             'Design Systems Designer focused on scalable interfaces, design systems, accessibility, and the intersection of design and code. Based in Bogotá, Colombia.',
         url: 'https://sebastiangonzalez.design/',
@@ -40,7 +40,7 @@ export const seoConfig = {
                 },
                 {
                     '@type': 'WebSite',
-                    name: 'Sebastian González: Design Systems Designer | Design Technologist',
+                    name: 'Sebastian González | Design Systems & Product Designer',
                     url: 'https://sebastiangonzalez.design/',
                     description:
                         'Portfolio and case studies by Sebastian González: Design Systems, UI design, and design-to-code collaboration.',
