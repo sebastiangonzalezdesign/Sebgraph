@@ -452,53 +452,71 @@ export const Hub: ProjectContent[] = [
         contentResume:
             'Hub is a mobile application designed to organize various activities and services related to a cruise itinerary, supporting both pre-cruise planning and onboard experiences.',
         contentResume2:
-            'I worked on redesigning and scaling its design system, focusing on foundations, theming, design tokens and component migration across the product.',
+            'I contributed to auditing the established Design System and restructuring its foundations, token architecture, component library and Figma migration workflow.',
 
-        titleIntroduction: 'Project Overview',
+        titleIntroduction: '01 — Project context',
         contentIntroduction:
-            'I joined the team to support the redesign and scaling of the Hub Design System. The first step was understanding the existing product, identifying inconsistencies and establishing what needed to change before introducing the new system.',
+            'Hub had an established Design System, but its foundations and component dependencies had evolved across the product. The project required a more deliberate structure for foundations, themes and component migration without interrupting active design work.',
 
-        findingsTitle: 'Findings',
+        findingsTitle: '02 — Auditing the existing system',
         finding1:
-            'There was an established workflow process to deliver components, but it wasn’t clear enough.',
+            'Component requests and handoff steps existed, but the workflow lacked enough clarity for consistent review and delivery.',
         finding2:
-            'The interface used different styles for colors and typography, but there wasn’t a solid foundation guide that was scalable.',
+            'Color and typography styles were associated with raw values or local decisions rather than a clearly structured primitive and semantic foundation.',
         finding3:
-            'The handoff process for components was centralized in a single Figma file that worked as a source of truth for developers.',
+            'The existing component library concentrated dependencies and handoff knowledge in one Figma file, increasing the risk of broad changes.',
         finding4:
-            'The Dev team had the initiative to implement a theme model for the app.',
-        whatIDidTitle: 'System Audit & Migration',
+            'Theme work had begun, but the visual system needed a more explicit architecture before it could support consistent light, dark and future brand themes.',
+        whatIDidTitle: '03 — Rebuilding the foundations',
         whatIDidDescription:
-            'To better understand the existing system and needs, I organized a process for component requests and handoff to the development team in Figma, clarifying the workflow and alignment between design and development.',
+            'I reorganized the system around extended primitive scales and semantic tokens. Primitive values provide reusable raw scales, while semantic tokens communicate their intended interface use and can be applied consistently to components.',
 
         inventoryTitle: 'Interface Inventory',
         inventoryDescription:
-            'To better understand the visual styles used throughout the app, I reviewed the existing interface and identified patterns that needed to be consolidated into the new system.',
+            'The interface inventory exposed inconsistent color, typography and component patterns across the product. It provided the basis for deciding which foundations and components needed to be standardized.',
 
-        themeImplementationyTitle: 'Theme setup',
+        themeImplementationyTitle: '04 — Designing the theme architecture',
         themeImplementationyDescription:
-            'The initial scope was to implement themes based on the existing brand colors and typography. This created a shared process for defining and applying the visual system across the product.',
+            'The theme model used semantic categories to connect values to interface roles. This supported the initial light/dark direction and created a foundation for future multiple-brand themes without claiming that every theme or platform implementation was completed.',
         foundationsTitle: 'Foundations',
         foundationsDescription:
-            'Foundations were redefined across colors, typography, elevation, spacing, icons and branding to establish a scalable model for the entire component library.',
+            'The foundation work covered color, typography, spacing, elevation and icons. Independent scales made the values easier to extend while reducing duplicated or ambiguous naming.',
+        primitiveTitle: 'Primitive tokens',
+        primitiveDescription:
+            'Independent scales for color, spacing, typography, elevation and other foundational values.',
+        semanticTitle: 'Semantic tokens',
+        semanticDescription:
+            'Meaningful tokens reference primitives for roles such as background, surface, content and action.',
+        themeTokenTitle: 'Theme configuration',
+        themeTokenDescription:
+            'Semantic roles were configured for light and dark themes and prepared for future brand themes.',
+        componentTokenTitle: 'Component consumption',
+        componentTokenDescription:
+            'Components consume semantic tokens through documented usage examples and interface states.',
         tokensTitle: 'Design Tokens',
         tokensDescription:
-            'Global tokens define reusable values, while semantic tokens connect those values to their intended UI meaning. Initial tokens focused on colors and typography, creating a flexible foundation for the interface.',
+            'Primitive tokens describe raw values. Semantic tokens translate those values into interface meaning, such as background, surface, content or action roles. The separation keeps visual meaning independent from a single implementation value.',
         componentsTitle: 'Components Migration',
         componentsDescription:
-            'After exploring alternatives, I worked through the existing component library and identified where components needed to be updated or replaced as part of the migration to the new system. Components were reviewed together with development to align Figma specs with implementation.',
-        pagesTitle: 'Pages Migration',
+            'I proposed and established a new Figma component library, reviewed and updated components against the rebuilt foundations and semantic tokens, and created links to the updated component structures. Component organization retained the existing Atoms, Molecules, Organisms and Templates sections, which were stakeholder and development-team conventions. Alphabetical organization was considered as a possible future improvement, rather than an implemented change.',
+        pagesTitle: '06 — Product screen migration',
         pagesDescription:
-            'The current product screens also needed to be aligned with the new system. I reviewed existing pages and identified where the new foundations, tokens and components needed to replace older patterns.',
-        resultsTitle: 'The Results',
+            'The design-side migration continued through existing product design files. I updated screens using copies of the new components and completed this migration to the point of my involvement. The work was design-side Figma migration, not verified production implementation.',
+        migrationTitle: '05 — A controlled migration strategy',
+        migrationDescription:
+            'The existing Figma library was preserved as the legacy source while a new independent library became the migration target. Direct restructuring was risky because component dependencies crossed active design files and multiple stakeholders reviewed the same components. Separating the libraries avoided confusion, protected existing work and gave the new architecture a controlled place to evolve.',
+        governanceTitle: '07 — Governance and engineering collaboration',
+        governanceDescription:
+            'I defined and documented component request and handoff steps in Figma, clarifying design and development responsibilities and the information needed before implementation. I collaborated with developers during implementation validation and documented component specifications. Engineering migration was partial and still required platform-specific clarification across iOS and Android as well as engineering bandwidth.',
+        resultsTitle: '08 — Outcome and limitations',
         resultsBullet1:
-            'Design system adoption increased among developers and product teams.',
+            'Established an audit-based primitive and semantic foundation structure for color, typography, spacing, elevation and icons.',
         resultsBullet2:
-            'The handoff process became smoother through token documentation and standardized patterns.',
+            'Created a controlled Figma migration target and separated it from the legacy component library.',
         resultsBullet3:
-            'Discrepancies between design mockups and implementation were reduced.',
+            'Completed design-side component and product-screen updates to the point of my involvement.',
         resultsBullet4:
-            'The color structure is prepared to support additional brand themes.',
+            'Implementation migration remained ongoing: not every component was migrated, and platform-specific engineering constraints required further clarification.',
     },
 ]
 

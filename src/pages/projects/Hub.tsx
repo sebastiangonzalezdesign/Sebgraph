@@ -62,7 +62,7 @@ const Hub = () => {
                                 loading="lazy"
                                 width={1000}
                                 height={360}
-                                alt="Design System"
+                                alt="Hub mobile application and Design System project overview"
                             />
                             <div className="project-info__text-box">
                                 <span className="paragraph__300--medium">
@@ -91,7 +91,7 @@ const Hub = () => {
                                 Theme Architecture
                             </span>
                             <span className="modal__role-tag">
-                                Mobile & Web
+                                Figma Migration
                             </span>
                             <span className="modal__role-tag">Foundations</span>
                         </div>
@@ -99,18 +99,18 @@ const Hub = () => {
                             className="paragraph__100--bold"
                             style={{ marginBottom: '1rem' }}
                         >
-                            Focus: Redesigned and scaled a mobile design system
-                            with theming architecture that reduced duplication
-                            across mobile and web platforms.
+                            Focus: Audited an established Design System and
+                            reorganized its foundations, tokens and component
+                            migration model for the proposed product direction.
                         </p>
                         <div className="modal__collaboration-callout">
                             <p className="paragraph__200--medium">
                                 <strong>Engineering Partnership:</strong>{' '}
-                                Collaborated closely with front-end teams using
-                                Storybook and token pipelines to ensure
-                                Figma-to-code parity across Jetpack Compose
-                                (Android), SwiftUI (iOS), and React (Web)
-                                implementations.
+                                Collaborated with developers on design
+                                specifications and implementation validation.
+                                Component and platform migrations remained
+                                ongoing and have not been represented as
+                                complete production outcomes.
                             </p>
                         </div>
                     </section>
@@ -152,13 +152,19 @@ const Hub = () => {
                     </section>
 
                     {/* Section What I did */}
-                    <section className="modal__template">
+                    <section className="modal__template hub-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
-                                {dataPortfolio.whatIDidTitle}
+                                02 — Auditing the request and handoff workflow
                             </h1>
                             <p className="paragraph__100--regular modal__paragraph">
-                                {dataPortfolio.whatIDidDescription}
+                                I reviewed the established component request
+                                process and documented how designers, the Design
+                                System team and developers moved a component from
+                                review to implementation. The goal was to make
+                                ownership and handoff steps explicit without
+                                implying that engineering work belonged entirely
+                                to design.
                             </p>
                         </article>
                         <ImageModalZoom src="https://sebastiangonzalez.design/images/projects/hub/process.webp">
@@ -173,14 +179,20 @@ const Hub = () => {
                                     loading="lazy"
                                     width={1920}
                                     height={1080}
-                                    alt="What I did?"
+                                    alt="Hub component request and handoff workflow diagram"
                                 />
                             </picture>
                         </ImageModalZoom>
+                        <p className="paragraph__200--regular modal__text hub-case-study__caption">
+                            <strong>Workflow evidence:</strong> this diagram
+                            clarifies component review, approval and handoff
+                            responsibilities across the Design System and
+                            development teams.
+                        </p>
                     </section>
 
                     {/* Interface Inventory */}
-                    <section className="modal__template">
+                    <section className="modal__template hub-case-study__template">
                         <article className="modal__secondary-text-box">
                             <h3 className="heading__100--bold modal__subtitle">
                                 {dataPortfolio.inventoryTitle}
@@ -201,22 +213,82 @@ const Hub = () => {
                                     loading="lazy"
                                     width={1920}
                                     height={1080}
-                                    alt="Interface inventory"
+                                    alt="Hub interface inventory showing inconsistent current color and typography styles"
                                 />
                             </picture>
                         </ImageModalZoom>
+                        <p className="paragraph__200--regular modal__text hub-case-study__caption">
+                            <strong>Audit evidence:</strong> recurring interface
+                            styles and component examples reveal the scope of
+                            the consolidation required.
+                        </p>
                     </section>
 
                     {/* Theme Implementation */}
-                    <section className="modal__template">
+                    <section className="modal__template hub-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
-                                {dataPortfolio.themeImplementationyTitle}
+                                {dataPortfolio.whatIDidTitle}
                             </h1>
                             <p className="paragraph__100--regular modal__paragraph">
+                                {dataPortfolio.whatIDidDescription}
+                            </p>
+                        </article>
+                        <article className="modal__secondary-text-box">
+                            <h3 className="heading__100--bold modal__subtitle">
+                                {dataPortfolio.themeImplementationyTitle}
+                            </h3>
+                            <p className="paragraph__100--medium modal__text">
                                 {dataPortfolio.themeImplementationyDescription}
                             </p>
                         </article>
+                        <div
+                            className="hub-token-architecture"
+                            aria-label="Primitive, semantic and component token architecture"
+                        >
+                            <article>
+                                <span>01</span>
+                                <h3 className="heading__200--bold">
+                                    {dataPortfolio.primitiveTitle}
+                                </h3>
+                                <p className="paragraph__100--medium">
+                                    {dataPortfolio.primitiveDescription}
+                                </p>
+                            </article>
+                            <article>
+                                <span>02</span>
+                                <h3 className="heading__200--bold">
+                                    {dataPortfolio.semanticTitle}
+                                </h3>
+                                <p className="paragraph__100--medium">
+                                    {dataPortfolio.semanticDescription}
+                                </p>
+                            </article>
+                            <article>
+                                <span>03</span>
+                                <h3 className="heading__200--bold">
+                                    {dataPortfolio.themeTokenTitle}
+                                </h3>
+                                <p className="paragraph__100--medium">
+                                    {dataPortfolio.themeTokenDescription}
+                                </p>
+                            </article>
+                            <article>
+                                <span>04</span>
+                                <h3 className="heading__200--bold">
+                                    {dataPortfolio.componentTokenTitle}
+                                </h3>
+                                <p className="paragraph__100--medium">
+                                    {dataPortfolio.componentTokenDescription}
+                                </p>
+                            </article>
+                        </div>
+                        <p className="paragraph__200--regular hub-case-study__architecture-path">
+                            Primitive values <span aria-hidden="true">→</span>{' '}
+                            Semantic meaning <span aria-hidden="true">→</span>{' '}
+                            Theme configuration <span aria-hidden="true">→</span>{' '}
+                            Component application
+                        </p>
 
                         {/* Foundations */}
                         <article className="modal__secondary-text-box">
@@ -239,7 +311,7 @@ const Hub = () => {
                                     loading="lazy"
                                     width={1920}
                                     height={1080}
-                                    alt="Foundations"
+                                    alt="Hub restructured foundation guide for colors, typography and interface styles"
                                 />
                             </picture>
                         </ImageModalZoom>
@@ -266,15 +338,64 @@ const Hub = () => {
                                     loading="lazy"
                                     width={1920}
                                     height={1080}
-                                    alt="Design Tokens"
+                                    alt="Hub primitive and semantic token architecture with color and typography examples"
                                 />
                             </picture>
                         </ImageModalZoom>
 
+                        <article className="modal__secondary-text-box">
+                            <h3 className="heading__100--bold modal__subtitle">
+                                {dataPortfolio.migrationTitle}
+                            </h3>
+                            <p className="paragraph__100--medium modal__text">
+                                {dataPortfolio.migrationDescription}
+                            </p>
+                        </article>
+                        <div
+                            className="hub-library-migration"
+                            aria-label="Parallel Figma library migration strategy"
+                        >
+                            <div className="hub-library-migration__libraries">
+                                <article className="hub-library-migration__legacy">
+                                    <span>Legacy library</span>
+                                    <h3 className="heading__200--bold">
+                                        Preserved independently
+                                    </h3>
+                                    <p className="paragraph__100--medium">
+                                        Existing components and dependencies remained
+                                        intact and continued to support active product
+                                        design files.
+                                    </p>
+                                </article>
+                                <span
+                                    className="hub-library-migration__arrow"
+                                    aria-hidden="true"
+                                >
+                                    →
+                                </span>
+                                <article className="hub-library-migration__new">
+                                    <span>New library</span>
+                                    <h3 className="heading__200--bold">
+                                        Independent migration target
+                                    </h3>
+                                    <p className="paragraph__100--medium">
+                                        Rebuilt foundations, semantic tokens and updated
+                                        components evolved in a separate library for
+                                        controlled review and progressive adoption.
+                                    </p>
+                                </article>
+                            </div>
+                            <p className="paragraph__200--regular hub-library-migration__direction">
+                                <strong>Long-term direction:</strong> progressively
+                                adopt the new library, then deprecate the old library
+                                once the migration is complete.
+                            </p>
+                        </div>
+
                         {/* Components */}
                         <article className="modal__secondary-text-box">
                             <h3 className="heading__100--bold modal__subtitle">
-                                {dataPortfolio.componentsTitle}
+                                06 — Component and product migration
                             </h3>
                             <p className="paragraph__100--medium ">
                                 {dataPortfolio.componentsDescription}
@@ -293,10 +414,16 @@ const Hub = () => {
                                     loading="lazy"
                                     width={1920}
                                     height={1080}
-                                    alt="Components Migration"
+                                    alt="Old and new Hub Figma component libraries with their migration and handoff pages"
                                 />
                             </picture>
                         </ImageModalZoom>
+                        <p className="paragraph__200--regular modal__text hub-case-study__caption">
+                            <strong>Migration approach:</strong> the legacy and
+                            new libraries were separated while the new library
+                            became the independent target for updated
+                            foundations and components.
+                        </p>
 
                         {/* Pages */}
                         <article className="modal__secondary-text-box">
@@ -320,27 +447,38 @@ const Hub = () => {
                                     loading="lazy"
                                     width={1920}
                                     height={1080}
-                                    alt="Pages Migration"
+                                    alt="Hub product screens migrated to the new light and dark component styles"
                                 />
                             </picture>
                         </ImageModalZoom>
+                        <p className="paragraph__200--regular modal__text hub-case-study__caption">
+                            <strong>Design migration evidence:</strong> existing
+                            product screens were updated using the new
+                            components. This is design-side Figma work, not a
+                            verified completed code migration.
+                        </p>
+                        <article className="modal__secondary-text-box">
+                            <h3 className="heading__100--bold modal__subtitle">
+                                {dataPortfolio.governanceTitle}
+                            </h3>
+                            <p className="paragraph__100--medium modal__text">
+                                {dataPortfolio.governanceDescription}
+                            </p>
+                        </article>
                     </section>
 
                     {/* <!-- Results --> */}
-                    <section className="modal__other-projects modal__end">
+                    <section className="modal__other-projects modal__end hub-case-study__outcome">
                         <article className="modal__secondary-text-box">
                             <h3 className="display__100--bold modal__subtitle">
                                 {dataPortfolio.resultsTitle}
                             </h3>
-                            <ul className="p-20">
+                            <ul className="hub-case-study__outcome-list">
                                 <li className="mt-20">
                                     {dataPortfolio.resultsBullet1}
                                 </li>
-                                <br />
                                 <li>{dataPortfolio.resultsBullet2}</li>
-                                <br />
                                 <li>{dataPortfolio.resultsBullet3}</li>
-                                <br />
                                 <li>{dataPortfolio.resultsBullet4}</li>
                             </ul>
                         </article>
@@ -351,22 +489,29 @@ const Hub = () => {
                                 className="heading__200--bold"
                                 style={{ marginBottom: '1rem' }}
                             >
-                                System Impact & Future Readiness
+                                Completed work
                             </h4>
                             <p
                                 className="paragraph__200--medium"
                                 style={{ marginBottom: '1rem' }}
                             >
-                                The migration established a more structured
-                                foundation for the product, bringing
-                                foundations, tokens, themes and reusable
-                                components into a more consistent system.
+                                The work established a more structured
+                                foundation, a migration target for components,
+                                and a clearer design-side workflow. The Figma
+                                library and product screens were updated as part
+                                of the design migration.
                             </p>
+                            <h4
+                                className="heading__200--bold"
+                                style={{ marginBottom: '0.75rem' }}
+                            >
+                                Implementation status
+                            </h4>
                             <p className="paragraph__200--medium">
-                                <strong>Future Foundation:</strong> Built
-                                foundations for future dark mode and
-                                localization support, establishing scalable
-                                architecture for international expansion.
+                                Some foundation migrations had started in code,
+                                but components and platform-specific work remained
+                                incomplete. The project should not be presented
+                                as full platform parity or production adoption.
                             </p>
                         </div>
 
