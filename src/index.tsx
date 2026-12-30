@@ -1,5 +1,5 @@
 import React from 'react'
-import ReactDOM from 'react-dom/client' // Change the import here
+import { createRoot } from 'react-dom/client'
 import './index-critical.scss'
 import App from './App'
 import { initGA } from './services/analytics'
@@ -13,12 +13,10 @@ if (!rootElement) {
 // Initialize Google Analytics
 initGA()
 
-// Create a root element
-const root = ReactDOM.createRoot(rootElement)
-
-// Render the app
-root.render(
+const app = (
     <React.StrictMode>
         <App />
     </React.StrictMode>
 )
+
+createRoot(rootElement).render(app)

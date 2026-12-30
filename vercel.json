@@ -85,7 +85,20 @@
             "permanent": true
         }
     ],
-    "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+    "rewrites": [
+        { "source": "/", "destination": "/index.html" },
+        { "source": "/about", "destination": "/about/index.html" },
+        { "source": "/cv", "destination": "/cv/index.html" },
+        { "source": "/motion-ui-kit", "destination": "/motion-ui-kit/index.html" },
+        { "source": "/projects/affirm", "destination": "/projects/affirm/index.html" },
+        { "source": "/projects/MUIK", "destination": "/projects/MUIK/index.html" },
+        { "source": "/projects/startoken", "destination": "/projects/startoken/index.html" },
+        { "source": "/projects/aleph", "destination": "/projects/aleph/index.html" },
+        { "source": "/projects/avexpert", "destination": "/projects/avexpert/index.html" },
+        { "source": "/projects/essilor", "destination": "/projects/essilor/index.html" },
+        { "source": "/projects/landing", "destination": "/projects/landing/index.html" },
+        { "source": "/projects/solvefortomorrow", "destination": "/projects/solvefortomorrow/index.html" }
+    ],
     "headers": [
         {
             "source": "/(.*)",
