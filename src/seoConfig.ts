@@ -242,20 +242,20 @@ export const seoConfig = {
         },
     },
     startoken: {
-        title: 'Startoken: Design Token Pipeline & Figma Integration',
+        title: 'Startoken — Design Token Management Platform',
         description:
-            'A design token pipeline built with TypeScript that connects Figma variables to production-ready CSS, with token normalization, aliases, and multi-theme support.',
+            'An independent design token platform for naming, processing, Figma Variables integration, alias resolution, libraries, preview and CSS, SCSS or JSON output.',
         url: 'https://sebastiangonzalez.design/projects/startoken',
         robots: 'index, follow',
-        image: 'https://sebastiangonzalez.design/images/projects/startoken/project.png',
+        image: 'https://sebastiangonzalez.design/images/projects/startoken/project-startoken.webp',
         type: 'article',
         structuredData: {
             '@context': 'https://schema.org',
             '@type': 'CreativeWork',
-            name: 'Startoken Design Token Pipeline',
+            name: 'Startoken — Design Token Management Platform',
             url: 'https://sebastiangonzalez.design/projects/startoken',
             description:
-                'Design token pipeline built with TypeScript that transforms Figma variables into production-ready CSS with token normalization and multi-theme support.',
+                'Independent design token platform for naming, processing, Figma Variables integration, alias resolution, libraries, preview and development-oriented outputs.',
             author: {
                 '@type': 'Person',
                 name: 'Sebastian González',
