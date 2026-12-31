@@ -68,11 +68,11 @@ const Startoken = () => {
                         <article className="project-info__container">
                             <img
                                 className="project-info__img"
-                                src="https://sebastiangonzalez.design/images/projects/startoken/project-startoken.webp"
+                                src="/images/projects/startoken/project-startoken.webp"
                                 loading="lazy"
                                 width={1000}
                                 height={360}
-                                alt="Startoken Design Token Pipeline"
+                                alt="Startoken design token management platform"
                             />
                             <div className="project-info__text-box">
                                 <span className="paragraph__300--medium">
@@ -109,11 +109,11 @@ const Startoken = () => {
                             className="paragraph__100--medium"
                             style={{ marginBottom: '1rem' }}
                         >
-                            A system for moving design tokens from Figma through
-                            predictable transformation stages into production
-                            code. The pipeline handles normalization, alias
-                            resolution, theme extraction, and multi-format
-                            output as discrete, testable steps.
+                            A system for moving design tokens from Figma and
+                            structured input through normalization, alias
+                            resolution, theme handling, and CSS, SCSS, or JSON
+                            output. The web pipeline, Figma plugin, and API
+                            integration are separate implementation surfaces.
                         </p>
                     </section>
 
@@ -133,7 +133,7 @@ const Startoken = () => {
                     </section>
 
                     {/* Section 2: Problem */}
-                    <section className="modal__template">
+                    <section className="modal__template startoken-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
                                 {dataPortfolio.problemTitle}
@@ -161,7 +161,7 @@ const Startoken = () => {
                     </section>
 
                     {/* Section 3: Strategy */}
-                    <section className="modal__template">
+                    <section className="modal__template startoken-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
                                 {dataPortfolio.strategyTitle}
@@ -211,7 +211,7 @@ const Startoken = () => {
                     </section>
 
                     {/* Section 4: Architecture */}
-                    <section className="modal__template">
+                    <section className="modal__template startoken-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
                                 {dataPortfolio.architectureTitle}
@@ -223,15 +223,15 @@ const Startoken = () => {
                             </div>
                         </article>
 
-                        <ImageModalZoom src="https://sebastiangonzalez.design/images/projects/startoken/pipeline-architecture.webp">
+                        <ImageModalZoom src="/images/projects/startoken/pipeline-architecture.webp">
                             <picture className="modal__img-container">
                                 <source
-                                    srcSet="https://sebastiangonzalez.design/images/projects/startoken/pipeline-architecture.webp"
+                                    srcSet="/images/projects/startoken/pipeline-architecture.webp"
                                     media="(max-width:900px)"
                                 />
                                 <img
                                     className="modal__img-complete"
-                                    src="https://sebastiangonzalez.design/images/projects/startoken/pipeline-architecture.webp"
+                                    src="/images/projects/startoken/pipeline-architecture.webp"
                                     loading="lazy"
                                     width={1920}
                                     height={1080}
@@ -300,7 +300,7 @@ const Startoken = () => {
                     </section>
 
                     {/* Section 5: System Design Decisions */}
-                    <section className="modal__template">
+                    <section className="modal__template startoken-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
                                 {dataPortfolio.systemDecisionsTitle}
@@ -350,7 +350,7 @@ const Startoken = () => {
                     </section>
 
                     {/* Section 6: Execution */}
-                    <section className="modal__template">
+                    <section className="modal__template startoken-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
                                 {dataPortfolio.executionTitle}
@@ -370,9 +370,9 @@ const Startoken = () => {
                             </p>
                         </article>
                         <Video
-                            src="https://sebastiangonzalez.design/images/projects/startoken/end-end-app.mp4"
+                            src="/images/projects/startoken/end-end-app.mp4"
                             className="modal__video"
-                            poster="https://sebastiangonzalez.design/images/projects/startoken/end-end-app.webp"
+                            poster="/images/projects/startoken/project-startoken.webp"
                             muted={true}
                             loop={true}
                             autoPlay={true}
@@ -390,9 +390,9 @@ const Startoken = () => {
                             </p>
                         </article>
                         <Video
-                            src="https://sebastiangonzalez.design/images/projects/startoken/Figma-plugin.mp4"
+                            src="/images/projects/startoken/Figma-plugin.mp4"
                             className="modal__video"
-                            poster="https://sebastiangonzalez.design/images/projects/startoken/Figma-plugin.webp"
+                            poster="/images/projects/startoken/pipeline-architecture.webp"
                             muted={true}
                             loop={true}
                             autoPlay={true}
@@ -411,9 +411,9 @@ const Startoken = () => {
                             </p>
                         </article>
                         <Video
-                            src="https://sebastiangonzalez.design/images/projects/startoken/preview.mp4"
+                            src="/images/projects/startoken/preview.mp4"
                             className="modal__video"
-                            poster="https://sebastiangonzalez.design/images/projects/startoken/preview.webp"
+                            poster="/images/projects/startoken/project-startoken.webp"
                             muted={true}
                             loop={true}
                             autoPlay={true}
@@ -431,10 +431,42 @@ const Startoken = () => {
                                 {dataPortfolio.execution4Description}
                             </p>
                         </article>
+                        <Video
+                            src="/images/projects/startoken/naming-playground.mp4"
+                            className="modal__video"
+                            poster="/images/projects/startoken/project-startoken.webp"
+                            muted={true}
+                            loop={true}
+                            autoPlay={true}
+                            controls={false}
+                            preload="metadata"
+                            loading="lazy"
+                        />
+
+                        {/* Execution 5: Token Libraries */}
+                        <article className="modal__secondary-text-box">
+                            <h3 className="heading__100--bold modal__subtitle">
+                                {dataPortfolio.execution5Title}
+                            </h3>
+                            <p className="paragraph__100--medium modal__text">
+                                {dataPortfolio.execution5Description}
+                            </p>
+                        </article>
+                        <Video
+                            src="/images/projects/startoken/my-library.mp4"
+                            className="modal__video"
+                            poster="/images/projects/startoken/project-startoken.webp"
+                            muted={true}
+                            loop={true}
+                            autoPlay={true}
+                            controls={false}
+                            preload="metadata"
+                            loading="lazy"
+                        />
                     </section>
 
                     {/* Section 7: Outcome */}
-                    <section className="modal__template">
+                    <section className="modal__template startoken-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
                                 {dataPortfolio.outcomeTitle}
@@ -451,7 +483,7 @@ const Startoken = () => {
                     </section>
 
                     {/* Section 8: What I Learned */}
-                    <section className="modal__template">
+                    <section className="modal__template startoken-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
                                 {dataPortfolio.learnedTitle}
@@ -506,23 +538,6 @@ const Startoken = () => {
                             </ul>
                         </div>
 
-                        <ImageModalZoom src="https://sebastiangonzalez.design/images/projects/startoken/early-impact.webp">
-                            <picture className="modal__img-container mb-20">
-                                <source
-                                    srcSet="https://sebastiangonzalez.design/images/projects/startoken/early-impact.webp"
-                                    media="(max-width:900px)"
-                                />
-                                <img
-                                    className="modal__img-complete"
-                                    src="https://sebastiangonzalez.design/images/projects/startoken/early-impact.webp"
-                                    loading="lazy"
-                                    width={1920}
-                                    height={1080}
-                                    alt="Startoken impact"
-                                />
-                            </picture>
-                        </ImageModalZoom>
-
                         <Button
                             className="modal__button-project"
                             href="https://www.startoken.co/"
@@ -536,7 +551,7 @@ const Startoken = () => {
                     </section>
 
                     {/* Section 8: Why This Matters */}
-                    <section className="modal__template">
+                    <section className="modal__template startoken-case-study__template">
                         <article className="mb-20 modal__main-text-box">
                             <h1 className="display__100--bold modal__title modal__main-text-box">
                                 {dataPortfolio.whyThisMattersTitle}

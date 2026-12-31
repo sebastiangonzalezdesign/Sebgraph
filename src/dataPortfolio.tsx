@@ -524,7 +524,7 @@ export const Startoken: ProjectContent[] = [
     {
         id: 7,
         key: 'startoken',
-        headTitle: 'Startoken, Design Token Pipeline',
+        headTitle: 'Startoken — Design Token Management Platform',
         roleTitle: 'Role:',
         role: 'Design Systems · Design Tokens · Frontend Implementation',
         dateTitle: 'Date:',
@@ -532,14 +532,14 @@ export const Startoken: ProjectContent[] = [
         companyTitle: 'Company:',
         company: 'Personal Product',
 
-        subtitleResume: 'Simple & Smart Token Naming',
+        subtitleResume: 'Design tokens from definition to code',
         titleResume: 'Startoken',
         tagline:
-            'From Figma variables to production-ready tokens through a custom pipeline',
+            'From Figma variables to structured token workflows',
         contentResume:
-            'I built Startoken to explore a problem I kept seeing in design systems: the gap between how tokens are created in design tools and how they eventually need to work in code. I wanted to make token naming and transformation more predictable while keeping the system flexible enough to support different themes, platforms and implementation needs.',
+            'Startoken is an independent tooling platform for creating and naming design tokens, resolving relationships, extracting Figma Variables and preparing CSS, SCSS or JSON output.',
         contentResume2:
-            'The project grew from a naming tool into a broader token pipeline, connecting Figma variables with structured, code-ready output.',
+            'The platform connects token generation, reusable libraries, live preview and Figma workflows with a code-oriented export pipeline.',
 
         // --- 1. Context ---
         contextTitle: 'Context',
@@ -565,7 +565,7 @@ export const Startoken: ProjectContent[] = [
             'Rather than building another interface for editing tokens, I designed a pipeline that could take structured token data and transform it through a series of predictable steps.',
         strategy1Title: 'Start with a standard',
         strategy1:
-            'Use the W3C Design Tokens Community Group format as the foundation for token structure and interoperability.',
+            'Use a DTCG-aligned token shape as the foundation for supported token structure, aliases and theme handling.',
         strategy2Title: 'Separate concerns',
         strategy2:
             'Keep extraction, normalization, transformation and output as distinct stages instead of combining them into one process.',
@@ -579,81 +579,84 @@ export const Startoken: ProjectContent[] = [
         // --- 4. Architecture ---
         architectureTitle: 'Architecture',
         architectureDescription:
-            'The pipeline is organized as a sequence of independent stages. Each stage transforms or validates the token data before passing it forward, making the system easier to reason about and extend.',
+            'The pipeline separates each transformation step so token data can be validated and inspected as it moves from input to export.',
         architecturePipeline:
-            'Figma → Plugin → Normalizer → Resolver → Transformer → UI Preview → Output',
+            'Figma Variables → Plugin Sync or Web Input → Normalizer → Resolver → CSS/SCSS/JSON Output → Preview',
 
-        architectureDetail1Title: 'Why W3C DTCG standard?',
+        architectureDetail1Title: 'Why a DTCG-aligned structure?',
         architectureDetail1:
-            'Decision: Adopt W3C DTCG as the canonical token format instead of a custom schema. Trade-off: DTCG is still a draft spec, some edge cases (composite tokens, multi-value types) lack full definition. Adopting early means committing to a moving target. Outcome: Vendor-neutral interoperability. Tokens produced by Startoken can be consumed by Style Dictionary, Figma Tokens, or any DTCG-compliant tool without adapters. Standardizing early avoids migration debt when the spec stabilizes.',
+            'Problem: Align design-tool exports with a predictable token structure. Implementation: Startoken uses DTCG-shaped $value and $type properties for supported tokens. Trade-off: It supports a selected subset of types and excludes arrays and unsupported composite structures, so this is not full DTCG interoperability.',
 
         architectureDetail2Title:
             'Why a custom engine instead of existing tools?',
         architectureDetail2:
-            'Decision: Build a purpose-built TypeScript engine rather than extending Style Dictionary or Theo. Trade-off: Higher upfront effort. No community plugin ecosystem. Full ownership of maintenance and edge case handling. Outcome: Complete control over the normalization → resolution → transformation flow. Style Dictionary assumes tokens are already well-structured; Startoken handles the messy reality of raw Figma exports. The engine runs identically in browser, Node, and Figma sandbox, something no existing tool supports natively.',
+            'Problem: Keep normalization and output transformations independently testable. Implementation: The monorepo uses a purpose-built TypeScript engine for alias resolution and CSS/SCSS/JSON transformation. Trade-off: The engine requires its own maintenance. The Figma plugin uses a separate implementation and does not consume the same package.',
 
         architectureDetail3Title: 'How alias resolution works',
         architectureDetail3:
-            "Tokens frequently reference other tokens in chains: color.primary → brand.blue.500 → palette.blue → #2563EB. The Resolver builds a directed dependency graph of all token references, then walks each chain to its terminal value. During traversal, it tracks visited nodes, if a token appears twice in the same chain, that's a cycle, and the resolver throws a descriptive error instead of entering an infinite loop. The output is a flat map where every token holds its fully resolved concrete value. This guarantees that downstream transformers never encounter unresolved references.",
+            "Aliases such as {color.brand.primary} are validated and followed recursively. Resolved values are memoized, while missing references and circular chains return descriptive errors instead of continuing silently. The result is a flat resolved map used by CSS, SCSS, JSON and live preview.",
 
         architectureDetail4Title: 'Trade-offs and limitations',
         architectureDetail4:
-            "Client-side processing: All token resolution happens in the browser. This enables instant preview and zero-backend deployment, but limits throughput for very large token sets (1,000+). The resolver is O(n·d) where n = token count and d = average alias depth, acceptable for most design systems, but a bottleneck at extreme scale. Single-pass normalization: The normalizer assumes Figma's current variable export format. If Figma changes their API structure, the normalizer breaks. This is isolated by design, only one stage needs updating. No runtime validation: The pipeline trusts that input conforms to expected shapes after normalization. Adding JSON Schema validation at stage boundaries would improve robustness but add processing overhead.",
+            "Parsing, resolution and preview run in the web application. Supabase provides persistence and synchronization, while separate plugin and API integrations handle Figma and GitHub workflows. Normalization is limited to the current Startoken format and plain DTCG-shaped input; unsupported structures may require mapping work.",
 
         architectureDetail5Title: 'Theme extraction',
         architectureDetail5:
-            'The engine detects theme-scoped tokens (light/dark/brand variants) and generates separate output sets per theme. Themes map to data attributes at runtime, [data-theme="dark"] scopes CSS custom properties without specificity conflicts or token duplication. This separation happens at the token level, not the CSS level, so each theme output is a complete, self-contained token set.',
+            'The engine detects light/dark theme structures and merges theme-specific semantics with foundation tokens before resolution. The web pipeline can generate theme-aware CSS and preview values. This is implemented source behavior, not a verified production deployment or measured CSS conflict guarantee.',
         architectureMonorepo:
-            '@startoken/engine is the shared core, a zero-dependency TypeScript module that runs in Node, browser, or Figma sandbox. The monorepo strategy ensures this single engine is consumed by the web app, Figma plugin, and future API/CLI clients, preventing logic duplication across surfaces.',
+            '@startoken/engine is a zero-runtime-dependency TypeScript package used by the monorepo web application. The Figma plugin has a separate implementation, and the API repository provides GitHub synchronization rather than consuming the monorepo engine.',
 
         // --- 5. System Design Decisions ---
         systemDecisionsTitle: 'System Design Decisions',
         systemDecisionsDescription:
-            'Each decision below reflects a trade-off between flexibility, maintainability and implementation complexity.',
+            'These decisions separate token structure, processing and integration boundaries while documenting their trade-offs.',
 
         systemDecision1Title: 'Zero-dependency TypeScript engine',
         systemDecision1:
-            'Decision: No external runtime dependencies in the core engine. Trade-off: Reimplemented utilities that libraries like lodash provide (deep merge, path traversal). More code to maintain. Outcome: The engine runs in any JavaScript environment, browser, Node, Figma plugin sandbox, without polyfills, bundler configuration, or environment detection. Deployment surface is unlimited.',
+            'Decision: Keep the core engine free of runtime dependencies. Trade-off: Common utilities are maintained locally. Result: The engine can be bundled for browser and Node use, and resolver and transformer behavior can be tested independently. The plugin does not share this package implementation.',
 
         systemDecision2Title: 'Client-side processing vs backend',
         systemDecision2:
-            "Decision: All token processing happens in the browser, not a server. Trade-off: No persistent storage between sessions. Limited by browser memory for extremely large token sets. Can't trigger CI/CD pipelines directly. Outcome: Zero infrastructure cost. Instant preview without network latency. Users see token transformations in real-time as they modify inputs. The engine can later be deployed server-side without code changes, it's environment-agnostic by design.",
+            "Decision: Run parsing, resolution and transformation in the browser. Trade-off: Processing stays client-side, while Supabase handles persistence and a separate API handles GitHub synchronization. Result: The web workflow can preview and export token output without presenting browser processing as verified production infrastructure.",
 
         systemDecision3Title: 'Normalization as a first-class pipeline stage',
         systemDecision3:
-            'Decision: Treat Figma-to-DTCG conversion as an explicit, isolated pipeline stage rather than inline preprocessing. Trade-off: Adds a processing step and requires maintaining a mapping layer that tracks Figma\'s export format. Outcome: Clean separation between "Figma\'s world" and "the token system." If Figma changes their variable export structure, only the normalizer needs updating, the resolver and transformer are unaffected. Also enables non-Figma inputs (JSON files, API responses) to enter the pipeline at the same boundary.',
+            "Decision: Treat Figma-to-DTCG conversion as an explicit normalization stage. Trade-off: It requires mapping Figma variable structures and maintaining that boundary. Result: Figma extraction, token normalization, alias resolution and export remain independent. JSON or API inputs can enter the pipeline after normalization instead of requiring a separate implementation.",
 
         systemDecision4Title: 'Theme separation at the token level',
         systemDecision4:
-            'Decision: Extract themes (light/dark/brand) during token resolution, producing separate token sets per theme, not at the CSS output level. Trade-off: Increases the number of output artifacts (one file per theme per format). Requires consumers to load the correct theme set. Outcome: Each theme output is a complete, self-contained token set. No CSS specificity conflicts between themes. Runtime switching uses data attributes ([data-theme="dark"]) scoping CSS custom properties. Themes can be loaded on demand, reducing initial payload.',
+            'Decision: Extract light/dark theme structures during normalization and resolve theme-specific token sets. Trade-off: Theme consumers need to load the appropriate output. Outcome: The pipeline can generate theme-aware CSS and preview values. This is source behavior rather than an independently verified production deployment.',
 
         // --- 6. Pipeline Implementation ---
         executionTitle: 'Pipeline Implementation',
         executionDescription:
             'The final pipeline connects the previous decisions into an end-to-end flow: Figma variables are extracted, normalized, transformed and resolved before being prepared for output.',
 
-        execution1Title: 'End-to-end flow',
+        execution1Title: 'Browser pipeline and live preview',
         execution1Description:
-            'The implementation turns the system from a set of design decisions into a working pipeline. Each stage has a specific responsibility, which makes it possible to inspect and validate the data as it moves through the process.',
+            'The web pipeline implements input, parsing and normalization, alias resolution, CSS/SCSS/JSON output and live preview. Each stage can be inspected as token data moves through the interface.',
 
         execution2Title: 'Figma plugin extraction',
         execution2Description:
-            'The Figma plugin extends the pipeline back to the design side, extracting variables and preparing them for the same token workflow. This connects the source of the design decisions with the transformation and validation steps used downstream.',
+            'The separate Figma plugin extracts local variables and can export JSON or CSS variables. It also includes a standard synchronization path to the Startoken service and a separate GitHub-oriented integration path.',
 
         execution3Title: 'Live token preview',
         execution3Description:
-            'Resolved tokens are applied to sample components as CSS custom properties. The preview updates as tokens move through the pipeline, allowing validation before export.',
+            'Resolved tokens are applied to sample components as CSS custom properties. The preview updates as token data moves through the pipeline and provides a visual review before copy or download.',
 
-        execution4Title: 'Naming convention validation',
+        execution4Title: 'Naming playground and token generation',
         execution4Description:
-            'Teams can test and validate naming conventions before applying them to the full token set. This catches structural inconsistencies early.',
+            'The naming playground generates and compares naming structures, previews token names and sends example data into the pipeline for testing.',
+        execution5Title: 'Token libraries and publishing state',
+        execution5Description:
+            'The library workflow lets users save token sets and distinguish draft work from published libraries before reuse in the pipeline.',
 
         // --- 7. Outcome ---
         outcomeTitle: 'Outcome',
         outcomeDescription:
-            'Startoken became more than a naming experiment. It gave me a working way to explore how design tokens can move from Figma into structured, code-ready data while keeping naming, relationships and themes under control.',
+            'Startoken demonstrates a working independent platform for generating naming structures, processing token JSON, resolving aliases, previewing values and exporting development-oriented formats.',
         outcomeDetail:
-            'More importantly, building the pipeline helped me understand the decisions that sit between a design-system specification and the code that consumes it.',
+            'Building the pipeline clarified the boundaries between token modeling, normalization, resolution, export and application preview.',
 
         // --- 8. What I Learned ---
         learnedTitle: 'What I learned',
@@ -663,24 +666,24 @@ export const Startoken: ProjectContent[] = [
         learnedDescription3: '',
 
         // --- 9. Impact ---
-        impactTitle: 'Impact',
+        impactTitle: 'Engineering Evidence',
         impactDescription:
-            'Measured and observed outcomes from building, testing, and demonstrating the pipeline:',
+            'Verified source and build evidence from the implemented repositories:',
         impact1:
-            'Design-to-code token drift eliminated, automated normalization replaced manual Figma-to-CSS translation, removing the primary source of value mismatches between design files and production code.',
+            'The engine passed 104 tests across schema, normalizer, resolver and transformer modules.',
         impact2:
-            'Token adoption time reduced, teams that previously spent hours structuring tokens manually used the pipeline to generate validated, export-ready token sets in minutes. The naming playground caught structural issues before they propagated.',
+            'The Figma plugin passed 15 tests covering sync handoff, response validation, URL safety and state handling.',
         impact3:
-            'Multi-theme architecture validated, the same pipeline produces light, dark, and brand-variant token sets from a single source. No per-theme manual configuration. Theme switching tested with zero CSS specificity conflicts.',
+            'The monorepo web/engine build, Figma plugin build and API TypeScript build completed successfully. The plugin build used a placeholder anon key.',
         impact4:
-            'Developer handoff friction reduced, engineers received resolved tokens in their target format (CSS/SCSS/JSON) with full alias chains flattened. No interpretation of Figma variables required. Token provenance is traceable through the pipeline.',
+            'No separate web-app or API test suite was identified. These checks validate source behavior and builds; they do not independently verify deployed Supabase, Vercel or Figma Marketplace behavior.',
 
         // --- 8. Why This Matters ---
         whyThisMattersTitle: 'Why This Matters',
         whyThisMattersDescription:
             'Design systems are maturing, but the tooling between Figma and production code has not kept pace. Most teams rely on manual processes or loosely connected plugins that produce inconsistent results. The gap is structural: Figma speaks one language (collections, modes, local variables), code speaks another (CSS properties, SCSS maps, JSON dictionaries), and there is no reliable translation layer between them.',
         whyThisMattersDetail:
-            'Token pipelines solve this by treating the translation as a first-class engineering problem, not a design task, not a manual handoff step, but a deterministic system with typed stages, alias resolution, theme extraction, and multi-format output. Startoken is a working implementation of this idea: a pipeline that takes raw Figma variables and produces production-ready tokens without manual intervention. This is the infrastructure that modern design systems need but rarely build.',
+            'Startoken treats token translation as a first-class product problem: typed stages, alias resolution, theme handling and multiple output formats support a more intentional design-to-development workflow.',
 
         // --- 9. Future Improvements ---
         improvementsTitle: 'Future Improvements',
@@ -690,11 +693,11 @@ export const Startoken: ProjectContent[] = [
         improvement2:
             'API for CI/CD pipelines, expose the engine as a service endpoint so token updates can trigger automated builds and deployments across products.',
         improvement3:
-            'Plugin ↔ platform sync, bidirectional sync between the Figma plugin and the web platform, ensuring tokens stay aligned across design and code environments.',
+            'Plugin/platform synchronization, continue refining the existing sync workflow and define a more explicit update and recovery contract.',
         improvement4:
             'Token library versioning, track changes over time with semantic versioning and enable rollback for breaking token updates.',
         improvement5:
-            'Large token set optimization, improve resolver performance for libraries with 1,000+ tokens using topological sort instead of recursive traversal.',
+            'Large token set optimization, benchmark and improve resolver behavior for larger libraries using validated performance tests and more efficient traversal if needed.',
 
         finalReflection:
             'Startoken reflects how I approach system problems: identify the structural gap, design a pipeline that separates concerns, and build it end-to-end with deterministic, testable stages. It demonstrates hands-on engineering paired with design systems thinking, the intersection where I do my strongest work.',
@@ -857,26 +860,26 @@ export const MUIK: ProjectContent[] = [
         roleTag7: 'Vitest',
         qualityMetric1Value: '144',
         qualityMetric1Text:
-            'Passing tests across component behavior, accessibility, themes, layering, compatibility, and motion.',
+            'Passing tests across 17 test files, covering component behavior, accessibility behavior, themes, layering, compatibility, and motion. Automated axe checks support but do not prove full WCAG conformance; manual VoiceOver verification remains outstanding.',
         qualityMetric2Value: '−40.7%',
         qualityMetric2Text:
-            'Lower initial JavaScript entry: 702,984 B to 416,610 B.',
+            'Lower initial JavaScript entry: 702,984 B to approximately 416.6 kB.',
         qualityMetric3Value: '−51.9%',
         qualityMetric3Text:
-            'Lower initial CSS entry: 274,525 B to 132,081 B.',
+            'Lower initial CSS assets: 274,525 B to 132,081 B.',
         qualityMetric4Value: '0',
         qualityMetric4Text:
-            'Reported production dependency vulnerabilities in the release candidate audit.',
+            'Production-only npm audit vulnerabilities reported on December 30, 2026. Development dependencies and transitive packages are outside this stated scope.',
         qualityComparisonTitle: 'Initial-entry comparison',
         qualityCaption:
-            'Route-level loading reduced the initial entry; route-specific assets load when required. These figures are not reductions to the combined size of all generated assets.',
+            'Reconstructed comparison of committed source states, comparing initial entry assets only. Route-level loading separates route-specific assets; these figures do not represent total generated JavaScript or CSS. Build toolchain and dependencies differed between the source states.',
         qualityTableMeasurement: 'Measurement',
         qualityTableBefore: 'Before',
         qualityTableAfter: 'After',
         qualityTableJavaScript: 'Initial JavaScript',
         qualityTableCSS: 'Initial CSS',
         qualityTableBeforeJS: '702,984 B',
-        qualityTableAfterJS: '416,610 B',
+        qualityTableAfterJS: '≈416.6 kB',
         qualityTableBeforeCSS: '274,525 B',
         qualityTableAfterCSS: '132,081 B',
     },

@@ -864,6 +864,40 @@
         }
     }
 
+    &__template.startoken-case-study__template {
+        min-width: 0;
+
+        & .modal__main-text-box,
+        & .modal__secondary-text-box,
+        & .modal__title,
+        & .modal__paragraph,
+        & .modal__text {
+            max-width: 100%;
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        @include mq(medium) {
+            gap: $size-5;
+        }
+    }
+
+    &__container:has(.startoken-case-study__template) {
+        overflow-x: hidden;
+    }
+
+    &__template:has(.startoken-case-study__execution),
+    &__template.startoken-case-study__template {
+        min-width: 0;
+
+        & .modal__main-text-box,
+        & .modal__title,
+        & .modal__secondary-text-box {
+            max-width: 100%;
+            min-width: 0;
+        }
+    }
+
     &__template.hub-case-study__template {
         gap: $size-4;
 
