@@ -1,0 +1,30 @@
+# Sebastian González
+
+Sebastian González is a Design Systems and Product Designer based in Bogotá, Colombia. His work focuses on design foundations, component architecture, design tokens, accessibility, documentation, governance, and design-to-development collaboration.
+
+## Public information
+
+- [About](/content/about.md)
+- [Professional experience](/content/experience.md)
+- [Skills and capabilities](/content/skills.md)
+- [Project index](/content/projects.md)
+
+## Public case studies
+
+- [Affirm: Design Systems and Engineering](/content/projects/affirm.md) — visual case study: [https://sebastiangonzalez.design/projects/affirm](https://sebastiangonzalez.design/projects/affirm)
+- [Aleph Design System](/content/projects/aleph.md) — visual case study: [https://sebastiangonzalez.design/projects/aleph](https://sebastiangonzalez.design/projects/aleph)
+- [MUIK: Motion UI Kit](/content/projects/muik.md) — visual case study: [https://sebastiangonzalez.design/projects/MUIK](https://sebastiangonzalez.design/projects/MUIK)
+- [Startoken: Design Token Management Platform](/content/projects/startoken.md) — visual case study: [https://sebastiangonzalez.design/projects/startoken](https://sebastiangonzalez.design/projects/startoken)
+
+## Consolidated content
+
+- [Complete public portfolio summary](/llms-full.txt)
+- [CV](/cv)
+- [About](/about)
+- [Portfolio](/)
+
+## Contact
+
+- Email: mailto:info@sebastiangonzalez.design
+- LinkedIn: https://www.linkedin.com/in/sebastiangonzalezdesign/
+- GitHub: https://github.com/sebastiangonzalezdesign
