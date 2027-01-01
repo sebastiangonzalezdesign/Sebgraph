@@ -2,7 +2,9 @@
 
 ## Positioning
 
-Sebastian González is a Design Systems and Product Designer with professional experience in enterprise Design Systems, component architecture, design tokens, documentation, accessibility, and engineering collaboration. His strongest work sits at the intersection of design systems, product interfaces, and design-to-development workflows.
+Sebastian González is a Senior Design Systems Designer with professional experience in enterprise Design Systems, product UI, component architecture, design tokens, documentation, accessibility, and engineering collaboration. His strongest work sits at the intersection of Design Systems and product interfaces. This professional foundation also supports adjacent Product Designer, UI/UX Designer and UI Designer searches when those roles involve system ownership or design-to-code collaboration.
+
+His 7+ years of experience represent total professional design experience beginning in 2019, not exclusively Design Systems tenure.
 
 This information distinguishes professional experience from independent implementation work and collaborative project contributions.
 
@@ -11,6 +13,8 @@ This information distinguishes professional experience from independent implemen
 ### Affirm through BlueCloud
 
 Sebastian contributed to a cross-platform production Design System, including system foundations, component evolution, documentation, tooling, and implementation validation.
+
+The BlueCloud engagement supporting Affirm ended in December 2026. It is no longer current employment.
 
 - Contributed to an updated color palette and motion-token structure.
 - Audited and evolved the Row component architecture.
@@ -34,7 +38,7 @@ Sebastian worked at Globant from September 2021 to December 2025 on UI, visual d
 
 ## Collaborative project contribution: Aleph
 
-Aleph was an existing geospatial enterprise platform developed by Satellogic. Sebastian contributed to an proposed visual direction and reorganized Design System for the complex product.
+Aleph was an existing geospatial enterprise platform developed by Satellogic. Sebastian contributed to a proposed visual direction and reorganized Design System for the complex product.
 
 - Reviewed enterprise map, filter, purchase, order and timeline workflows.
 - Reorganized color, typography, spacing, elevation and grid foundations.
@@ -68,6 +72,45 @@ Startoken is an independently developed design token management platform for nam
 - DTCG support is a DTCG-aligned subset. It does not claim full DTCG compatibility or support for every composite or array structure.
 - Successful builds do not independently verify deployed Supabase, Vercel, or Figma Marketplace behavior.
 - No web-app or API test suite is represented as part of the implementation evidence.
+
+## Role-to-evidence mapping
+
+### Senior and mid-level Design Systems roles
+
+- Primary: Senior Design Systems Designer
+- Relevant evidence: Affirm and Globant professional work, primitive and semantic token architecture, component libraries, Figma migration, documentation, governance, and engineering collaboration.
+- Strongest match: established professional experience in enterprise systems and component architecture.
+
+### Product Designer with Design Systems ownership
+
+- Relevant evidence: complex enterprise product interfaces, reusable patterns, accessibility, responsive design, and cross-functional implementation validation.
+- Professional evidence: Affirm and Globant.
+- Known limitation: this evidence supports product and systems design, not ownership of a complete production frontend.
+
+### UI/UX Designer and Senior UI Designer with component architecture
+
+- Relevant evidence: product UI, foundations, component libraries, interaction states, accessibility, Figma specifications, and handoff.
+- Professional evidence: Globant and Affirm.
+- Independent evidence: MUIK and Startoken add implementation context but do not replace professional product UI experience.
+
+### Technical Design Systems Designer and Design Technologist
+
+- Relevant evidence: MUIK React components, semantic tokens, Storybook, testing, and accessibility behavior; Startoken TypeScript token processing and Figma integration.
+- Professional evidence: implementation validation, documentation tooling, and design-to-code collaboration.
+- Known limitation: these are independent implementation projects, not full-time professional frontend engineering ownership.
+
+### Design Systems Engineer and Design Engineer
+
+- Relevant evidence: component APIs, controlled and uncontrolled states, motion and theme architecture, token transformations, alias resolution, Figma tooling, and build/test evidence.
+- Strongest supporting projects: MUIK and Startoken.
+- Known limitation: conventional frontend engineering scale and production backend ownership require further demonstrated experience.
+
+### Conventional Senior Frontend Engineer
+
+- Lower-confidence match: independent React and TypeScript work provides meaningful technical evidence, but it is not established professional frontend engineering experience.
+- Do not present Sebastian as a conventional senior frontend engineer based on portfolio projects alone.
+
+For the full structured mapping, see [Role-to-evidence mapping](/content/role-matching.md).
 
 ## Skills
 
@@ -103,6 +146,7 @@ Startoken is an independently developed design token management platform for nam
 - [Experience](/content/experience.md)
 - [Skills](/content/skills.md)
 - [Projects](/content/projects.md)
+- [Role-to-evidence mapping](/content/role-matching.md)
 - [Affirm](/content/projects/affirm.md)
 - [Aleph](/content/projects/aleph.md)
 - [MUIK](/content/projects/muik.md)

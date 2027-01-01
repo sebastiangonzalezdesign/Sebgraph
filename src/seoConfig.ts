@@ -1,9 +1,9 @@
 // Central SEO config for all main and project pages
 export const seoConfig = {
     home: {
-        title: 'Sebastian González | Design Systems & Product Designer',
+        title: 'Sebastian González | Senior Design Systems Designer',
         description:
-            'Design Systems Designer focused on scalable interfaces, design systems, accessibility, and the intersection of design and code. Based in Bogotá, Colombia.',
+            'Senior Design Systems Designer specializing in product UI, component architecture, design tokens, accessibility and design-to-code collaboration. Based in Bogotá, Colombia.',
         url: 'https://sebastiangonzalez.design/',
         robots: 'index, follow',
         structuredData: {
@@ -12,13 +12,13 @@ export const seoConfig = {
                 {
                     '@type': 'Person',
                     name: 'Sebastian González',
-                    jobTitle: 'Design Systems Designer',
+                    jobTitle: 'Senior Design Systems Designer',
                     description:
-                        'Design Systems Designer focused on scalable interfaces, design systems, accessibility, and the intersection of design and code',
+                        'Senior Design Systems Designer specializing in product UI, component architecture, design tokens, accessibility and design-to-code collaboration',
                     url: 'https://sebastiangonzalez.design/',
                     sameAs: [
-                        'https://github.com/sebasgonzac',
-                        'https://linkedin.com/in/sebastian-gonzalez-design',
+                        'https://github.com/sebastiangonzalezdesign',
+                        'https://www.linkedin.com/in/sebastiangonzalezdesign/',
                     ],
                     worksFor: {
                         '@type': 'Organization',
@@ -40,10 +40,10 @@ export const seoConfig = {
                 },
                 {
                     '@type': 'WebSite',
-                    name: 'Sebastian González | Design Systems & Product Designer',
+                    name: 'Sebastian González | Senior Design Systems Designer',
                     url: 'https://sebastiangonzalez.design/',
                     description:
-                        'Portfolio and case studies by Sebastian González: Design Systems, UI design, and design-to-code collaboration.',
+                        'Portfolio and case studies by Sebastian González: enterprise Design Systems, product UI, component architecture, design tokens and design-to-code collaboration.',
                     publisher: {
                         '@type': 'Organization',
                         name: 'Sebastian González Design',
@@ -53,42 +53,42 @@ export const seoConfig = {
         },
     },
     about: {
-        title: 'About: Sebastian González | Design Systems Designer',
+        title: 'About: Sebastian González | Senior Design Systems Designer',
         description:
-            'I combine visual design with systems thinking, accessibility, and frontend collaboration to build scalable digital experiences and design systems.',
+            'Senior Design Systems Designer with 7+ years of experience across product UI, component architecture, design tokens, accessibility and design-to-development collaboration.',
         url: 'https://sebastiangonzalez.design/about',
         robots: 'index, follow',
         structuredData: {
             '@context': 'https://schema.org',
             '@type': 'Person',
             name: 'Sebastian González',
-            jobTitle: 'Design Systems Designer',
+            jobTitle: 'Senior Design Systems Designer',
             description:
-                'I combine visual design with systems thinking, accessibility, and frontend collaboration to build scalable digital experiences and design systems.',
+                'Senior Design Systems Designer with 7+ years of experience across product UI, component architecture, design tokens, accessibility and design-to-development collaboration.',
             url: 'https://sebastiangonzalez.design/about',
             sameAs: [
-                'https://github.com/sebasgonzac',
-                'https://linkedin.com/in/sebastian-gonzalez-design',
+                'https://github.com/sebastiangonzalezdesign',
+                'https://www.linkedin.com/in/sebastiangonzalezdesign/',
             ],
         },
     },
     cv: {
-        title: 'CV: Sebastian González | Design Systems Designer',
+        title: 'CV: Sebastian González | Senior Design Systems Designer',
         description:
-            'UI/Visual Designer specializing in Design Systems, component architecture, accessibility, and design-to-code workflows. View my experience.',
+            'Senior Design Systems Designer with 7+ years of experience across product UI, component architecture, design tokens, accessibility and design-to-code workflows.',
         url: 'https://sebastiangonzalez.design/cv',
         robots: 'index, follow',
         structuredData: {
             '@context': 'https://schema.org',
             '@type': 'Person',
             name: 'Sebastian González',
-            jobTitle: 'Design Systems Designer',
+            jobTitle: 'Senior Design Systems Designer',
             description:
-                'UI/Visual Designer specializing in Design Systems, component architecture, accessibility, and design-to-code workflows.',
+                'Senior Design Systems Designer with 7+ years of experience across product UI, component architecture, design tokens, accessibility and design-to-code workflows.',
             url: 'https://sebastiangonzalez.design/cv',
             sameAs: [
-                'https://github.com/sebasgonzac',
-                'https://linkedin.com/in/sebastian-gonzalez-design',
+                'https://github.com/sebastiangonzalezdesign',
+                'https://www.linkedin.com/in/sebastiangonzalezdesign/',
             ],
         },
     },
