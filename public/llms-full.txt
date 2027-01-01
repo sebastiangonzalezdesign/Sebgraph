@@ -1,0 +1,125 @@
+# Sebastian González — Public Professional Summary
+
+## Positioning
+
+Sebastian González is a Design Systems and Product Designer with professional experience in enterprise Design Systems, component architecture, design tokens, documentation, accessibility, and engineering collaboration. His strongest work sits at the intersection of design systems, product interfaces, and design-to-development workflows.
+
+This information distinguishes professional experience from independent implementation work and collaborative project contributions.
+
+## Professional experience
+
+### Affirm through BlueCloud
+
+Sebastian contributed to a cross-platform production Design System, including system foundations, component evolution, documentation, tooling, and implementation validation.
+
+- Contributed to an updated color palette and motion-token structure.
+- Audited and evolved the Row component architecture.
+- Advanced Row was delivered as a new variant with Standard, Stacked, and Transaction layouts and made available through Storybook. Legacy Row remains a separate story.
+- Contributed six dedicated spacing tokens and parent-controlled Merchant Logo sizing.
+- Persistent selection and Row/List of Rows composition were Figma explorations, not confirmed shipped production implementations.
+- Collaborated with engineering on PR review, code inspection, documentation, and iOS/Android implementation validation.
+- Extended Merchant Autofill with nested component detection and Design System workflows. The original plugin was created by Ani Chauhan; implementation and debugging were collaborative and supported by AI-assisted tooling.
+- Contributed product direction and extraction architecture to a documentation plugin. A second contributor owned usage recommendations and validation. The plugin established an extract-and-verify workflow for component and bound-variable data.
+- Pull-to-refresh work was interaction exploration and specification. It did not establish independent ownership of production gesture implementation.
+
+### Globant
+
+Sebastian worked at Globant from September 2021 to December 2025 on UI, visual design, and Design Systems work across digital products.
+
+- Established shared foundations and component libraries for web and mobile.
+- Translated product and brand requirements into reusable interface patterns.
+- Collaborated with frontend engineers to define and document components.
+- Supported accessibility considerations across product design stages.
+- Contributed to the Aleph collaborative Design Systems project.
+
+## Collaborative project contribution: Aleph
+
+Aleph was an existing geospatial enterprise platform developed by Satellogic. Sebastian contributed to an proposed visual direction and reorganized Design System for the complex product.
+
+- Reviewed enterprise map, filter, purchase, order and timeline workflows.
+- Reorganized color, typography, spacing, elevation and grid foundations.
+- Structured reusable foundational, control and product components.
+- Prepared component and interaction specifications for developer collaboration.
+- The work delivered design-side foundations and specifications, but implementation continued after his involvement. A final production release or adoption outcome is not verified here.
+
+## Independent project: MUIK
+
+MUIK is an independent React and TypeScript component library that explores reusable motion patterns, design tokens, themes, overlay behavior, accessibility, and implementation.
+
+- Public source library with working React components and documentation.
+- Component state patterns include controlled and uncontrolled APIs, native attribute forwarding, callbacks, and compatibility exports.
+- Semantic tokens feed component surfaces, text, borders, feedback, and themes.
+- Modal and Drawer examples verify focus entry, containment, restoration, Escape dismissal, body scroll locking, and accessible naming.
+- 144 passing tests across 17 test files cover component behavior, accessibility behavior, themes, layering, compatibility, and motion.
+- Automated accessibility checks support the work but do not prove full WCAG conformance. Manual VoiceOver verification remains outstanding.
+- MUIK is independent work, not evidence of commercial distribution or production adoption.
+
+## Independent project: Startoken
+
+Startoken is an independently developed design token management platform for naming, processing, Figma Variables, alias resolution, libraries, preview, and development-oriented output.
+
+- The web pipeline uses input normalization, alias resolution, theme handling, live preview, CSS, SCSS, and resolved JSON outputs.
+- The core monorepo package is `@startoken/engine`, a zero-runtime-dependency TypeScript package.
+- The engine passed 104 tests across four test files.
+- Figma plugin synchronization is implemented separately from the monorepo web engine.
+- The Figma plugin passed 15 tests.
+- The plugin extracts Figma Variables and currently has JSON and CSS variable export workflows.
+- Standard plugin synchronization is separate from the repository's GitHub/API integration.
+- DTCG support is a DTCG-aligned subset. It does not claim full DTCG compatibility or support for every composite or array structure.
+- Successful builds do not independently verify deployed Supabase, Vercel, or Figma Marketplace behavior.
+- No web-app or API test suite is represented as part of the implementation evidence.
+
+## Skills
+
+### Design Systems
+
+- Design foundations
+- Primitive and semantic tokens
+- Component architecture
+- Theming
+- Governance
+- Documentation
+- Migration planning
+- Responsive and interaction design
+- Accessibility
+
+### Technical
+
+- HTML, CSS, and SCSS
+- JavaScript
+- TypeScript
+- React
+- Framer Motion
+- Design-to-code workflows
+- Git and GitHub
+- Figma tooling
+- Storybook
+- Node.js and API integration
+- AI-assisted development
+
+## Public resources
+
+- [About](/content/about.md)
+- [Experience](/content/experience.md)
+- [Skills](/content/skills.md)
+- [Projects](/content/projects.md)
+- [Affirm](/content/projects/affirm.md)
+- [Aleph](/content/projects/aleph.md)
+- [MUIK](/content/projects/muik.md)
+- [Startoken](/content/projects/startoken.md)
+
+## Visual portfolio
+
+- [Portfolio](https://sebastiangonzalez.design/)
+- [About](https://sebastiangonzalez.design/about)
+- [CV](https://sebastiangonzalez.design/cv)
+- [Affirm](https://sebastiangonzalez.design/projects/affirm)
+- [Aleph](https://sebastiangonzalez.design/projects/aleph)
+- [MUIK](https://sebastiangonzalez.design/projects/MUIK)
+- [Startoken](https://sebastiangonzalez.design/projects/startoken)
+
+## Contact
+
+- Email: [info@sebastiangonzalez.design](mailto:info@sebastiangonzalez.design)
+- LinkedIn: https://www.linkedin.com/in/sebastiangonzalezdesign/
+- GitHub: https://github.com/sebastiangonzalezdesign

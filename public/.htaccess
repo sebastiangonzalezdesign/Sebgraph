@@ -1,6 +1,10 @@
 # RewriteEngine for SPA routing
 RewriteEngine On
 
+<IfModule mod_mime.c>
+    AddType text/markdown .md
+</IfModule>
+
 # Handle SPA routing - redirect all routes to index.html
 # except for files that actually exist
 RewriteCond %{REQUEST_FILENAME} !-f
@@ -36,6 +40,7 @@ Header always set Referrer-Policy "strict-origin-when-cross-origin"
     ExpiresByType text/css "access plus 1 month"
     ExpiresByType application/javascript "access plus 1 month"
     ExpiresByType text/javascript "access plus 1 month"
+    ExpiresByType text/markdown "access plus 1 hour"
     
     # Images (long cache)
     ExpiresByType image/png "access plus 1 year"
