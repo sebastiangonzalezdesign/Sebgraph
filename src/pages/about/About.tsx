@@ -151,9 +151,11 @@ const About = () => {
                                 stiffness: 45,
                             }}
                         >
-                            I'm Sebastian González, a UI/Visual Designer focused
-                            on Design Systems and the space between design and
-                            code. With 5+ years of experience, I've worked
+                            I'm Sebastian González, a Senior Design Systems Designer
+                            focused on product UI, component architecture and the
+                            space between design and code.                             With 7+ years of total professional design experience
+                            since 2019,
+                            I've worked
                             across digital products and with global brands,
                             building my experience in visual design, scalable
                             systems and frontend collaboration.

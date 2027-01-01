@@ -1,6 +1,6 @@
 # About Sebastian González
 
-Sebastian González is a Bogotá-based Design Systems and Product Designer focused on the intersection of design systems, product interfaces, technical implementation, and design-to-development collaboration.
+Sebastian González is a Bogotá-based Senior Design Systems Designer with 7+ years of total professional design experience since 2019. His focus is product UI, component architecture, design tokens, accessibility, and design-to-development collaboration.
 
 His professional work includes enterprise component libraries, design foundations, token architecture, documentation, governance, accessibility, and implementation validation. He is interested in making system decisions explicit and reusable across design tools and code.
 

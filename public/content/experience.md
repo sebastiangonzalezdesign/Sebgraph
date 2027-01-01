@@ -6,7 +6,7 @@
 
 **December 2025 - December 2026**
 
-Sebastian contributed to a cross-platform production Design System through BlueCloud for Affirm.
+Sebastian contributed to a cross-platform production Design System through BlueCloud for Affirm. The engagement ended in December 2026 and is not current employment.
 
 ### System and component work
 
